@@ -86,10 +86,10 @@ mkdir -p shards && chmod 777 shards
 zstd -dc photon-dump-austria-1.0-latest.jsonl.zst | docker run --rm -i -v "$PWD/shards:/data" tachyon build --dump - --out /data
 
 # Serve them
-docker run --init -p 8789:8789 -v "$PWD/shards:/data:ro" tachyon
+docker run -p 8789:8789 -v "$PWD/shards:/data:ro" tachyon
 ```
 
-Use `--init` (or `init: true` in Compose) so the container stops at once on `docker stop`.
+`tachyon serve` handles `SIGTERM` and `SIGINT` directly, so `docker stop` exits immediately without `--init`.
 
 ### Build the entire planet (~22 minutes on one machine)
 

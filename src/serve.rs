@@ -901,8 +901,33 @@ fn warm(sh: &Shared, w: &World, which: &[usize], level: u8, budget: &mut usize) 
     }
 }
 
+#[cfg(unix)]
+extern "C" fn handle_stop(_sig: i32) {
+    // Async-signal-safe immediate exit: tachyon serve holds read-only mmap shards and no writable state,
+    // so PID 1 containers and systemd units stop cleanly on SIGTERM/SIGINT without needing --init.
+    unsafe extern "C" {
+        fn _exit(status: i32) -> !;
+    }
+    unsafe { _exit(0) };
+}
+
+#[cfg(unix)]
+fn install_signal_handlers() {
+    const SIGINT: i32 = 2;
+    const SIGTERM: i32 = 15;
+    unsafe extern "C" {
+        fn signal(sig: i32, handler: extern "C" fn(i32)) -> usize;
+    }
+    unsafe {
+        signal(SIGTERM, handle_stop);
+        signal(SIGINT, handle_stop);
+    }
+}
+
 /// Serves `data` on `listen`.
 pub fn run(data: &str, listen: &str, o: &Options) {
+    #[cfg(unix)]
+    install_signal_handlers();
     let path = std::path::PathBuf::from(data);
     let t = Instant::now();
     let (memo_mb, answer_mb) = (o.memo_mb, o.answer_cache_mb);
