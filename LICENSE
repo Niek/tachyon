@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 marsel nenaj
+Copyright (c) 2026 Marsel Nenaj
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This licence covers the code of this repository. Map data, fonts and libraries
-keep their own licences, listed in README.md and in site/licenses/.
-
-The data in site/data/ is not under the MIT licence. What is derived from
-OpenStreetMap is under the Open Database License (ODbL 1.0,
-https://opendatacommons.org/licenses/odbl/), (c) OpenStreetMap contributors.
-The other data there (public transport timetables and real-time indexes, the
-Austrian address register, the City of Vienna's open data and others) stays
-under the licence of its source. Each source and its licence is listed under
-"Credits and licences" in README.md.
