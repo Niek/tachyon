@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.greptile.com/schema/greptile.json",
+  "strictness": 2,
+  "commentTypes": ["logic", "syntax"],
+  "autoReview": ["open", "push"],
+  "triggerOnDrafts": false,
+  "excludeAuthors": ["dependabot[bot]"],
+  "ignoreKeywords": "WIP",
+  "ignorePatterns": "bench/queries/**\nbench/results/**\ndocs/img/**\nCargo.lock"
+}
