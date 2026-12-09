@@ -1,0 +1,11413 @@
+{
+ "name": "at-drawn-7",
+ "country": "at",
+ "seed": 7,
+ "data": "2026-12-06",
+ "about": "Drawn at random by bench/make_queries.py from OpenStreetMap as Photon's JSON dump exports it.",
+ "licence": "ODbL (derived from OpenStreetMap, © OpenStreetMap contributors)",
+ "queries": [
+  {
+   "g": "address",
+   "q": "Suchardstraße 21, Bludenz",
+   "near": [
+    9.81855,
+    47.161153,
+    0.3
+   ],
+   "number": "21"
+  },
+  {
+   "g": "address",
+   "q": "Maria Jeutendorf 49, Böheimkirchen",
+   "near": [
+    15.739548,
+    48.245293,
+    0.3
+   ],
+   "number": "49"
+  },
+  {
+   "g": "address",
+   "q": "Pettendorf 74, Gaflenz",
+   "near": [
+    14.716488,
+    47.887861,
+    0.3
+   ],
+   "number": "74"
+  },
+  {
+   "g": "address",
+   "q": "Quellenstraße 15, Waidmannsfeld",
+   "near": [
+    15.962174,
+    47.893324,
+    0.3
+   ],
+   "number": "15"
+  },
+  {
+   "g": "address",
+   "q": "Göttelsberg 271, Mortantsch",
+   "near": [
+    15.619048,
+    47.209324,
+    0.3
+   ],
+   "number": "271"
+  },
+  {
+   "g": "address",
+   "q": "Inkustraße 11, Klosterneuburg",
+   "near": [
+    16.34209,
+    48.289721,
+    0.3
+   ],
+   "number": "11"
+  },
+  {
+   "g": "address",
+   "q": "Sportplatzgasse 7, Oslip",
+   "near": [
+    16.617841,
+    47.825446,
+    0.3
+   ],
+   "number": "7"
+  },
+  {
+   "g": "address",
+   "q": "Marienhöhe 14a, Brixlegg",
+   "near": [
+    11.882034,
+    47.422437,
+    0.3
+   ],
+   "number": "14a"
+  },
+  {
+   "g": "address",
+   "q": "Friedrichgasse 12, Wöllersdorf-Steinabrückl",
+   "near": [
+    16.211594,
+    47.869229,
+    0.3
+   ],
+   "number": "12"
+  },
+  {
+   "g": "address",
+   "q": "Josef Bichler-Straße 18, St. Pölten",
+   "near": [
+    15.64293,
+    48.223054,
+    0.3
+   ],
+   "number": "18"
+  },
+  {
+   "g": "address",
+   "q": "Holzgau 46, Holzgau",
+   "near": [
+    10.344018,
+    47.258611,
+    0.3
+   ],
+   "number": "46"
+  },
+  {
+   "g": "address",
+   "q": "Hügelweg 16a, Graz",
+   "near": [
+    15.421596,
+    47.124585,
+    0.3
+   ],
+   "number": "16a"
+  },
+  {
+   "g": "address",
+   "q": "Pichling 151, Stainz",
+   "near": [
+    15.274805,
+    46.906989,
+    0.3
+   ],
+   "number": "151"
+  },
+  {
+   "g": "address",
+   "q": "Obervellach 89, Hermagor-Pressegger See",
+   "near": [
+    13.395526,
+    46.63054,
+    0.3
+   ],
+   "number": "89"
+  },
+  {
+   "g": "address",
+   "q": "Burgstraße 17, Langkampfen",
+   "near": [
+    12.083138,
+    47.538814,
+    0.3
+   ],
+   "number": "17"
+  },
+  {
+   "g": "address",
+   "q": "Lastenstraße 45, Wien",
+   "near": [
+    16.28536,
+    48.137472,
+    0.3
+   ],
+   "number": "45"
+  },
+  {
+   "g": "address",
+   "q": "Gai 36, Trofaiach",
+   "near": [
+    14.967698,
+    47.414591,
+    0.3
+   ],
+   "number": "36"
+  },
+  {
+   "g": "address",
+   "q": "Wiesenstraße 1, Weiler",
+   "near": [
+    9.648476,
+    47.303729,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Brunngasse 1, Bleiburg",
+   "near": [
+    14.797288,
+    46.589793,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Färberau 19, Radstadt",
+   "near": [
+    13.455788,
+    47.384039,
+    0.3
+   ],
+   "number": "19"
+  },
+  {
+   "g": "address",
+   "q": "Schustergasse 13, Münichsthal",
+   "near": [
+    16.475198,
+    48.385671,
+    0.3
+   ],
+   "number": "13"
+  },
+  {
+   "g": "address",
+   "q": "Wiesengasse 21, Klingenbach",
+   "near": [
+    16.54333,
+    47.755371,
+    0.3
+   ],
+   "number": "21"
+  },
+  {
+   "g": "address",
+   "q": "Herrnleis 63, Ladendorf",
+   "near": [
+    16.445859,
+    48.52754,
+    0.3
+   ],
+   "number": "63"
+  },
+  {
+   "g": "address",
+   "q": "Obergratschach 11, Obervellach",
+   "near": [
+    13.241779,
+    46.919628,
+    0.3
+   ],
+   "number": "11"
+  },
+  {
+   "g": "address",
+   "q": "Wiestalstraße 4, Oberalm",
+   "near": [
+    13.108237,
+    47.700076,
+    0.3
+   ],
+   "number": "4"
+  },
+  {
+   "g": "address",
+   "q": "Ochsenstraße 12, Alkoven",
+   "near": [
+    14.154141,
+    48.282122,
+    0.3
+   ],
+   "number": "12"
+  },
+  {
+   "g": "address",
+   "q": "Radau 27, Oberwang",
+   "near": [
+    13.444432,
+    47.853017,
+    0.3
+   ],
+   "number": "27"
+  },
+  {
+   "g": "address",
+   "q": "Kobernaußerwaldstraße 45, Lengau",
+   "near": [
+    13.294435,
+    48.029933,
+    0.3
+   ],
+   "number": "45"
+  },
+  {
+   "g": "address",
+   "q": "Ettenberg 42, Waldhausen im Strudengau",
+   "near": [
+    14.954575,
+    48.286285,
+    0.3
+   ],
+   "number": "42"
+  },
+  {
+   "g": "address",
+   "q": "Dorfstraße 25, Untersiebenbrunn",
+   "near": [
+    16.74402,
+    48.255809,
+    0.3
+   ],
+   "number": "25"
+  },
+  {
+   "g": "address",
+   "q": "Steinbockweg 20, Klagenfurt am Wörthersee",
+   "near": [
+    14.359091,
+    46.656167,
+    0.3
+   ],
+   "number": "20"
+  },
+  {
+   "g": "address",
+   "q": "Tempelleitenstraße 32, Rohrbach an der Lafnitz",
+   "near": [
+    15.986599,
+    47.395235,
+    0.3
+   ],
+   "number": "32"
+  },
+  {
+   "g": "address",
+   "q": "Burgen 748, Alberschwende",
+   "near": [
+    9.836826,
+    47.467415,
+    0.3
+   ],
+   "number": "748"
+  },
+  {
+   "g": "address",
+   "q": "Am Steinla 3, Zelking-Matzleinsdorf",
+   "near": [
+    15.257019,
+    48.185246,
+    0.3
+   ],
+   "number": "3"
+  },
+  {
+   "g": "address",
+   "q": "Faschinastraße 44, Thüringen",
+   "near": [
+    9.774992,
+    47.20184,
+    0.3
+   ],
+   "number": "44"
+  },
+  {
+   "g": "address",
+   "q": "Kleegasse 16, Seiersberg-Pirka",
+   "near": [
+    15.427394,
+    47.010791,
+    0.3
+   ],
+   "number": "16"
+  },
+  {
+   "g": "address",
+   "q": "Alte Bundesstraße 8, Höfen",
+   "near": [
+    10.684969,
+    47.469872,
+    0.3
+   ],
+   "number": "8"
+  },
+  {
+   "g": "address",
+   "q": "Herrenbauweg 2, Bad Bleiberg",
+   "near": [
+    13.690952,
+    46.624671,
+    0.3
+   ],
+   "number": "2"
+  },
+  {
+   "g": "address",
+   "q": "Schwabengasse 68, Groß-Siegharts",
+   "near": [
+    15.399959,
+    48.797429,
+    0.3
+   ],
+   "number": "68"
+  },
+  {
+   "g": "address",
+   "q": "Alte Postgasse 6, Bischofshofen",
+   "near": [
+    13.216031,
+    47.416118,
+    0.3
+   ],
+   "number": "6"
+  },
+  {
+   "g": "address",
+   "q": "Steinmannlift 1, Sölden",
+   "near": [
+    11.018474,
+    46.861952,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Donaustraße 14a, Stockerau",
+   "near": [
+    16.207984,
+    48.383746,
+    0.3
+   ],
+   "number": "14a"
+  },
+  {
+   "g": "address",
+   "q": "Kirchenplatz 21, Groß-Enzersdorf",
+   "near": [
+    16.550898,
+    48.203142,
+    0.3
+   ],
+   "number": "21"
+  },
+  {
+   "g": "address",
+   "q": "Salzburger Straße 1, Vöcklabruck",
+   "near": [
+    13.652544,
+    48.006509,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Klementinweg 9, Villach",
+   "near": [
+    13.868009,
+    46.625163,
+    0.3
+   ],
+   "number": "9"
+  },
+  {
+   "g": "address",
+   "q": "Galgenulerstraße 132, St. Gallenkirch",
+   "near": [
+    9.961726,
+    47.022806,
+    0.3
+   ],
+   "number": "132"
+  },
+  {
+   "g": "address",
+   "q": "Am Steinfeld 2, Kronstorf",
+   "near": [
+    14.485625,
+    48.11251,
+    0.3
+   ],
+   "number": "2"
+  },
+  {
+   "g": "address",
+   "q": "Mattersburgerstraße 56, Bad Sauerbrunn",
+   "near": [
+    16.331305,
+    47.770994,
+    0.3
+   ],
+   "number": "56"
+  },
+  {
+   "g": "address",
+   "q": "Hauptstraße 29, Bruderndorf",
+   "near": [
+    16.294245,
+    48.471066,
+    0.3
+   ],
+   "number": "29"
+  },
+  {
+   "g": "address",
+   "q": "Semperitstraße 3a, Traiskirchen",
+   "near": [
+    16.29073,
+    48.014119,
+    0.3
+   ],
+   "number": "3a"
+  },
+  {
+   "g": "address",
+   "q": "Buchenweg 1, Vöcklabruck",
+   "near": [
+    13.643579,
+    48.019828,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Spielbergstraße 1, Fieberbrunn",
+   "near": [
+    12.538023,
+    47.480274,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Wackersbach 44, Hinzenbach",
+   "near": [
+    13.970976,
+    48.301385,
+    0.3
+   ],
+   "number": "44"
+  },
+  {
+   "g": "address",
+   "q": "Illensdorf 50, Feistritztal",
+   "near": [
+    15.855349,
+    47.184788,
+    0.3
+   ],
+   "number": "50"
+  },
+  {
+   "g": "address",
+   "q": "Schlosssiedlung 13, Volders",
+   "near": [
+    11.570453,
+    47.286223,
+    0.3
+   ],
+   "number": "13"
+  },
+  {
+   "g": "address",
+   "q": "Lilienstraße 140, St. Marien",
+   "near": [
+    14.283856,
+    48.151339,
+    0.3
+   ],
+   "number": "140"
+  },
+  {
+   "g": "address",
+   "q": "Tumner Ebene 6, Pfaffenhofen",
+   "near": [
+    11.07487,
+    47.289516,
+    0.3
+   ],
+   "number": "6"
+  },
+  {
+   "g": "address",
+   "q": "Franz-Liszt-Straße 15, Kapfenberg",
+   "near": [
+    15.33085,
+    47.470121,
+    0.3
+   ],
+   "number": "15"
+  },
+  {
+   "g": "address",
+   "q": "Obere Hauptstraße 43a, Gamlitz",
+   "near": [
+    15.55247,
+    46.7204,
+    0.3
+   ],
+   "number": "43a"
+  },
+  {
+   "g": "address",
+   "q": "Rehkogl 52, Bad Goisern am Hallstättersee",
+   "near": [
+    13.650918,
+    47.642458,
+    0.3
+   ],
+   "number": "52"
+  },
+  {
+   "g": "address",
+   "q": "Kampichl 95, Zöbern",
+   "near": [
+    16.15327,
+    47.533344,
+    0.3
+   ],
+   "number": "95"
+  },
+  {
+   "g": "address",
+   "q": "Aselkam 14, St. Peter am Hart",
+   "near": [
+    13.076496,
+    48.247881,
+    0.3
+   ],
+   "number": "14"
+  },
+  {
+   "g": "address",
+   "q": "Am Muranger 2, Sankt Georgen ob Murau",
+   "near": [
+    14.093758,
+    47.104342,
+    0.3
+   ],
+   "number": "2"
+  },
+  {
+   "g": "address",
+   "q": "Karla 41, Straden",
+   "near": [
+    15.880999,
+    46.791015,
+    0.3
+   ],
+   "number": "41"
+  },
+  {
+   "g": "address",
+   "q": "Schlossallee 33, Wilhelmsburg",
+   "near": [
+    15.620181,
+    48.095489,
+    0.3
+   ],
+   "number": "33"
+  },
+  {
+   "g": "address",
+   "q": "Hainachstraße 4, Elixhausen",
+   "near": [
+    13.047311,
+    47.863117,
+    0.3
+   ],
+   "number": "4"
+  },
+  {
+   "g": "address",
+   "q": "Oberkrumbach 212, Krumbach",
+   "near": [
+    9.933776,
+    47.479471,
+    0.3
+   ],
+   "number": "212"
+  },
+  {
+   "g": "address",
+   "q": "Hinterwaldnerstraße 22a, Innsbruck",
+   "near": [
+    11.378797,
+    47.270748,
+    0.3
+   ],
+   "number": "22a"
+  },
+  {
+   "g": "address",
+   "q": "Reiteregg 63, Sankt Bartholomä",
+   "near": [
+    15.2715,
+    47.058066,
+    0.3
+   ],
+   "number": "63"
+  },
+  {
+   "g": "address",
+   "q": "Mickstetten 16, St. Florian",
+   "near": [
+    14.336391,
+    48.191809,
+    0.3
+   ],
+   "number": "16"
+  },
+  {
+   "g": "address",
+   "q": "Schulstraße 7, St. Ulrich bei Steyr",
+   "near": [
+    14.426149,
+    48.019405,
+    0.3
+   ],
+   "number": "7"
+  },
+  {
+   "g": "address",
+   "q": "Kirchberg an der Raab 141, Kirchberg an der Raab",
+   "near": [
+    15.758712,
+    46.986862,
+    0.3
+   ],
+   "number": "141"
+  },
+  {
+   "g": "address",
+   "q": "Markt 11, St. Peter am Wimberg",
+   "near": [
+    14.082812,
+    48.502565,
+    0.3
+   ],
+   "number": "11"
+  },
+  {
+   "g": "address",
+   "q": "Mühlbacherweg 2, Bad Bleiberg",
+   "near": [
+    13.687704,
+    46.625324,
+    0.3
+   ],
+   "number": "2"
+  },
+  {
+   "g": "address",
+   "q": "Spitalbergweg 86, Klagenfurt am Wörthersee",
+   "near": [
+    14.307701,
+    46.646532,
+    0.3
+   ],
+   "number": "86"
+  },
+  {
+   "g": "address",
+   "q": "Gneisfeldstraße 7A, Salzburg",
+   "near": [
+    13.043298,
+    47.773081,
+    0.3
+   ],
+   "number": "7A"
+  },
+  {
+   "g": "address",
+   "q": "Oberwaltersdorfer Straße 8, Trumau",
+   "near": [
+    16.341023,
+    47.989851,
+    0.3
+   ],
+   "number": "8"
+  },
+  {
+   "g": "address",
+   "q": "Schmidham 94, Vöcklamarkt",
+   "near": [
+    13.478843,
+    47.971746,
+    0.3
+   ],
+   "number": "94"
+  },
+  {
+   "g": "address",
+   "q": "Zelkinggasse 21, Sierndorf",
+   "near": [
+    16.164112,
+    48.427074,
+    0.3
+   ],
+   "number": "21"
+  },
+  {
+   "g": "address",
+   "q": "Wiesenweg 7, Neudau",
+   "near": [
+    16.094366,
+    47.174554,
+    0.3
+   ],
+   "number": "7"
+  },
+  {
+   "g": "address",
+   "q": "Mittewald 14, Anras",
+   "near": [
+    12.59905,
+    46.771535,
+    0.3
+   ],
+   "number": "14"
+  },
+  {
+   "g": "address",
+   "q": "Hauptstraße 101, Waidmannsfeld",
+   "near": [
+    15.978881,
+    47.869263,
+    0.3
+   ],
+   "number": "101"
+  },
+  {
+   "g": "address",
+   "q": "Neustift 43, Maria Neustift",
+   "near": [
+    14.603388,
+    47.934531,
+    0.3
+   ],
+   "number": "43"
+  },
+  {
+   "g": "address",
+   "q": "Hammerauer Straße 98A, Salzburg",
+   "near": [
+    13.003236,
+    47.764011,
+    0.3
+   ],
+   "number": "98A"
+  },
+  {
+   "g": "address",
+   "q": "Hütt 50, Sankt Veit in der Südsteiermark",
+   "near": [
+    15.655505,
+    46.790179,
+    0.3
+   ],
+   "number": "50"
+  },
+  {
+   "g": "address",
+   "q": "Reither Kogel 28a, Reith im Alpbachtal",
+   "near": [
+    11.866721,
+    47.393879,
+    0.3
+   ],
+   "number": "28a"
+  },
+  {
+   "g": "address",
+   "q": "Laimstetten 1, Wieselburg-Land",
+   "near": [
+    15.081255,
+    48.124039,
+    0.3
+   ],
+   "number": "1"
+  },
+  {
+   "g": "address",
+   "q": "Unterberg 4, Unterberg",
+   "near": [
+    14.0547,
+    46.68882,
+    0.3
+   ],
+   "number": "4"
+  },
+  {
+   "g": "address",
+   "q": "Rottweg 41, Salzburg",
+   "near": [
+    13.003898,
+    47.82724,
+    0.3
+   ],
+   "number": "41"
+  },
+  {
+   "g": "address",
+   "q": "Niederschöfring 20, St. Marien",
+   "near": [
+    14.296969,
+    48.14647,
+    0.3
+   ],
+   "number": "20"
+  },
+  {
+   "g": "address",
+   "q": "Lambrechtgasse 13, Baden",
+   "near": [
+    16.247427,
+    48.004238,
+    0.3
+   ],
+   "number": "13"
+  },
+  {
+   "g": "address",
+   "q": "Unternberg 159, St. Corona am Wechsel",
+   "near": [
+    16.026494,
+    47.586012,
+    0.3
+   ],
+   "number": "159"
+  },
+  {
+   "g": "address",
+   "q": "Untergallaberg 40, Timelkam",
+   "near": [
+    13.606866,
+    47.991743,
+    0.3
+   ],
+   "number": "40"
+  },
+  {
+   "g": "address",
+   "q": "Haslachweg 4, Mils",
+   "near": [
+    11.530545,
+    47.293047,
+    0.3
+   ],
+   "number": "4"
+  },
+  {
+   "g": "address",
+   "q": "Sanddorngang 3, Puchenau",
+   "near": [
+    14.223481,
+    48.311711,
+    0.3
+   ],
+   "number": "3"
+  },
+  {
+   "g": "address",
+   "q": "Schallergasse 38, Wien",
+   "near": [
+    16.34428,
+    48.181749,
+    0.3
+   ],
+   "number": "38"
+  },
+  {
+   "g": "address",
+   "q": "Blaiken 85, St. Andrä",
+   "near": [
+    14.832033,
+    46.7665,
+    0.3
+   ],
+   "number": "85"
+  },
+  {
+   "g": "address",
+   "q": "Wallner 2, Pram",
+   "near": [
+    13.58335,
+    48.2374,
+    0.3
+   ],
+   "number": "2"
+  },
+  {
+   "g": "address",
+   "q": "Wichtelgasse 8, Wien",
+   "near": [
+    16.320709,
+    48.211915,
+    0.3
+   ],
+   "number": "8"
+  },
+  {
+   "g": "address",
+   "q": "Millergasse 35, Wien",
+   "near": [
+    16.342153,
+    48.194319,
+    0.3
+   ],
+   "number": "35"
+  },
+  {
+   "g": "street",
+   "q": "Schöner-Weg, Neulengbach",
+   "near": [
+    15.859824,
+    48.200432,
+    5
+   ],
+   "want": [
+    "Schöner-Weg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kornweg, Attnang-Puchheim",
+   "near": [
+    13.710425,
+    48.021636,
+    5
+   ],
+   "want": [
+    "Kornweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hermsdorfstraße, Kumberg",
+   "near": [
+    15.515078,
+    47.176224,
+    5
+   ],
+   "want": [
+    "Hermsdorfstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Buchauer Straße, Sankt Gallen",
+   "near": [
+    14.616008,
+    47.68813,
+    5
+   ],
+   "want": [
+    "Buchauer Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Molkereistraße, Ried im Innkreis",
+   "near": [
+    13.480214,
+    48.20151,
+    5
+   ],
+   "want": [
+    "Molkereistraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Melissenweg, Hörsching",
+   "near": [
+    14.183776,
+    48.219971,
+    5
+   ],
+   "want": [
+    "Melissenweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hinterseestraße, Hof bei Salzburg",
+   "near": [
+    13.236574,
+    47.814109,
+    5
+   ],
+   "want": [
+    "Hinterseestraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Reintalstraße, Laakirchen",
+   "near": [
+    13.816161,
+    47.975792,
+    5
+   ],
+   "want": [
+    "Reintalstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Karlweisgasse, Wien",
+   "near": [
+    16.322424,
+    48.238649,
+    5
+   ],
+   "want": [
+    "Karlweisgasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Redtenbachergasse, Wien",
+   "near": [
+    16.317552,
+    48.219738,
+    5
+   ],
+   "want": [
+    "Redtenbachergasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Severinstraße, Schiedlberg",
+   "near": [
+    14.268767,
+    48.092598,
+    5
+   ],
+   "want": [
+    "Severinstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Badeweg, Finkenstein",
+   "near": [
+    13.928926,
+    46.567784,
+    5
+   ],
+   "want": [
+    "Badeweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Industriestraße, Lauterach",
+   "near": [
+    9.721919,
+    47.462619,
+    5
+   ],
+   "want": [
+    "Industriestraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Klopeinersee Landesstraße, Sankt Kanzian am Klopeiner See",
+   "near": [
+    14.605164,
+    46.618537,
+    5
+   ],
+   "want": [
+    "Klopeinersee Landesstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hollenburger Straße, Klagenfurt",
+   "near": [
+    14.293314,
+    46.595852,
+    5
+   ],
+   "want": [
+    "Hollenburger Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kremser Schnellstraße, Herzogenburg",
+   "near": [
+    15.698417,
+    48.264066,
+    5
+   ],
+   "want": [
+    "Kremser Schnellstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Knollengutweg, Oberalm",
+   "near": [
+    13.096639,
+    47.701485,
+    5
+   ],
+   "want": [
+    "Knollengutweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Feldkircher Straße, Frastanz",
+   "near": [
+    9.628213,
+    47.223309,
+    5
+   ],
+   "want": [
+    "Feldkircher Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Köstendorferstraße, Straßwalchen",
+   "near": [
+    13.250387,
+    47.976237,
+    5
+   ],
+   "want": [
+    "Köstendorferstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Güterweg Hinterdona, Viehdorf",
+   "near": [
+    14.898357,
+    48.162874,
+    5
+   ],
+   "want": [
+    "Güterweg Hinterdona"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Am Kälberbach, Spillern",
+   "near": [
+    16.247288,
+    48.385536,
+    5
+   ],
+   "want": [
+    "Am Kälberbach"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Güterweg Kobersdorf-Weidenweg, Kobersdorf",
+   "near": [
+    16.39094,
+    47.580481,
+    5
+   ],
+   "want": [
+    "Güterweg Kobersdorf-Weidenweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Rollskistrecke, Ramsau am Dachstein",
+   "near": [
+    13.64744,
+    47.408982,
+    5
+   ],
+   "want": [
+    "Rollskistrecke"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Güterweg Stockbauer, Allhaming",
+   "near": [
+    14.172555,
+    48.174162,
+    5
+   ],
+   "want": [
+    "Güterweg Stockbauer"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Lugitschweg, Jagerberg",
+   "near": [
+    15.762744,
+    46.834927,
+    5
+   ],
+   "want": [
+    "Lugitschweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Schöcklhöhenstraße, Sankt Radegund bei Graz",
+   "near": [
+    15.482097,
+    47.198841,
+    5
+   ],
+   "want": [
+    "Schöcklhöhenstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Güterweg Bernetsedt, Riedau",
+   "near": [
+    13.612448,
+    48.299438,
+    5
+   ],
+   "want": [
+    "Güterweg Bernetsedt"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Tossertweg, Sankt Oswald bei Plankenwarth",
+   "near": [
+    15.288501,
+    47.081964,
+    5
+   ],
+   "want": [
+    "Tossertweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Tutzgasse, Langenzersdorf",
+   "near": [
+    16.354535,
+    48.310612,
+    5
+   ],
+   "want": [
+    "Tutzgasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Remisenstraße, Leonding",
+   "near": [
+    14.258152,
+    48.24684,
+    5
+   ],
+   "want": [
+    "Remisenstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Waldbahn Offensee, Ebensee am Traunsee",
+   "near": [
+    13.739878,
+    47.78481,
+    5
+   ],
+   "want": [
+    "Waldbahn Offensee"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Ebnit, Dornbirn",
+   "near": [
+    9.755754,
+    47.351386,
+    5
+   ],
+   "want": [
+    "Ebnit"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Karl-Grünberger Weg, Klosterneuburg",
+   "near": [
+    16.301612,
+    48.27314,
+    5
+   ],
+   "want": [
+    "Karl-Grünberger Weg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hessenplatz, Linz",
+   "near": [
+    14.293817,
+    48.300941,
+    5
+   ],
+   "want": [
+    "Hessenplatz"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Mittermayergasse, Wien",
+   "near": [
+    16.296543,
+    48.184971,
+    5
+   ],
+   "want": [
+    "Mittermayergasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Am Mühlengrund, Graz",
+   "near": [
+    15.447441,
+    47.028997,
+    5
+   ],
+   "want": [
+    "Am Mühlengrund"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Zur Bildereiche, Tulln an der Donau",
+   "near": [
+    16.05651,
+    48.363366,
+    5
+   ],
+   "want": [
+    "Zur Bildereiche"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Willemerstraße, Linz",
+   "near": [
+    14.315328,
+    48.294146,
+    5
+   ],
+   "want": [
+    "Willemerstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Feldaistweg, Wartberg ob der Aist",
+   "near": [
+    14.520537,
+    48.342445,
+    5
+   ],
+   "want": [
+    "Feldaistweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Martin-Knoller-Straße, Volders",
+   "near": [
+    11.560932,
+    47.285538,
+    5
+   ],
+   "want": [
+    "Martin-Knoller-Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Orterweg, Unterach am Attersee",
+   "near": [
+    13.430027,
+    47.806654,
+    5
+   ],
+   "want": [
+    "Orterweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Brandner Straße, Brand",
+   "near": [
+    9.751196,
+    47.116839,
+    5
+   ],
+   "want": [
+    "Brandner Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Riemerbergweg, Bad Schwanberg",
+   "near": [
+    15.244874,
+    46.781566,
+    5
+   ],
+   "want": [
+    "Riemerbergweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Töpferweg, Perg",
+   "near": [
+    14.635059,
+    48.248965,
+    5
+   ],
+   "want": [
+    "Töpferweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Sießreithstraße, Bad Aussee",
+   "near": [
+    13.785504,
+    47.597666,
+    5
+   ],
+   "want": [
+    "Sießreithstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Messnerweg, Wettmannstätten",
+   "near": [
+    15.401256,
+    46.820298,
+    5
+   ],
+   "want": [
+    "Messnerweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Pulpitscher Weg, Velden",
+   "near": [
+    14.032589,
+    46.572918,
+    5
+   ],
+   "want": [
+    "Pulpitscher Weg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Feistritz Radweg, St. Kathrein am Hauenstein",
+   "near": [
+    15.706778,
+    47.46326,
+    5
+   ],
+   "want": [
+    "Feistritz Radweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Marcotelstraße, Fischamend",
+   "near": [
+    16.626257,
+    48.115768,
+    5
+   ],
+   "want": [
+    "Marcotelstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Forstmeile, Vomp",
+   "near": [
+    11.685218,
+    47.347392,
+    5
+   ],
+   "want": [
+    "Forstmeile"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Bayernstraße, Wals-Siezenheim",
+   "near": [
+    12.979533,
+    47.815142,
+    5
+   ],
+   "want": [
+    "Bayernstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Schattberg, Maria Alm am Steinernen Meer",
+   "near": [
+    12.895793,
+    47.402583,
+    5
+   ],
+   "want": [
+    "Schattberg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Schollenstraße, Hohenems",
+   "near": [
+    9.696067,
+    47.382771,
+    5
+   ],
+   "want": [
+    "Schollenstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Dorfstraße, Warth",
+   "near": [
+    16.055972,
+    47.652721,
+    5
+   ],
+   "want": [
+    "Dorfstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Rotentalweg, Völs",
+   "near": [
+    11.331052,
+    47.247067,
+    5
+   ],
+   "want": [
+    "Rotentalweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Viktor Geramb-Straße, Seiersberg-Pirka",
+   "near": [
+    15.385257,
+    47.010641,
+    5
+   ],
+   "want": [
+    "Viktor Geramb-Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Dreulach, Hohenthurn",
+   "near": [
+    13.62066,
+    46.563914,
+    5
+   ],
+   "want": [
+    "Dreulach"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Dampfschiffstraße, Wien",
+   "near": [
+    16.388843,
+    48.212956,
+    5
+   ],
+   "want": [
+    "Dampfschiffstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Lassnig-Raunjak Weg, Globasnitz",
+   "near": [
+    14.696812,
+    46.553601,
+    5
+   ],
+   "want": [
+    "Lassnig-Raunjak Weg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kirschblütenweg, Neusiedl am See",
+   "near": [
+    16.855702,
+    47.948883,
+    5
+   ],
+   "want": [
+    "Kirschblütenweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hochstraße, Bad Leonfelden",
+   "near": [
+    14.293931,
+    48.516025,
+    5
+   ],
+   "want": [
+    "Hochstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Girlingstraße, Salzburg",
+   "near": [
+    13.009558,
+    47.810874,
+    5
+   ],
+   "want": [
+    "Girlingstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Feldgasse, Neusiedl am See",
+   "near": [
+    16.846179,
+    47.948466,
+    5
+   ],
+   "want": [
+    "Feldgasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Zirbenweg, Marchtrenk",
+   "near": [
+    14.093247,
+    48.182673,
+    5
+   ],
+   "want": [
+    "Zirbenweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Windflach, Schenkenfelden",
+   "near": [
+    14.373625,
+    48.503483,
+    5
+   ],
+   "want": [
+    "Windflach"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Vöglweg Edelberg, Kaindorf",
+   "near": [
+    15.882679,
+    47.227546,
+    5
+   ],
+   "want": [
+    "Vöglweg Edelberg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hallwang, Eberstalzell",
+   "near": [
+    14.027645,
+    48.0296,
+    5
+   ],
+   "want": [
+    "Hallwang"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Gösinggasse, Ternitz",
+   "near": [
+    16.016873,
+    47.743256,
+    5
+   ],
+   "want": [
+    "Gösinggasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Zubringer Bischofshofen, Bischofshofen",
+   "near": [
+    13.223619,
+    47.41011,
+    5
+   ],
+   "want": [
+    "Zubringer Bischofshofen"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Knielyweg, Leutschach an der Weinstraße",
+   "near": [
+    15.439266,
+    46.697776,
+    5
+   ],
+   "want": [
+    "Knielyweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Dorfplatz, Hohe Wand",
+   "near": [
+    16.079337,
+    47.807406,
+    5
+   ],
+   "want": [
+    "Dorfplatz"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Huberweg, Hitzendorf",
+   "near": [
+    15.316417,
+    47.066343,
+    5
+   ],
+   "want": [
+    "Huberweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Bliemhofweg, Salzburg",
+   "near": [
+    13.059343,
+    47.769652,
+    5
+   ],
+   "want": [
+    "Bliemhofweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Flurweg, Poggersdorf",
+   "near": [
+    14.429712,
+    46.649719,
+    5
+   ],
+   "want": [
+    "Flurweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Tauern Autobahn, Weißenstein",
+   "near": [
+    13.733903,
+    46.657238,
+    5
+   ],
+   "want": [
+    "Tauern Autobahn"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Landesbahnstraße, Mistelbach",
+   "near": [
+    16.564625,
+    48.56452,
+    5
+   ],
+   "want": [
+    "Landesbahnstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Arikoglstraße, Bad Goisern am Hallstättersee",
+   "near": [
+    13.646155,
+    47.612978,
+    5
+   ],
+   "want": [
+    "Arikoglstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Gaisberg Rundweg, Koppl",
+   "near": [
+    13.114964,
+    47.807139,
+    5
+   ],
+   "want": [
+    "Gaisberg Rundweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kurhausstraße, Schärding",
+   "near": [
+    13.428931,
+    48.454412,
+    5
+   ],
+   "want": [
+    "Kurhausstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Feldbacher Straße, St. Margarethen an der Raab",
+   "near": [
+    15.745259,
+    47.053895,
+    5
+   ],
+   "want": [
+    "Feldbacher Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Stubaier Höhenweg, Neustift im Stubaital",
+   "near": [
+    11.204832,
+    46.998317,
+    5
+   ],
+   "want": [
+    "Stubaier Höhenweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Roßbachstraße, Kirnberg an der Mank",
+   "near": [
+    15.325928,
+    48.071343,
+    5
+   ],
+   "want": [
+    "Roßbachstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kolmstraße, Rauris",
+   "near": [
+    12.98315,
+    47.069132,
+    5
+   ],
+   "want": [
+    "Kolmstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Habichtweg, Ansfelden",
+   "near": [
+    14.263049,
+    48.210938,
+    5
+   ],
+   "want": [
+    "Habichtweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Ungerweg, Gnas",
+   "near": [
+    15.81751,
+    46.841295,
+    5
+   ],
+   "want": [
+    "Ungerweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Dorfstraße, Ludesch",
+   "near": [
+    9.779094,
+    47.196553,
+    5
+   ],
+   "want": [
+    "Dorfstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Hauptstraße, Neustift-Innermanzing",
+   "near": [
+    15.905669,
+    48.152072,
+    5
+   ],
+   "want": [
+    "Hauptstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Franz Czak-Gasse, Stockerau",
+   "near": [
+    16.227739,
+    48.383168,
+    5
+   ],
+   "want": [
+    "Franz Czak-Gasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Gries-Puite, Lermoos",
+   "near": [
+    10.866721,
+    47.405767,
+    5
+   ],
+   "want": [
+    "Gries-Puite"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Valisera, St. Gallenkirch",
+   "near": [
+    9.939983,
+    46.986892,
+    5
+   ],
+   "want": [
+    "Valisera"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Weizer Straße, Gleisdorf",
+   "near": [
+    15.705098,
+    47.109812,
+    5
+   ],
+   "want": [
+    "Weizer Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kreuzweg, Bruck an der Mur",
+   "near": [
+    15.207641,
+    47.395051,
+    5
+   ],
+   "want": [
+    "Kreuzweg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Brandenberg, Brandenberg",
+   "near": [
+    11.883818,
+    47.486865,
+    5
+   ],
+   "want": [
+    "Brandenberg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kraihammerstraße, Eugendorf",
+   "near": [
+    13.128343,
+    47.865944,
+    5
+   ],
+   "want": [
+    "Kraihammerstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Strittfeldsiedlung, Steinbrunn/Štikapron",
+   "near": [
+    16.386908,
+    47.838417,
+    5
+   ],
+   "want": [
+    "Strittfeldsiedlung"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Johann-Kopfmüller-Straße, Tamsweg",
+   "near": [
+    13.809107,
+    47.131383,
+    5
+   ],
+   "want": [
+    "Johann-Kopfmüller-Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Triester Straße, Wien",
+   "near": [
+    16.334746,
+    48.14864,
+    5
+   ],
+   "want": [
+    "Triester Straße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Holzgasse, Schönberg am Kamp",
+   "near": [
+    15.672622,
+    48.514545,
+    5
+   ],
+   "want": [
+    "Holzgasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kindergartenstraße, Andau",
+   "near": [
+    17.036557,
+    47.772818,
+    5
+   ],
+   "want": [
+    "Kindergartenstraße"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Kapellenstraße, Wildon",
+   "near": [
+    15.47895,
+    46.880555,
+    5
+   ],
+   "want": [
+    "Kapellenstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Sallwastlweg",
+   "at": [
+    13.0517,
+    47.7598
+   ],
+   "near": [
+    13.040845,
+    47.749362,
+    5
+   ],
+   "want": [
+    "Sallwastlweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Karl-Lothringer-Straße",
+   "at": [
+    16.4302,
+    48.2883
+   ],
+   "near": [
+    16.416669,
+    48.297289,
+    5
+   ],
+   "want": [
+    "Karl-Lothringer-Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Kolmgraben",
+   "at": [
+    16.2063,
+    47.0316
+   ],
+   "near": [
+    16.219848,
+    47.040627,
+    5
+   ],
+   "want": [
+    "Kolmgraben"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Gspöttgraben",
+   "at": [
+    16.3018,
+    48.2543
+   ],
+   "near": [
+    16.313932,
+    48.257162,
+    5
+   ],
+   "want": [
+    "Gspöttgraben"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Karreralmweg",
+   "at": [
+    15.682,
+    47.6704
+   ],
+   "near": [
+    15.68965,
+    47.6795,
+    5
+   ],
+   "want": [
+    "Karreralmweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Heugasse",
+   "at": [
+    16.207,
+    47.92
+   ],
+   "near": [
+    16.220278,
+    47.924866,
+    5
+   ],
+   "want": [
+    "Heugasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Hanriederstraße",
+   "at": [
+    13.9921,
+    48.5668
+   ],
+   "near": [
+    13.990262,
+    48.572715,
+    5
+   ],
+   "want": [
+    "Hanriederstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Oberndorf",
+   "at": [
+    14.0697,
+    48.3661
+   ],
+   "near": [
+    14.068784,
+    48.359231,
+    5
+   ],
+   "want": [
+    "Oberndorf"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Neustiftgraben",
+   "at": [
+    14.6112,
+    47.8966
+   ],
+   "near": [
+    14.594741,
+    47.909905,
+    5
+   ],
+   "want": [
+    "Neustiftgraben"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Paulistraße",
+   "at": [
+    14.1318,
+    48.2508
+   ],
+   "near": [
+    14.125273,
+    48.238068,
+    5
+   ],
+   "want": [
+    "Paulistraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Unterdorf",
+   "at": [
+    9.9092,
+    47.3796
+   ],
+   "near": [
+    9.899805,
+    47.385918,
+    5
+   ],
+   "want": [
+    "Unterdorf"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Kapellenstraße",
+   "at": [
+    15.9843,
+    48.2546
+   ],
+   "near": [
+    15.968558,
+    48.264715,
+    5
+   ],
+   "want": [
+    "Kapellenstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Badergasse",
+   "at": [
+    11.8274,
+    47.3679
+   ],
+   "near": [
+    11.839677,
+    47.377045,
+    5
+   ],
+   "want": [
+    "Badergasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Steinrieglstraße",
+   "at": [
+    16.2816,
+    48.2787
+   ],
+   "near": [
+    16.272774,
+    48.266887,
+    5
+   ],
+   "want": [
+    "Steinrieglstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Grazer Straße",
+   "at": [
+    15.5582,
+    46.8039
+   ],
+   "near": [
+    15.558593,
+    46.797497,
+    5
+   ],
+   "want": [
+    "Grazer Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Reschenstraße",
+   "at": [
+    10.511,
+    46.8971
+   ],
+   "near": [
+    10.498713,
+    46.895658,
+    5
+   ],
+   "want": [
+    "Reschenstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Amselweg",
+   "at": [
+    13.7061,
+    46.7005
+   ],
+   "near": [
+    13.694736,
+    46.713591,
+    5
+   ],
+   "want": [
+    "Amselweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Gartengasse",
+   "at": [
+    15.9505,
+    48.7501
+   ],
+   "near": [
+    15.954353,
+    48.742536,
+    5
+   ],
+   "want": [
+    "Gartengasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Arlberg Schnellstraße",
+   "at": [
+    9.9912,
+    47.1353
+   ],
+   "near": [
+    9.972451,
+    47.129538,
+    5
+   ],
+   "want": [
+    "Arlberg Schnellstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Rosentalstraße",
+   "at": [
+    14.2287,
+    46.5272
+   ],
+   "near": [
+    14.210867,
+    46.529037,
+    5
+   ],
+   "want": [
+    "Rosentalstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Hochstraße",
+   "at": [
+    16.1611,
+    48.0799
+   ],
+   "near": [
+    16.175602,
+    48.091149,
+    5
+   ],
+   "want": [
+    "Hochstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Radetzkyplatz",
+   "at": [
+    16.3826,
+    48.2057
+   ],
+   "near": [
+    16.390449,
+    48.21086,
+    5
+   ],
+   "want": [
+    "Radetzkyplatz"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Holzinger Straße",
+   "at": [
+    13.841,
+    48.1913
+   ],
+   "near": [
+    13.83214,
+    48.200892,
+    5
+   ],
+   "want": [
+    "Holzinger Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Hahnwiesenweg",
+   "at": [
+    15.5214,
+    46.7516
+   ],
+   "near": [
+    15.537761,
+    46.762907,
+    5
+   ],
+   "want": [
+    "Hahnwiesenweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Feiglweg",
+   "at": [
+    15.8235,
+    46.9288
+   ],
+   "near": [
+    15.826929,
+    46.918739,
+    5
+   ],
+   "want": [
+    "Feiglweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Mitterweg",
+   "at": [
+    12.0988,
+    47.5174
+   ],
+   "near": [
+    12.090257,
+    47.531201,
+    5
+   ],
+   "want": [
+    "Mitterweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Stapfenstraße",
+   "at": [
+    14.0216,
+    47.9571
+   ],
+   "near": [
+    14.006443,
+    47.950943,
+    5
+   ],
+   "want": [
+    "Stapfenstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Buchauer Straße",
+   "at": [
+    14.6276,
+    47.6944
+   ],
+   "near": [
+    14.616008,
+    47.68813,
+    5
+   ],
+   "want": [
+    "Buchauer Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Schloßgasse",
+   "at": [
+    13.4402,
+    48.4502
+   ],
+   "near": [
+    13.430388,
+    48.456999,
+    5
+   ],
+   "want": [
+    "Schloßgasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Wiener Neustädter Straße",
+   "at": [
+    16.2779,
+    47.8616
+   ],
+   "near": [
+    16.271131,
+    47.872283,
+    5
+   ],
+   "want": [
+    "Wiener Neustädter Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Innviertler Straße",
+   "at": [
+    13.8438,
+    48.2375
+   ],
+   "near": [
+    13.83232,
+    48.230529,
+    5
+   ],
+   "want": [
+    "Innviertler Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Terrassengasse",
+   "at": [
+    16.1012,
+    48.1933
+   ],
+   "near": [
+    16.098053,
+    48.182699,
+    5
+   ],
+   "want": [
+    "Terrassengasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Berchtesgadener Straße",
+   "at": [
+    13.0357,
+    47.7754
+   ],
+   "near": [
+    13.038874,
+    47.763203,
+    5
+   ],
+   "want": [
+    "Berchtesgadener Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Oberfeldstraße",
+   "at": [
+    14.0197,
+    48.1949
+   ],
+   "near": [
+    14.026809,
+    48.18521,
+    5
+   ],
+   "want": [
+    "Oberfeldstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Krenaer Straße",
+   "at": [
+    13.616,
+    48.3252
+   ],
+   "near": [
+    13.631313,
+    48.316791,
+    5
+   ],
+   "want": [
+    "Krenaer Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Waldrunde",
+   "at": [
+    15.6743,
+    48.8703
+   ],
+   "near": [
+    15.662969,
+    48.873253,
+    5
+   ],
+   "want": [
+    "Waldrunde"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Sonnleiten",
+   "at": [
+    15.3658,
+    47.1648
+   ],
+   "near": [
+    15.377283,
+    47.162253,
+    5
+   ],
+   "want": [
+    "Sonnleiten"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Pernzellerstraße",
+   "at": [
+    14.2441,
+    47.9257
+   ],
+   "near": [
+    14.246908,
+    47.933733,
+    5
+   ],
+   "want": [
+    "Pernzellerstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Spittelauer Lände",
+   "at": [
+    16.3674,
+    48.2401
+   ],
+   "near": [
+    16.360887,
+    48.232169,
+    5
+   ],
+   "want": [
+    "Spittelauer Lände"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Lessiakgasse",
+   "at": [
+    16.4656,
+    48.2216
+   ],
+   "near": [
+    16.445622,
+    48.231863,
+    5
+   ],
+   "want": [
+    "Lessiakgasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Roseggerstraße",
+   "at": [
+    9.64,
+    47.444
+   ],
+   "near": [
+    9.65257,
+    47.432256,
+    5
+   ],
+   "want": [
+    "Roseggerstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Falkstraße",
+   "at": [
+    11.3876,
+    47.2862
+   ],
+   "near": [
+    11.403498,
+    47.276758,
+    5
+   ],
+   "want": [
+    "Falkstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Sonnwendgasse",
+   "at": [
+    15.597,
+    48.2884
+   ],
+   "near": [
+    15.610085,
+    48.274523,
+    5
+   ],
+   "want": [
+    "Sonnwendgasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Waldstraße",
+   "at": [
+    15.8405,
+    48.5247
+   ],
+   "near": [
+    15.860019,
+    48.514332,
+    5
+   ],
+   "want": [
+    "Waldstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Triebener Straße",
+   "at": [
+    14.496,
+    47.307
+   ],
+   "near": [
+    14.486543,
+    47.304992,
+    5
+   ],
+   "want": [
+    "Triebener Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Egelseestraße",
+   "at": [
+    9.5672,
+    47.239
+   ],
+   "near": [
+    9.575869,
+    47.237624,
+    5
+   ],
+   "want": [
+    "Egelseestraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Mariatroster Straße",
+   "at": [
+    15.4981,
+    47.1137
+   ],
+   "near": [
+    15.507362,
+    47.125279,
+    5
+   ],
+   "want": [
+    "Mariatroster Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Sankt-Peter-Pfarrweg",
+   "at": [
+    15.4618,
+    47.0554
+   ],
+   "near": [
+    15.471978,
+    47.061711,
+    5
+   ],
+   "want": [
+    "Sankt-Peter-Pfarrweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Haizingerstraße",
+   "at": [
+    13.9846,
+    48.3642
+   ],
+   "near": [
+    14.003831,
+    48.363504,
+    5
+   ],
+   "want": [
+    "Haizingerstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Wiesensiedlung",
+   "at": [
+    16.6796,
+    48.11
+   ],
+   "near": [
+    16.678485,
+    48.110286,
+    5
+   ],
+   "want": [
+    "Wiesensiedlung"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Grillenberg",
+   "at": [
+    14.6906,
+    48.0759
+   ],
+   "near": [
+    14.684654,
+    48.086222,
+    5
+   ],
+   "want": [
+    "Grillenberg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Güterweg Wies",
+   "at": [
+    15.3335,
+    48.1142
+   ],
+   "near": [
+    15.322999,
+    48.101852,
+    5
+   ],
+   "want": [
+    "Güterweg Wies"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Angela-Stadtherr-Gasse",
+   "at": [
+    16.4261,
+    48.1656
+   ],
+   "near": [
+    16.424728,
+    48.173903,
+    5
+   ],
+   "want": [
+    "Angela-Stadtherr-Gasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Lina-Weitlaner-Weg",
+   "at": [
+    14.1385,
+    48.0581
+   ],
+   "near": [
+    14.125577,
+    48.059154,
+    5
+   ],
+   "want": [
+    "Lina-Weitlaner-Weg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Reichenauer Straße",
+   "at": [
+    11.4242,
+    47.2855
+   ],
+   "near": [
+    11.41769,
+    47.274304,
+    5
+   ],
+   "want": [
+    "Reichenauer Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Ahornweg",
+   "at": [
+    16.3088,
+    47.9807
+   ],
+   "near": [
+    16.324766,
+    47.972773,
+    5
+   ],
+   "want": [
+    "Ahornweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Halden",
+   "at": [
+    9.7764,
+    47.5193
+   ],
+   "near": [
+    9.759988,
+    47.528334,
+    5
+   ],
+   "want": [
+    "Halden"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Rußberg",
+   "at": [
+    13.5127,
+    47.5883
+   ],
+   "near": [
+    13.509396,
+    47.602999,
+    5
+   ],
+   "want": [
+    "Rußberg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Töbele",
+   "at": [
+    10.0519,
+    47.4139
+   ],
+   "near": [
+    10.042626,
+    47.424158,
+    5
+   ],
+   "want": [
+    "Töbele"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Heilbadstraße",
+   "at": [
+    11.2111,
+    47.3324
+   ],
+   "near": [
+    11.194144,
+    47.339656,
+    5
+   ],
+   "want": [
+    "Heilbadstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Jassingweg",
+   "at": [
+    15.0229,
+    47.3476
+   ],
+   "near": [
+    15.030324,
+    47.350467,
+    5
+   ],
+   "want": [
+    "Jassingweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Müllner Hauptstraße",
+   "at": [
+    13.0302,
+    47.8121
+   ],
+   "near": [
+    13.030293,
+    47.806563,
+    5
+   ],
+   "want": [
+    "Müllner Hauptstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Milchhausstraße",
+   "at": [
+    16.6504,
+    48.4688
+   ],
+   "near": [
+    16.649079,
+    48.465343,
+    5
+   ],
+   "want": [
+    "Milchhausstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Oberhofstraße",
+   "at": [
+    14.6117,
+    47.6853
+   ],
+   "near": [
+    14.613828,
+    47.68172,
+    5
+   ],
+   "want": [
+    "Oberhofstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Kalabrunnstraße",
+   "at": [
+    15.4703,
+    48.228
+   ],
+   "near": [
+    15.489873,
+    48.214523,
+    5
+   ],
+   "want": [
+    "Kalabrunnstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Neu-Scharnstein",
+   "at": [
+    13.9711,
+    47.8927
+   ],
+   "near": [
+    13.960307,
+    47.906705,
+    5
+   ],
+   "want": [
+    "Neu-Scharnstein"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Fleminggasse",
+   "at": [
+    15.6763,
+    48.2149
+   ],
+   "near": [
+    15.660487,
+    48.210226,
+    5
+   ],
+   "want": [
+    "Fleminggasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Nikolaus-Gassner-Promenade",
+   "at": [
+    12.7745,
+    47.3299
+   ],
+   "near": [
+    12.792857,
+    47.322275,
+    5
+   ],
+   "want": [
+    "Nikolaus-Gassner-Promenade"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Trettnigstraße",
+   "at": [
+    14.2913,
+    46.6513
+   ],
+   "near": [
+    14.28656,
+    46.640481,
+    5
+   ],
+   "want": [
+    "Trettnigstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Dachsteinhöhlenstraße",
+   "at": [
+    13.6758,
+    47.5524
+   ],
+   "near": [
+    13.684412,
+    47.552547,
+    5
+   ],
+   "want": [
+    "Dachsteinhöhlenstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Spieldorferstraße",
+   "at": [
+    14.0039,
+    48.0218
+   ],
+   "near": [
+    13.986669,
+    48.029162,
+    5
+   ],
+   "want": [
+    "Spieldorferstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Waldweg",
+   "at": [
+    9.8535,
+    47.1031
+   ],
+   "near": [
+    9.864014,
+    47.090067,
+    5
+   ],
+   "want": [
+    "Waldweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Wernberger Straße",
+   "at": [
+    13.9211,
+    46.6134
+   ],
+   "near": [
+    13.917824,
+    46.619904,
+    5
+   ],
+   "want": [
+    "Wernberger Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Zwieselalmweg",
+   "at": [
+    13.457,
+    47.5433
+   ],
+   "near": [
+    13.464064,
+    47.544034,
+    5
+   ],
+   "want": [
+    "Zwieselalmweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Müllerweg",
+   "at": [
+    11.6691,
+    47.3248
+   ],
+   "near": [
+    11.674026,
+    47.338758,
+    5
+   ],
+   "want": [
+    "Müllerweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Steinriegelsiedlung",
+   "at": [
+    16.5146,
+    48.0287
+   ],
+   "near": [
+    16.496229,
+    48.035117,
+    5
+   ],
+   "want": [
+    "Steinriegelsiedlung"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Landstraße",
+   "at": [
+    16.9497,
+    48.136
+   ],
+   "near": [
+    16.938737,
+    48.145874,
+    5
+   ],
+   "want": [
+    "Landstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Pyhrnstraße",
+   "at": [
+    14.0987,
+    47.9131
+   ],
+   "near": [
+    14.11018,
+    47.915905,
+    5
+   ],
+   "want": [
+    "Pyhrnstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "West Autobahn",
+   "at": [
+    15.8856,
+    48.1829
+   ],
+   "near": [
+    15.875795,
+    48.171897,
+    5
+   ],
+   "want": [
+    "West Autobahn"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Auweg",
+   "at": [
+    12.3083,
+    47.5025
+   ],
+   "near": [
+    12.325116,
+    47.514041,
+    5
+   ],
+   "want": [
+    "Auweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Innkreis Autobahn",
+   "at": [
+    13.6846,
+    48.1962
+   ],
+   "near": [
+    13.687918,
+    48.184925,
+    5
+   ],
+   "want": [
+    "Innkreis Autobahn"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Bürgerspitalplatz",
+   "at": [
+    15.0809,
+    48.1713
+   ],
+   "near": [
+    15.082795,
+    48.176322,
+    5
+   ],
+   "want": [
+    "Bürgerspitalplatz"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Alpbellaweg",
+   "at": [
+    9.9272,
+    46.9869
+   ],
+   "near": [
+    9.919777,
+    46.973591,
+    5
+   ],
+   "want": [
+    "Alpbellaweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Wiener Straße",
+   "at": [
+    16.4403,
+    47.9142
+   ],
+   "near": [
+    16.426442,
+    47.924438,
+    5
+   ],
+   "want": [
+    "Wiener Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Hauptstraße",
+   "at": [
+    13.5142,
+    46.8094
+   ],
+   "near": [
+    13.50928,
+    46.817186,
+    5
+   ],
+   "want": [
+    "Hauptstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Leopold Radl-Straße",
+   "at": [
+    16.6836,
+    48.2695
+   ],
+   "near": [
+    16.701598,
+    48.264485,
+    5
+   ],
+   "want": [
+    "Leopold Radl-Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Kehrstraße",
+   "at": [
+    9.5868,
+    47.2295
+   ],
+   "near": [
+    9.581059,
+    47.221135,
+    5
+   ],
+   "want": [
+    "Kehrstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Holzgasse",
+   "at": [
+    16.3162,
+    48.3035
+   ],
+   "near": [
+    16.296506,
+    48.315491,
+    5
+   ],
+   "want": [
+    "Holzgasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Ranalter Straße",
+   "at": [
+    11.233,
+    47.0295
+   ],
+   "near": [
+    11.227594,
+    47.039284,
+    5
+   ],
+   "want": [
+    "Ranalter Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Josef-Brandstätter-Straße",
+   "at": [
+    13.0323,
+    47.8175
+   ],
+   "near": [
+    13.02532,
+    47.827735,
+    5
+   ],
+   "want": [
+    "Josef-Brandstätter-Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Kirchensteig",
+   "at": [
+    13.8213,
+    46.614
+   ],
+   "near": [
+    13.833341,
+    46.618398,
+    5
+   ],
+   "want": [
+    "Kirchensteig"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Kaserngasse",
+   "at": [
+    13.0284,
+    48.2632
+   ],
+   "near": [
+    13.036969,
+    48.256096,
+    5
+   ],
+   "want": [
+    "Kaserngasse"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Gustav-Kramer-Straße",
+   "at": [
+    15.2811,
+    47.4085
+   ],
+   "near": [
+    15.279673,
+    47.421668,
+    5
+   ],
+   "want": [
+    "Gustav-Kramer-Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Conrad-von-Hötzendorf-Straße",
+   "at": [
+    15.1277,
+    47.054
+   ],
+   "near": [
+    15.138687,
+    47.054264,
+    5
+   ],
+   "want": [
+    "Conrad-von-Hötzendorf-Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Rasermühlweg",
+   "at": [
+    15.5755,
+    47.1977
+   ],
+   "near": [
+    15.579396,
+    47.186042,
+    5
+   ],
+   "want": [
+    "Rasermühlweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Eiberg",
+   "at": [
+    12.1953,
+    47.5182
+   ],
+   "near": [
+    12.181322,
+    47.532898,
+    5
+   ],
+   "want": [
+    "Eiberg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Waldweg",
+   "at": [
+    15.0702,
+    47.049
+   ],
+   "near": [
+    15.070272,
+    47.048556,
+    5
+   ],
+   "want": [
+    "Waldweg"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Türkenstraße",
+   "at": [
+    16.1613,
+    48.3297
+   ],
+   "near": [
+    16.180322,
+    48.325369,
+    5
+   ],
+   "want": [
+    "Türkenstraße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Wagner-Jauregg-Straße",
+   "at": [
+    15.4147,
+    47.0264
+   ],
+   "near": [
+    15.418062,
+    47.035245,
+    5
+   ],
+   "want": [
+    "Wagner-Jauregg-Straße"
+   ]
+  },
+  {
+   "g": "street on map",
+   "q": "Plöckenpass Straße",
+   "at": [
+    12.9802,
+    46.6944
+   ],
+   "near": [
+    12.994698,
+    46.690273,
+    5
+   ],
+   "want": [
+    "Plöckenpass Straße"
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Landhaus Maria Grün Frastanz",
+   "near": [
+    9.595272,
+    47.228849,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Haus Leismüller Irene Scharnitz",
+   "near": [
+    11.265799,
+    47.385078,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Selchhütt'n Klagenfurt am Wörthersee",
+   "near": [
+    14.364197,
+    46.631985,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Ararat Wien",
+   "near": [
+    16.376308,
+    48.188857,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Turmstub'n Tweng",
+   "near": [
+    13.561665,
+    47.247472,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Gampenbar St. Anton am Arlberg",
+   "near": [
+    10.250344,
+    47.137237,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Voisthaler Hütte Thörl",
+   "near": [
+    15.180945,
+    47.61229,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Wandererkapelle Kötschach-Mauthen",
+   "near": [
+    13.0151,
+    46.67505,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Gasthaus Seestüberl Vorauer St. Pantaleon",
+   "near": [
+    12.893598,
+    48.024294,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Pfarrkirche Payerbach Payerbach",
+   "near": [
+    15.862548,
+    47.691407,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Kinderhotel Felben Mittersill",
+   "near": [
+    12.490797,
+    47.277084,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Dr. Elke Spreizer Fürstenfeld",
+   "near": [
+    16.077528,
+    47.049345,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Kreuzweg Station XII Vorderweißenbach",
+   "near": [
+    14.159218,
+    48.56025,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "St.Ägyd Bernhardsthal",
+   "near": [
+    16.869701,
+    48.692126,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "NÖ. Landeskindergarten Höflein an der Donau",
+   "near": [
+    16.26831,
+    48.350344,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Neualm Söll",
+   "near": [
+    12.249858,
+    47.499841,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Bar Hazienda Lofer",
+   "near": [
+    12.69477,
+    47.582851,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "​Dr. Wolfgang Koits Linz",
+   "near": [
+    14.313701,
+    48.294491,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Adalbert-Welte-Saal Frastanz",
+   "near": [
+    9.630896,
+    47.218406,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Weinhof Parzer Oberfucha",
+   "near": [
+    15.633625,
+    48.378647,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Parkplatz Excelsior Sankt Gilgen",
+   "near": [
+    13.367098,
+    47.763977,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Schilcher´s Eierautomat Neuhofen im Innkreis",
+   "near": [
+    13.473368,
+    48.188711,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Pfarrkirche Sankt Anton im Montafon Sankt Anton im Montafon",
+   "near": [
+    9.863443,
+    47.114988,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Haus Alexander Tux",
+   "near": [
+    11.729595,
+    47.157653,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Moos/Lassing Trojach Lassing",
+   "near": [
+    14.240099,
+    47.536355,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Pfarrkirche hl. Sigismund Krensdorf",
+   "near": [
+    16.416118,
+    47.783664,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Postpartner 2572, Nah & Frisch Halbwax Kaumberg",
+   "near": [
+    15.898148,
+    48.024047,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "SBS Bestattung Steyr",
+   "near": [
+    14.422429,
+    48.044642,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Autohaus Priewasser Audi Ried im Innkreis",
+   "near": [
+    13.477866,
+    48.203384,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Danielas Haarwelt Altheim",
+   "near": [
+    13.231932,
+    48.250062,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Restaurant Marswiese Wien",
+   "near": [
+    16.276359,
+    48.239401,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Caritas - Familienhilfe Scheibbs",
+   "near": [
+    15.163062,
+    48.006781,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Armelenhütte Oetz",
+   "near": [
+    10.893521,
+    47.179743,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Tiereck Poldi Perg",
+   "near": [
+    14.630249,
+    48.247462,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Pestkreuz Großengersdorf",
+   "near": [
+    16.565424,
+    48.359512,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Garten der Provence Wien",
+   "near": [
+    16.473653,
+    48.238923,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Hotel Mesnerwirt Westendorf",
+   "near": [
+    12.21439,
+    47.431816,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "KFZ Handel Tieber Michael Gleisdorf",
+   "near": [
+    15.719153,
+    47.102967,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Mensa der mdw Wien",
+   "near": [
+    16.385848,
+    48.202573,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Loris Parfum Wien",
+   "near": [
+    16.344497,
+    48.183707,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Dr. Andras Lackner Liezen",
+   "near": [
+    14.243023,
+    47.566862,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "DiWan Backshop Wien",
+   "near": [
+    16.375442,
+    48.177199,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Wetter-Kapelle Frohnleiten",
+   "near": [
+    15.311562,
+    47.287602,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Elisabeth Wien",
+   "near": [
+    16.378151,
+    48.207723,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Salzburger Sparkasse Braunau-Neustadt Braunau am Inn",
+   "near": [
+    13.034329,
+    48.245209,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Brautsalon Gleisdorf Gleisdorf",
+   "near": [
+    15.706712,
+    47.104754,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Dr. Michael Streitmayer Kraubath",
+   "near": [
+    14.942139,
+    47.304199,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Nagelstudio T-Nails American Style Wörgl",
+   "near": [
+    12.064472,
+    47.487514,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Freiwillige Feuerwehr Großweikersdorf",
+   "near": [
+    15.955348,
+    48.483335,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Schmollgruber Wien",
+   "near": [
+    16.356649,
+    48.204322,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Trailpark Sattledt Sattledt",
+   "near": [
+    14.068656,
+    48.079484,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Beri Kreuz Kirchberg am Walde",
+   "near": [
+    15.107739,
+    48.719633,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Campingplatz Seespitz Breitenwang",
+   "near": [
+    10.787254,
+    47.481622,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Friseur Anna Kolb Wals-Siezenheim",
+   "near": [
+    12.985171,
+    47.811116,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Blumen Erlauer Preding",
+   "near": [
+    15.408485,
+    46.856379,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Landesmusikschule Westliches Mittelgebirge Mutters",
+   "near": [
+    11.376629,
+    47.227427,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Sand und mehr Graz",
+   "near": [
+    15.490365,
+    47.104512,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Gesundheitshotel Klosterberg Langschlag",
+   "near": [
+    14.887211,
+    48.57837,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Jubiläumswarte Bad Vöslau",
+   "near": [
+    16.197416,
+    47.973167,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Jägerkreuz Schrattenthal",
+   "near": [
+    15.901808,
+    48.75232,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Spielplatz Egelsee Krems an der Donau",
+   "near": [
+    15.548116,
+    48.421569,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Medizinal Drogerie Wörndl OEG Salzburg",
+   "near": [
+    13.042329,
+    47.800672,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "ing.f.kuss Graz",
+   "near": [
+    15.41467,
+    47.102772,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Wassertankstelle Kötschach-Mauthen",
+   "near": [
+    12.968004,
+    46.715298,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "McDonald's Wiener Neustadt",
+   "near": [
+    16.247071,
+    47.843931,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "ROUTE 69 Leutschach an der Weinstraße",
+   "near": [
+    15.438746,
+    46.670378,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Stiftshof Salzburg",
+   "near": [
+    13.044105,
+    47.797318,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Playmobil Funstore Vösendorf",
+   "near": [
+    16.318347,
+    48.111987,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Burger & Sweets Wien",
+   "near": [
+    16.305652,
+    48.19685,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Blocksauna Wien",
+   "near": [
+    16.432336,
+    48.226333,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Evangelisches Gemeindehaus Innsbruck",
+   "near": [
+    11.402127,
+    47.276527,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Holy & Holy Wien",
+   "near": [
+    16.365616,
+    48.260183,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Haus Gabriele Leutasch",
+   "near": [
+    11.172785,
+    47.386258,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Pumptrack Reutte Reutte",
+   "near": [
+    10.724187,
+    47.491526,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Bücherzelle Breitenau am Hochlantsch",
+   "near": [
+    15.428998,
+    47.390831,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Peraugymnasium Villach Villach",
+   "near": [
+    13.846127,
+    46.610419,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "St. Martin im Mühlkreis St. Martin im Mühlkreis",
+   "near": [
+    14.038632,
+    48.416351,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Cafe Dommayer Wien",
+   "near": [
+    16.298795,
+    48.186999,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Kebap Island Münchendorf",
+   "near": [
+    16.37985,
+    48.033972,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Zur Blüte CBD Shop Innsbruck",
+   "near": [
+    11.376748,
+    47.263567,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Walburgakapelle Vomp",
+   "near": [
+    11.558698,
+    47.399943,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Fleischerei Oberer Mureck",
+   "near": [
+    15.773187,
+    46.707266,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Klejch Fly Fishing & Outdoor Wien",
+   "near": [
+    16.316228,
+    48.212088,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Müller Wien",
+   "near": [
+    16.37667,
+    48.177551,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "JuRa Mutters - Jugendraum Mutters Mutters",
+   "near": [
+    11.377582,
+    47.227049,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Hallenbad Dobersberg Dobersberg",
+   "near": [
+    15.319641,
+    48.913007,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Osteitis-Zentrum Döbling Wien",
+   "near": [
+    16.359589,
+    48.239344,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Nußbach Ortsmitte Nußbach",
+   "near": [
+    14.162806,
+    47.972029,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Autocenter Blazej Eberndorf",
+   "near": [
+    14.631637,
+    46.634676,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Dr. Stefanos Karathanassis Graz",
+   "near": [
+    15.441713,
+    47.078973,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Waldbar Hallstatt",
+   "near": [
+    13.62544,
+    47.56669,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Lackner Outlet Kitzbühel",
+   "near": [
+    12.386203,
+    47.455818,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Black Coffee-Stables Dalaas",
+   "near": [
+    10.006145,
+    47.125463,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "bank99 Wien",
+   "near": [
+    16.293004,
+    48.195565,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "AZ Linz Linz",
+   "near": [
+    14.281059,
+    48.316074,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Babywald Spannberg Spannberg",
+   "near": [
+    16.715161,
+    48.458628,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Panoramahotel Garni St. Johann in Tirol",
+   "near": [
+    12.425595,
+    47.521076,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Ardning Harsbachsiedlung Ardning",
+   "near": [
+    14.372783,
+    47.589318,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "Weißes Rössl Spittal an der Drau",
+   "near": [
+    13.496352,
+    46.797601,
+    0.5
+   ]
+  },
+  {
+   "g": "object",
+   "q": "St. Rosalia Zistersdorf",
+   "near": [
+    16.759695,
+    48.526258,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Weinkönig",
+   "at": [
+    14.2959,
+    46.6172
+   ],
+   "near": [
+    14.306957,
+    46.622995,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Kulturlandschafts.Welten Mitterstall",
+   "at": [
+    11.886,
+    47.1651
+   ],
+   "near": [
+    11.897803,
+    47.16705,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "St. Peter im Sulmtal",
+   "at": [
+    15.2656,
+    46.7622
+   ],
+   "near": [
+    15.250474,
+    46.757666,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr. Feridoun Asadian-Chalshtari",
+   "at": [
+    16.3518,
+    48.1937
+   ],
+   "near": [
+    16.333996,
+    48.19041,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Nationalpark Apotheke Molln",
+   "at": [
+    14.25,
+    47.8737
+   ],
+   "near": [
+    14.254578,
+    47.884118,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Gasthaus Slon",
+   "at": [
+    16.078,
+    48.6973
+   ],
+   "near": [
+    16.073116,
+    48.707013,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Kurpark",
+   "at": [
+    14.0447,
+    46.6076
+   ],
+   "near": [
+    14.042764,
+    46.613473,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Balancier-8er",
+   "at": [
+    12.6439,
+    47.3882
+   ],
+   "near": [
+    12.657886,
+    47.384616,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "One Green Elephant",
+   "at": [
+    14.242,
+    48.2495
+   ],
+   "near": [
+    14.236489,
+    48.244216,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Springplatz",
+   "at": [
+    15.1309,
+    48.8693
+   ],
+   "near": [
+    15.113899,
+    48.864084,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Wanderparkplatz Wolfbachtal",
+   "at": [
+    12.9172,
+    47.281
+   ],
+   "near": [
+    12.931035,
+    47.273476,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Bico bello Drive in",
+   "at": [
+    14.5914,
+    46.6282
+   ],
+   "near": [
+    14.574999,
+    46.615078,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Weinbau Hoffmann",
+   "at": [
+    15.5994,
+    48.374
+   ],
+   "near": [
+    15.597969,
+    48.366296,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "GH Wöhs",
+   "at": [
+    13.5613,
+    48.515
+   ],
+   "near": [
+    13.551322,
+    48.510513,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Eurospar",
+   "at": [
+    14.9413,
+    48.5614
+   ],
+   "near": [
+    14.958817,
+    48.573778,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Ailem Kasap",
+   "at": [
+    9.6672,
+    47.3488
+   ],
+   "near": [
+    9.647952,
+    47.335159,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Peregrinimarterl",
+   "at": [
+    15.094,
+    48.7299
+   ],
+   "near": [
+    15.089114,
+    48.725676,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Zahnarzt Dr. Albert Gassner",
+   "at": [
+    14.6451,
+    48.2319
+   ],
+   "near": [
+    14.634564,
+    48.245122,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Kiesgewinnung Rhein",
+   "at": [
+    9.6749,
+    47.5137
+   ],
+   "near": [
+    9.670376,
+    47.504282,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "L'Osteria",
+   "at": [
+    11.341,
+    47.2496
+   ],
+   "near": [
+    11.325112,
+    47.256383,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Hubertuskapelle",
+   "at": [
+    16.33,
+    47.9639
+   ],
+   "near": [
+    16.340362,
+    47.962029,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Hl. Johannes Nepomuk",
+   "at": [
+    14.6645,
+    47.8573
+   ],
+   "near": [
+    14.665701,
+    47.858537,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Ferienwohnung Waser",
+   "at": [
+    14.7462,
+    48.2901
+   ],
+   "near": [
+    14.729037,
+    48.301556,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Buchwaldkreuz",
+   "at": [
+    16.4722,
+    47.6278
+   ],
+   "near": [
+    16.490792,
+    47.617067,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Die St. Georgerin",
+   "at": [
+    12.8233,
+    47.2819
+   ],
+   "near": [
+    12.823588,
+    47.286969,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Schrammkapelle",
+   "at": [
+    13.8079,
+    48.6785
+   ],
+   "near": [
+    13.813888,
+    48.684391,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Berghaus Außergschlöß",
+   "at": [
+    12.4735,
+    47.1386
+   ],
+   "near": [
+    12.470662,
+    47.127844,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Gedenkkreuz",
+   "at": [
+    10.6562,
+    47.4599
+   ],
+   "near": [
+    10.657361,
+    47.448761,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Volksschule",
+   "at": [
+    14.195,
+    47.7651
+   ],
+   "near": [
+    14.207005,
+    47.764338,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Hoisn Haus",
+   "at": [
+    14.2719,
+    47.8871
+   ],
+   "near": [
+    14.252808,
+    47.892963,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Bäckerei Schindl",
+   "at": [
+    15.7232,
+    48.0488
+   ],
+   "near": [
+    15.7407,
+    48.047286,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Parkplatz Friedhof",
+   "at": [
+    15.4599,
+    46.9722
+   ],
+   "near": [
+    15.477675,
+    46.958757,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "C. Becker",
+   "at": [
+    14.2897,
+    48.2917
+   ],
+   "near": [
+    14.286641,
+    48.302001,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Snacks & Drinks",
+   "at": [
+    15.5949,
+    48.4009
+   ],
+   "near": [
+    15.605406,
+    48.409865,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Laserei",
+   "at": [
+    13.9435,
+    47.8526
+   ],
+   "near": [
+    13.956519,
+    47.855601,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Glorious Bastards",
+   "at": [
+    11.3862,
+    47.2591
+   ],
+   "near": [
+    11.380092,
+    47.255501,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Zur Post",
+   "at": [
+    12.6929,
+    47.5796
+   ],
+   "near": [
+    12.692373,
+    47.586629,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "bank99",
+   "at": [
+    15.9987,
+    46.6837
+   ],
+   "near": [
+    15.988578,
+    46.687702,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Schein",
+   "at": [
+    14.6465,
+    47.1815
+   ],
+   "near": [
+    14.639242,
+    47.171274,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Lili's Kitchen",
+   "at": [
+    16.3886,
+    48.1968
+   ],
+   "near": [
+    16.400082,
+    48.193531,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Uhren Schmuck Optik Zieser",
+   "at": [
+    13.6947,
+    46.7963
+   ],
+   "near": [
+    13.703329,
+    46.800463,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Besucherparkplatz",
+   "at": [
+    15.8807,
+    48.3418
+   ],
+   "near": [
+    15.886083,
+    48.354728,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Statzinger Brot",
+   "at": [
+    16.2446,
+    47.827
+   ],
+   "near": [
+    16.243713,
+    47.812563,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr. Romana Slapakova",
+   "at": [
+    10.5713,
+    47.1563
+   ],
+   "near": [
+    10.572259,
+    47.143238,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Gollnerkreuz",
+   "at": [
+    15.7351,
+    48.3246
+   ],
+   "near": [
+    15.738491,
+    48.323158,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Freiwillige Feuerwehr der Stadt Retz",
+   "at": [
+    15.9807,
+    48.7624
+   ],
+   "near": [
+    15.961411,
+    48.759754,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Rathaus Marktgemeinde Finkenstein",
+   "at": [
+    13.8818,
+    46.5703
+   ],
+   "near": [
+    13.867944,
+    46.566691,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Freizeitanlage Gallneukirchen",
+   "at": [
+    14.4194,
+    48.3491
+   ],
+   "near": [
+    14.406512,
+    48.357996,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Chez Roland",
+   "at": [
+    13.0502,
+    47.8135
+   ],
+   "near": [
+    13.046509,
+    47.800999,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Weingut Schlumberger",
+   "at": [
+    16.2129,
+    47.9805
+   ],
+   "near": [
+    16.211226,
+    47.974733,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Parkplatz Excelsior",
+   "at": [
+    13.3811,
+    47.7768
+   ],
+   "near": [
+    13.367098,
+    47.763977,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Römer Apotheke",
+   "at": [
+    15.5852,
+    48.3872
+   ],
+   "near": [
+    15.581283,
+    48.391766,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr. Christina Haas",
+   "at": [
+    16.3884,
+    48.302
+   ],
+   "near": [
+    16.407913,
+    48.302311,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Piratin",
+   "at": [
+    16.3554,
+    48.209
+   ],
+   "near": [
+    16.348937,
+    48.205161,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Zum Radhaus",
+   "at": [
+    14.006,
+    46.5934
+   ],
+   "near": [
+    14.020147,
+    46.591419,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Weißes Kreuz",
+   "at": [
+    14.371,
+    48.1911
+   ],
+   "near": [
+    14.362047,
+    48.201057,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Donaublick",
+   "at": [
+    14.8509,
+    48.2289
+   ],
+   "near": [
+    14.853658,
+    48.226845,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "MORIZ x Veganista Pop-up",
+   "at": [
+    16.3531,
+    48.2033
+   ],
+   "near": [
+    16.370909,
+    48.210308,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "MPREIS",
+   "at": [
+    12.5909,
+    46.7781
+   ],
+   "near": [
+    12.597034,
+    46.77069,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Pizza Service Hollywood",
+   "at": [
+    16.3464,
+    48.1635
+   ],
+   "near": [
+    16.348354,
+    48.149204,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Gedenkstätte und Museum Franz Jägerstätter",
+   "at": [
+    12.7631,
+    48.0922
+   ],
+   "near": [
+    12.773464,
+    48.096333,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr. Michael Mair",
+   "at": [
+    12.1834,
+    47.6722
+   ],
+   "near": [
+    12.1824,
+    47.681103,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "BAWAG PSK",
+   "at": [
+    16.1375,
+    47.9326
+   ],
+   "near": [
+    16.150331,
+    47.937999,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Moos/Lassing Trojach",
+   "at": [
+    14.2462,
+    47.5442
+   ],
+   "near": [
+    14.240099,
+    47.536355,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "carla Shop Gföhl",
+   "at": [
+    15.5086,
+    48.5242
+   ],
+   "near": [
+    15.493942,
+    48.519195,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Bank Austria",
+   "at": [
+    16.2928,
+    48.0926
+   ],
+   "near": [
+    16.284284,
+    48.086835,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "KFZ Neubauer",
+   "at": [
+    15.446,
+    46.7428
+   ],
+   "near": [
+    15.449504,
+    46.734312,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Fast Nails",
+   "at": [
+    15.4105,
+    47.0395
+   ],
+   "near": [
+    15.417158,
+    47.033446,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Kindergarten Helmahof III",
+   "at": [
+    16.5804,
+    48.3081
+   ],
+   "near": [
+    16.581457,
+    48.318023,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Wasserrad",
+   "at": [
+    15.7053,
+    47.8068
+   ],
+   "near": [
+    15.70766,
+    47.813869,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "George & Marie -Skybar",
+   "at": [
+    14.2948,
+    46.6297
+   ],
+   "near": [
+    14.307272,
+    46.623472,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr.med. Cornelia Scheikl-Jester",
+   "at": [
+    13.0691,
+    46.7356
+   ],
+   "near": [
+    13.082808,
+    46.739317,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Cafe Inspection",
+   "at": [
+    16.344,
+    48.2104
+   ],
+   "near": [
+    16.360666,
+    48.200744,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr. med. univ. Ruth Brus-Rödhammer",
+   "at": [
+    16.2763,
+    48.1418
+   ],
+   "near": [
+    16.268459,
+    48.148102,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Trötzmüller Garage - Tankstelle - Autowaschstraße",
+   "at": [
+    16.3488,
+    48.2004
+   ],
+   "near": [
+    16.329811,
+    48.199177,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Bestattung Walter e.U",
+   "at": [
+    16.5629,
+    48.0567
+   ],
+   "near": [
+    16.578672,
+    48.068385,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Übungsplatz der Fahrschule Laa",
+   "at": [
+    16.3776,
+    48.7032
+   ],
+   "near": [
+    16.383369,
+    48.715778,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Parkgarage Kulturbezirk",
+   "at": [
+    15.6232,
+    48.1997
+   ],
+   "near": [
+    15.630784,
+    48.200522,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Marina Rinaldi",
+   "at": [
+    16.3876,
+    48.1981
+   ],
+   "near": [
+    16.368828,
+    48.208827,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Erwin's Imbiss",
+   "at": [
+    15.3708,
+    46.9489
+   ],
+   "near": [
+    15.352693,
+    46.963601,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Dr.Obernberger Alois, Allgemeinmedizin",
+   "at": [
+    15.07,
+    48.1723
+   ],
+   "near": [
+    15.080198,
+    48.176414,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Sinkersee",
+   "at": [
+    12.3235,
+    46.8358
+   ],
+   "near": [
+    12.333319,
+    46.836622,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Bogensportparadies Waidring",
+   "at": [
+    12.6242,
+    47.5757
+   ],
+   "near": [
+    12.628411,
+    47.582065,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Than Thai Asia",
+   "at": [
+    15.4411,
+    47.0659
+   ],
+   "near": [
+    15.441161,
+    47.065109,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Stadtpolizei",
+   "at": [
+    14.8566,
+    48.1199
+   ],
+   "near": [
+    14.871209,
+    48.122513,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Tomann Optik",
+   "at": [
+    16.2227,
+    47.8021
+   ],
+   "near": [
+    16.241981,
+    47.813223,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Haus Rödlach",
+   "at": [
+    11.1218,
+    47.359
+   ],
+   "near": [
+    11.138273,
+    47.367261,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Parkplatz Kirche",
+   "at": [
+    14.37,
+    48.529
+   ],
+   "near": [
+    14.38531,
+    48.543511,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "MSi Lortzinggasse",
+   "at": [
+    16.3179,
+    48.1962
+   ],
+   "near": [
+    16.313931,
+    48.197813,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "PALACE BARBERSHOP",
+   "at": [
+    13.7046,
+    46.5459
+   ],
+   "near": [
+    13.707754,
+    46.549739,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Noodle King",
+   "at": [
+    15.2876,
+    47.4492
+   ],
+   "near": [
+    15.291301,
+    47.44435,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "zur Schönen Aussicht",
+   "at": [
+    16.1675,
+    47.5996
+   ],
+   "near": [
+    16.159038,
+    47.602901,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Weinhandlung Steurer und Sohn GmbH",
+   "at": [
+    16.3878,
+    47.853
+   ],
+   "near": [
+    16.382382,
+    47.865575,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Post Abholstation",
+   "at": [
+    16.4242,
+    48.2275
+   ],
+   "near": [
+    16.442625,
+    48.234907,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Buswendeplatz",
+   "at": [
+    12.3029,
+    46.9031
+   ],
+   "near": [
+    12.295824,
+    46.912172,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Relax an der Au",
+   "at": [
+    13.998,
+    48.1313
+   ],
+   "near": [
+    13.999314,
+    48.143195,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Sonntagsalm",
+   "at": [
+    12.2393,
+    47.2869
+   ],
+   "near": [
+    12.221895,
+    47.294133,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Pfarrkirche hl. Martin",
+   "at": [
+    14.4488,
+    47.0824
+   ],
+   "near": [
+    14.465683,
+    47.083275,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Sternberger Burg",
+   "at": [
+    13.9845,
+    46.6147
+   ],
+   "near": [
+    13.986247,
+    46.626987,
+    0.5
+   ]
+  },
+  {
+   "g": "object on map",
+   "q": "Gasthaus Thorwartl",
+   "at": [
+    14.1284,
+    48.5559
+   ],
+   "near": [
+    14.143131,
+    48.546419,
+    0.5
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Linden, Oberösterreich",
+   "near": [
+    14.910636,
+    48.368505,
+    15
+   ],
+   "want": [
+    "Linden"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Etzersdorf, Niederösterreich",
+   "near": [
+    15.752599,
+    48.266589,
+    15
+   ],
+   "want": [
+    "Etzersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Peiskam, Oberösterreich",
+   "near": [
+    13.795113,
+    47.962658,
+    15
+   ],
+   "want": [
+    "Peiskam"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Schnepfau, Vorarlberg",
+   "near": [
+    9.945374,
+    47.352049,
+    15
+   ],
+   "want": [
+    "Schnepfau"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Aalfang, Niederösterreich",
+   "near": [
+    15.081489,
+    48.839077,
+    15
+   ],
+   "want": [
+    "Aalfang"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "St. Corona am Schöpfl, Niederösterreich",
+   "near": [
+    15.923188,
+    48.066456,
+    15
+   ],
+   "want": [
+    "St. Corona am Schöpfl"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hinterwinkl, Kärnten",
+   "near": [
+    13.900966,
+    46.745965,
+    15
+   ],
+   "want": [
+    "Hinterwinkl"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Breitenbach am Inn, Tirol",
+   "near": [
+    11.97379,
+    47.478541,
+    15
+   ],
+   "want": [
+    "Breitenbach am Inn"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Södingberg, Steiermark",
+   "near": [
+    15.302962,
+    47.011166,
+    15
+   ],
+   "want": [
+    "Södingberg"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Garanas, Steiermark",
+   "near": [
+    15.142129,
+    46.763351,
+    15
+   ],
+   "want": [
+    "Garanas"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Höflein an der Donau, Niederösterreich",
+   "near": [
+    16.273399,
+    48.350795,
+    15
+   ],
+   "want": [
+    "Höflein an der Donau"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hallersdorf, Steiermark",
+   "near": [
+    15.238322,
+    46.993837,
+    15
+   ],
+   "want": [
+    "Hallersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Kalkgruben, Burgenland",
+   "near": [
+    16.395219,
+    47.621239,
+    15
+   ],
+   "want": [
+    "Kalkgruben"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hochstraß, Burgenland",
+   "near": [
+    16.402933,
+    47.428601,
+    15
+   ],
+   "want": [
+    "Hochstraß"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Dorfstetten, Niederösterreich",
+   "near": [
+    14.983025,
+    48.326098,
+    15
+   ],
+   "want": [
+    "Dorfstetten"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Friedreichs, Niederösterreich",
+   "near": [
+    14.926542,
+    48.633204,
+    15
+   ],
+   "want": [
+    "Friedreichs"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Straßfeld, Oberösterreich",
+   "near": [
+    13.86305,
+    48.22686,
+    15
+   ],
+   "want": [
+    "Straßfeld"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hönigtal, Steiermark",
+   "near": [
+    15.563167,
+    47.093177,
+    15
+   ],
+   "want": [
+    "Hönigtal"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Gaißau, Salzburg",
+   "near": [
+    13.195277,
+    47.711522,
+    15
+   ],
+   "want": [
+    "Gaißau"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Aschau, Steiermark",
+   "near": [
+    15.669124,
+    47.346916,
+    15
+   ],
+   "want": [
+    "Aschau"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Antau/Otava, Burgenland",
+   "near": [
+    16.476675,
+    47.772721,
+    15
+   ],
+   "want": [
+    "Antau/Otava"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Seelach, Kärnten",
+   "near": [
+    14.571371,
+    46.609255,
+    15
+   ],
+   "want": [
+    "Seelach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Pirk, Kärnten",
+   "near": [
+    14.80662,
+    46.785192,
+    15
+   ],
+   "want": [
+    "Pirk"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "St. Margarethen an der Sierning, Niederösterreich",
+   "near": [
+    15.490255,
+    48.159109,
+    15
+   ],
+   "want": [
+    "St. Margarethen an der Sierning"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Parschlug, Steiermark",
+   "near": [
+    15.287785,
+    47.48068,
+    15
+   ],
+   "want": [
+    "Parschlug"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Maier, Salzburg",
+   "near": [
+    13.219056,
+    47.465036,
+    15
+   ],
+   "want": [
+    "Maier"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Rattendorf, Kärnten",
+   "near": [
+    13.251944,
+    46.6211,
+    15
+   ],
+   "want": [
+    "Rattendorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Sankt Gallen, Steiermark",
+   "near": [
+    14.617294,
+    47.692355,
+    15
+   ],
+   "want": [
+    "Sankt Gallen"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Eisengraben, Niederösterreich",
+   "near": [
+    15.457541,
+    48.530529,
+    15
+   ],
+   "want": [
+    "Eisengraben"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Droß, Niederösterreich",
+   "near": [
+    15.573454,
+    48.464601,
+    15
+   ],
+   "want": [
+    "Droß"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hartl, Oberösterreich",
+   "near": [
+    14.567265,
+    48.305555,
+    15
+   ],
+   "want": [
+    "Hartl"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hüttschlag, Salzburg",
+   "near": [
+    13.232541,
+    47.176122,
+    15
+   ],
+   "want": [
+    "Hüttschlag"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Absam, Tirol",
+   "near": [
+    11.505141,
+    47.2965,
+    15
+   ],
+   "want": [
+    "Absam"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Steinbach, Niederösterreich",
+   "near": [
+    16.195444,
+    48.247459,
+    15
+   ],
+   "want": [
+    "Steinbach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Rosenau Dorf, Niederösterreich",
+   "near": [
+    15.057108,
+    48.623973,
+    15
+   ],
+   "want": [
+    "Rosenau Dorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Romatschachen, Steiermark",
+   "near": [
+    15.793894,
+    47.195022,
+    15
+   ],
+   "want": [
+    "Romatschachen"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Höbersdorf, Niederösterreich",
+   "near": [
+    16.175929,
+    48.449021,
+    15
+   ],
+   "want": [
+    "Höbersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hofstätten an der Raab, Steiermark",
+   "near": [
+    15.747975,
+    47.075221,
+    15
+   ],
+   "want": [
+    "Hofstätten an der Raab"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Pirka, Steiermark",
+   "near": [
+    15.391627,
+    46.998183,
+    15
+   ],
+   "want": [
+    "Pirka"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Lehenbrunn, Oberösterreich",
+   "near": [
+    14.667709,
+    48.259744,
+    15
+   ],
+   "want": [
+    "Lehenbrunn"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Bösendürnbach, Niederösterreich",
+   "near": [
+    15.766986,
+    48.507457,
+    15
+   ],
+   "want": [
+    "Bösendürnbach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Fugnitz, Niederösterreich",
+   "near": [
+    15.709996,
+    48.785047,
+    15
+   ],
+   "want": [
+    "Fugnitz"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Aschbach, Kärnten",
+   "near": [
+    13.61966,
+    47.014335,
+    15
+   ],
+   "want": [
+    "Aschbach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Preinsbach, Niederösterreich",
+   "near": [
+    14.903781,
+    48.128989,
+    15
+   ],
+   "want": [
+    "Preinsbach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Punitz, Burgenland",
+   "near": [
+    16.343541,
+    47.1202,
+    15
+   ],
+   "want": [
+    "Punitz"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Jagerberg, Steiermark",
+   "near": [
+    15.737923,
+    46.854329,
+    15
+   ],
+   "want": [
+    "Jagerberg"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Müllnern/Mlinče, Kärnten",
+   "near": [
+    14.564123,
+    46.55838,
+    15
+   ],
+   "want": [
+    "Müllnern/Mlinče"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Neuruppersdorf, Niederösterreich",
+   "near": [
+    16.518494,
+    48.752835,
+    15
+   ],
+   "want": [
+    "Neuruppersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Eden, Steiermark",
+   "near": [
+    15.217019,
+    46.798576,
+    15
+   ],
+   "want": [
+    "Eden"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Siebenhirten, Niederösterreich",
+   "near": [
+    16.539286,
+    48.607666,
+    15
+   ],
+   "want": [
+    "Siebenhirten"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Pöham, Salzburg",
+   "near": [
+    13.257252,
+    47.430916,
+    15
+   ],
+   "want": [
+    "Pöham"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Waltersdorf an der March, Niederösterreich",
+   "near": [
+    16.887016,
+    48.529565,
+    15
+   ],
+   "want": [
+    "Waltersdorf an der March"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Zauchen/Suha, Kärnten",
+   "near": [
+    14.574141,
+    46.518892,
+    15
+   ],
+   "want": [
+    "Zauchen/Suha"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Engelstein, Niederösterreich",
+   "near": [
+    14.947225,
+    48.640838,
+    15
+   ],
+   "want": [
+    "Engelstein"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Großhattenberg, Kärnten",
+   "near": [
+    13.519744,
+    46.90168,
+    15
+   ],
+   "want": [
+    "Großhattenberg"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Rott, Salzburg",
+   "near": [
+    12.995512,
+    47.830225,
+    15
+   ],
+   "want": [
+    "Rott"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Waschbach, Niederösterreich",
+   "near": [
+    15.84693,
+    48.808455,
+    15
+   ],
+   "want": [
+    "Waschbach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Zweres, Niederösterreich",
+   "near": [
+    14.999193,
+    48.635403,
+    15
+   ],
+   "want": [
+    "Zweres"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Ried im Oberinntal, Tirol",
+   "near": [
+    10.652318,
+    47.054113,
+    15
+   ],
+   "want": [
+    "Ried im Oberinntal"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Gasteig, Tirol",
+   "near": [
+    12.415324,
+    47.560353,
+    15
+   ],
+   "want": [
+    "Gasteig"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Gebersdorf, Oberösterreich",
+   "near": [
+    13.901819,
+    48.231021,
+    15
+   ],
+   "want": [
+    "Gebersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Untergallaberg, Oberösterreich",
+   "near": [
+    13.606303,
+    47.992109,
+    15
+   ],
+   "want": [
+    "Untergallaberg"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Fürling, Oberösterreich",
+   "near": [
+    14.718071,
+    48.366887,
+    15
+   ],
+   "want": [
+    "Fürling"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Srejach, Kärnten",
+   "near": [
+    14.598241,
+    46.623564,
+    15
+   ],
+   "want": [
+    "Srejach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Roith, Oberösterreich",
+   "near": [
+    13.637916,
+    47.721987,
+    15
+   ],
+   "want": [
+    "Roith"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Kühberg, Oberösterreich",
+   "near": [
+    13.68127,
+    48.4322,
+    15
+   ],
+   "want": [
+    "Kühberg"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Felgitsch, Steiermark",
+   "near": [
+    15.588013,
+    46.933904,
+    15
+   ],
+   "want": [
+    "Felgitsch"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Achleit, Tirol",
+   "near": [
+    12.045949,
+    47.496126,
+    15
+   ],
+   "want": [
+    "Achleit"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Getzersdorf, Niederösterreich",
+   "near": [
+    15.694874,
+    48.328458,
+    15
+   ],
+   "want": [
+    "Getzersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Unterrainz, Kärnten",
+   "near": [
+    14.900157,
+    46.702685,
+    15
+   ],
+   "want": [
+    "Unterrainz"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Großmaseldorf, Oberösterreich",
+   "near": [
+    14.782361,
+    48.294763,
+    15
+   ],
+   "want": [
+    "Großmaseldorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Grödig, Salzburg",
+   "near": [
+    13.039499,
+    47.738169,
+    15
+   ],
+   "want": [
+    "Grödig"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Bludenz",
+   "near": [
+    9.821931,
+    47.153037,
+    15
+   ],
+   "want": [
+    "Bludenz"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Ludersdorf, Steiermark",
+   "near": [
+    15.688292,
+    47.10387,
+    15
+   ],
+   "want": [
+    "Ludersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Köstendorf, Kärnten",
+   "near": [
+    13.493036,
+    46.62634,
+    15
+   ],
+   "want": [
+    "Köstendorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Althofen, Steiermark",
+   "near": [
+    14.241882,
+    47.166067,
+    15
+   ],
+   "want": [
+    "Althofen"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Kirchberg an der Pielach, Niederösterreich",
+   "near": [
+    15.432776,
+    48.025546,
+    15
+   ],
+   "want": [
+    "Kirchberg an der Pielach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Preding, Steiermark",
+   "near": [
+    15.6427,
+    47.199678,
+    15
+   ],
+   "want": [
+    "Preding"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Kogelsbach, Niederösterreich",
+   "near": [
+    14.924675,
+    47.837311,
+    15
+   ],
+   "want": [
+    "Kogelsbach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Haslach an der Mühl, Oberösterreich",
+   "near": [
+    14.041319,
+    48.57525,
+    15
+   ],
+   "want": [
+    "Haslach an der Mühl"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Unterdorf/Dolnja vas, Kärnten",
+   "near": [
+    14.858629,
+    46.642568,
+    15
+   ],
+   "want": [
+    "Unterdorf/Dolnja vas"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Oberloibach, Kärnten",
+   "near": [
+    14.806124,
+    46.554505,
+    15
+   ],
+   "want": [
+    "Oberloibach"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Untergreith, Steiermark",
+   "near": [
+    15.636245,
+    47.192328,
+    15
+   ],
+   "want": [
+    "Untergreith"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Sankt Leonhard bei Siebenbrünn, Kärnten",
+   "near": [
+    13.795951,
+    46.549022,
+    15
+   ],
+   "want": [
+    "Sankt Leonhard bei Siebenbrünn"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Thal, Vorarlberg",
+   "near": [
+    9.883456,
+    47.537489,
+    15
+   ],
+   "want": [
+    "Thal"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Stoob Süd, Burgenland",
+   "near": [
+    16.498056,
+    47.509766,
+    15
+   ],
+   "want": [
+    "Stoob Süd"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Ebenzweier, Oberösterreich",
+   "near": [
+    13.761401,
+    47.895773,
+    15
+   ],
+   "want": [
+    "Ebenzweier"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Obergottesfeld, Kärnten",
+   "near": [
+    13.349263,
+    46.80402,
+    15
+   ],
+   "want": [
+    "Obergottesfeld"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Malta, Kärnten",
+   "near": [
+    13.506316,
+    46.954594,
+    15
+   ],
+   "want": [
+    "Malta"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "St. Pantaleon, Oberösterreich",
+   "near": [
+    12.895128,
+    48.007256,
+    15
+   ],
+   "want": [
+    "St. Pantaleon"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Bad Vigaun, Salzburg",
+   "near": [
+    13.133353,
+    47.666571,
+    15
+   ],
+   "want": [
+    "Bad Vigaun"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Nödersdorf, Niederösterreich",
+   "near": [
+    15.61376,
+    48.739002,
+    15
+   ],
+   "want": [
+    "Nödersdorf"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Treglwang, Steiermark",
+   "near": [
+    14.593071,
+    47.476063,
+    15
+   ],
+   "want": [
+    "Treglwang"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Lettental, Oberösterreich",
+   "near": [
+    14.83139,
+    48.231337,
+    15
+   ],
+   "want": [
+    "Lettental"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Hainburg an der Donau",
+   "near": [
+    16.942246,
+    48.14661,
+    15
+   ],
+   "want": [
+    "Hainburg an der Donau"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Steinabrückl, Niederösterreich",
+   "near": [
+    16.202607,
+    47.870084,
+    15
+   ],
+   "want": [
+    "Steinabrückl"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Frauenberg, Steiermark",
+   "near": [
+    15.340525,
+    47.425697,
+    15
+   ],
+   "want": [
+    "Frauenberg"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Krumbach - Markt, Niederösterreich",
+   "near": [
+    16.192273,
+    47.523586,
+    15
+   ],
+   "want": [
+    "Krumbach - Markt"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Steinberg am Rofan, Tirol",
+   "near": [
+    11.796498,
+    47.515093,
+    15
+   ],
+   "want": [
+    "Steinberg am Rofan"
+   ]
+  },
+  {
+   "g": "place",
+   "q": "Prinzendorf an der Zaya, Niederösterreich",
+   "near": [
+    16.717292,
+    48.600328,
+    15
+   ],
+   "want": [
+    "Prinzendorf an der Zaya"
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kirchen",
+   "at": [
+    15.0625,
+    48.1291
+   ],
+   "near": [
+    15.0579,
+    48.141362,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Rohrwie",
+   "at": [
+    16.4706,
+    48.4401
+   ],
+   "near": [
+    16.490468,
+    48.443587,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Güterweg",
+   "at": [
+    14.1245,
+    48.4888
+   ],
+   "near": [
+    14.141036,
+    48.483284,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Zukunftsfa",
+   "at": [
+    11.9824,
+    47.4695
+   ],
+   "near": [
+    11.980218,
+    47.470162,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Erdberger L",
+   "at": [
+    16.412,
+    48.189
+   ],
+   "near": [
+    16.430535,
+    48.186246,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Paschinger",
+   "at": [
+    14.2768,
+    48.2857
+   ],
+   "near": [
+    14.273819,
+    48.27555,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gmundner",
+   "at": [
+    13.8997,
+    47.9906
+   ],
+   "near": [
+    13.907654,
+    47.989655,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Alle",
+   "at": [
+    15.3326,
+    47.3526
+   ],
+   "near": [
+    15.343164,
+    47.358797,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Innal",
+   "at": [
+    11.712,
+    47.3443
+   ],
+   "near": [
+    11.706595,
+    47.346909,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hochtennst",
+   "at": [
+    12.7903,
+    47.2916
+   ],
+   "near": [
+    12.798998,
+    47.297585,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Pyhrn Aut",
+   "at": [
+    14.803,
+    47.409
+   ],
+   "near": [
+    14.806012,
+    47.396679,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sebastianp",
+   "at": [
+    9.6018,
+    47.2651
+   ],
+   "near": [
+    9.59682,
+    47.258813,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Streiche",
+   "at": [
+    15.6984,
+    47.0655
+   ],
+   "near": [
+    15.696664,
+    47.066394,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hummersd",
+   "at": [
+    12.7294,
+    47.274
+   ],
+   "near": [
+    12.723498,
+    47.276689,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Grossglockner Bun",
+   "at": [
+    12.8872,
+    46.9665
+   ],
+   "near": [
+    12.893244,
+    46.972826,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Lärchsattels",
+   "at": [
+    15.5843,
+    47.2511
+   ],
+   "near": [
+    15.594533,
+    47.249359,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Millstätter S",
+   "at": [
+    13.8702,
+    46.6346
+   ],
+   "near": [
+    13.871223,
+    46.643095,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "König Ludwig-",
+   "at": [
+    15.3058,
+    47.776
+   ],
+   "near": [
+    15.321299,
+    47.77102,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Am Pulverst",
+   "at": [
+    14.0861,
+    48.1446
+   ],
+   "near": [
+    14.073682,
+    48.139779,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sillianb",
+   "at": [
+    12.4101,
+    46.7581
+   ],
+   "near": [
+    12.426081,
+    46.760299,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Untere Sonndorf",
+   "at": [
+    14.9915,
+    47.4484
+   ],
+   "near": [
+    15.003898,
+    47.43682,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Lorenzenberge",
+   "at": [
+    14.4446,
+    46.9081
+   ],
+   "near": [
+    14.441332,
+    46.917265,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Getreide",
+   "at": [
+    14.1918,
+    48.2747
+   ],
+   "near": [
+    14.208898,
+    48.262426,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Stoiber",
+   "at": [
+    13.9881,
+    47.9097
+   ],
+   "near": [
+    13.972867,
+    47.917666,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Amortw",
+   "at": [
+    14.2485,
+    47.5684
+   ],
+   "near": [
+    14.26538,
+    47.579554,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dürnauer",
+   "at": [
+    13.6575,
+    47.9884
+   ],
+   "near": [
+    13.657938,
+    47.999468,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Wieseng",
+   "at": [
+    15.0825,
+    48.195
+   ],
+   "near": [
+    15.078094,
+    48.198628,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Giggl",
+   "at": [
+    11.1799,
+    47.2588
+   ],
+   "near": [
+    11.192218,
+    47.266991,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sportplatzst",
+   "at": [
+    16.2484,
+    47.5871
+   ],
+   "near": [
+    16.257475,
+    47.59249,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Schulst",
+   "at": [
+    14.2101,
+    48.0518
+   ],
+   "near": [
+    14.208561,
+    48.038006,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Mitter",
+   "at": [
+    13.8016,
+    47.9121
+   ],
+   "near": [
+    13.782701,
+    47.910697,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Mühlestr",
+   "at": [
+    9.711,
+    47.2434
+   ],
+   "near": [
+    9.727954,
+    47.25801,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kalvari",
+   "at": [
+    13.7858,
+    47.8419
+   ],
+   "near": [
+    13.78974,
+    47.845263,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Katschberg",
+   "at": [
+    13.6248,
+    47.0899
+   ],
+   "near": [
+    13.638547,
+    47.090881,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Erbst",
+   "at": [
+    14.6888,
+    47.6507
+   ],
+   "near": [
+    14.704178,
+    47.652004,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Schuls",
+   "at": [
+    16.3116,
+    48.25
+   ],
+   "near": [
+    16.330908,
+    48.250644,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kircheng",
+   "at": [
+    13.2229,
+    47.8246
+   ],
+   "near": [
+    13.213838,
+    47.819374,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bigerbrü",
+   "at": [
+    10.7732,
+    47.2402
+   ],
+   "near": [
+    10.757253,
+    47.247136,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Moserst",
+   "at": [
+    14.1774,
+    48.0141
+   ],
+   "near": [
+    14.180762,
+    48.010739,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hauptstr",
+   "at": [
+    17.0369,
+    48.1156
+   ],
+   "near": [
+    17.03435,
+    48.103913,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Engeltals",
+   "at": [
+    14.2128,
+    47.5665
+   ],
+   "near": [
+    14.199756,
+    47.570268,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hallegge",
+   "at": [
+    14.2368,
+    46.6493
+   ],
+   "near": [
+    14.244651,
+    46.654538,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Martinsdor",
+   "at": [
+    16.5923,
+    48.4832
+   ],
+   "near": [
+    16.593503,
+    48.481475,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Galgenwa",
+   "at": [
+    15.0859,
+    47.5359
+   ],
+   "near": [
+    15.07221,
+    47.522316,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hasl",
+   "at": [
+    14.143,
+    47.9251
+   ],
+   "near": [
+    14.132784,
+    47.932998,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Schloßs",
+   "at": [
+    16.6467,
+    47.9909
+   ],
+   "near": [
+    16.657985,
+    47.993391,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dr.-Rudolf-Nol",
+   "at": [
+    16.7136,
+    48.3493
+   ],
+   "near": [
+    16.72487,
+    48.335183,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Teichst",
+   "at": [
+    14.1283,
+    47.9876
+   ],
+   "near": [
+    14.11384,
+    47.984748,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gewerbepark",
+   "at": [
+    13.7747,
+    48.2254
+   ],
+   "near": [
+    13.771595,
+    48.233735,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bahnhof",
+   "at": [
+    9.6953,
+    47.4798
+   ],
+   "near": [
+    9.68846,
+    47.480096,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Haupt",
+   "at": [
+    16.2667,
+    47.134
+   ],
+   "near": [
+    16.269097,
+    47.126134,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Industrie",
+   "at": [
+    9.661,
+    47.4869
+   ],
+   "near": [
+    9.675838,
+    47.479855,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Haupts",
+   "at": [
+    16.4367,
+    47.932
+   ],
+   "near": [
+    16.434578,
+    47.921473,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gailtals",
+   "at": [
+    12.5193,
+    46.7217
+   ],
+   "near": [
+    12.504979,
+    46.723313,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Güterweg",
+   "at": [
+    14.1211,
+    48.4077
+   ],
+   "near": [
+    14.112881,
+    48.410915,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Spieldorfe",
+   "at": [
+    13.9783,
+    48.0093
+   ],
+   "near": [
+    13.985994,
+    48.022314,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Härdle",
+   "at": [
+    9.6777,
+    47.4776
+   ],
+   "near": [
+    9.684167,
+    47.489026,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kugel",
+   "at": [
+    9.7171,
+    47.3571
+   ],
+   "near": [
+    9.722555,
+    47.346458,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sibratsgfäller S",
+   "at": [
+    10.0432,
+    47.4395
+   ],
+   "near": [
+    10.034626,
+    47.431808,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sonnenberg",
+   "at": [
+    9.6412,
+    47.2245
+   ],
+   "near": [
+    9.631705,
+    47.223179,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gartenga",
+   "at": [
+    14.4175,
+    46.6072
+   ],
+   "near": [
+    14.410128,
+    46.610617,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Linde",
+   "at": [
+    14.1999,
+    46.6855
+   ],
+   "near": [
+    14.186759,
+    46.683737,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Grabner",
+   "at": [
+    13.9838,
+    47.4418
+   ],
+   "near": [
+    13.983351,
+    47.454469,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Ach-Sie",
+   "at": [
+    13.2515,
+    48.2418
+   ],
+   "near": [
+    13.242393,
+    48.242356,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kalvarienbergs",
+   "at": [
+    15.6684,
+    47.2232
+   ],
+   "near": [
+    15.651363,
+    47.228741,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Tanzeg",
+   "at": [
+    16.1109,
+    47.4392
+   ],
+   "near": [
+    16.093592,
+    47.428034,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kranz",
+   "at": [
+    11.7228,
+    47.54
+   ],
+   "near": [
+    11.707155,
+    47.534867,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kaiserb",
+   "at": [
+    12.3672,
+    47.574
+   ],
+   "near": [
+    12.379939,
+    47.579161,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Nachtsöl",
+   "at": [
+    12.2187,
+    47.4187
+   ],
+   "near": [
+    12.220452,
+    47.427789,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dorfst",
+   "at": [
+    13.7393,
+    46.6708
+   ],
+   "near": [
+    13.728204,
+    46.6824,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Wienerst",
+   "at": [
+    16.3885,
+    48.046
+   ],
+   "near": [
+    16.379484,
+    48.033954,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hasel",
+   "at": [
+    14.0013,
+    47.8977
+   ],
+   "near": [
+    14.003869,
+    47.906045,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Schilflehr",
+   "at": [
+    16.7315,
+    47.9082
+   ],
+   "near": [
+    16.728107,
+    47.902804,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sagmühls",
+   "at": [
+    13.1901,
+    48.2235
+   ],
+   "near": [
+    13.171331,
+    48.234154,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Burgsta",
+   "at": [
+    14.0067,
+    47.9402
+   ],
+   "near": [
+    14.002208,
+    47.939794,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Möve",
+   "at": [
+    14.4619,
+    48.2135
+   ],
+   "near": [
+    14.48182,
+    48.222255,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Urstein",
+   "at": [
+    13.1001,
+    47.7375
+   ],
+   "near": [
+    13.088912,
+    47.722677,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bachw",
+   "at": [
+    13.8736,
+    46.5703
+   ],
+   "near": [
+    13.870817,
+    46.560612,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Schulstr",
+   "at": [
+    16.4697,
+    48.4409
+   ],
+   "near": [
+    16.474275,
+    48.434849,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Am Röm",
+   "at": [
+    13.1962,
+    47.8239
+   ],
+   "near": [
+    13.200261,
+    47.820091,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Wiener",
+   "at": [
+    14.3204,
+    48.2761
+   ],
+   "near": [
+    14.302013,
+    48.285585,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Karawanken",
+   "at": [
+    13.9535,
+    46.5836
+   ],
+   "near": [
+    13.952428,
+    46.593286,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hasenfeldst",
+   "at": [
+    9.6403,
+    47.4061
+   ],
+   "near": [
+    9.657646,
+    47.415789,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "West Autob",
+   "at": [
+    15.7353,
+    48.1954
+   ],
+   "near": [
+    15.729476,
+    48.186234,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Binder",
+   "at": [
+    15.8965,
+    48.3249
+   ],
+   "near": [
+    15.878376,
+    48.312159,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Klein-Engersdorfer",
+   "at": [
+    16.3639,
+    48.354
+   ],
+   "near": [
+    16.351343,
+    48.343294,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Scheuche",
+   "at": [
+    15.8685,
+    46.8287
+   ],
+   "near": [
+    15.879712,
+    46.830863,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Philipp",
+   "at": [
+    16.4354,
+    48.0762
+   ],
+   "near": [
+    16.430356,
+    48.087687,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Prof. Knesl",
+   "at": [
+    16.6161,
+    48.4479
+   ],
+   "near": [
+    16.60015,
+    48.452008,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Blunaw",
+   "at": [
+    15.7017,
+    48.372
+   ],
+   "near": [
+    15.712013,
+    48.365101,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Haader",
+   "at": [
+    16.3504,
+    48.317
+   ],
+   "near": [
+    16.353171,
+    48.303924,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hauptpl",
+   "at": [
+    13.5256,
+    46.9139
+   ],
+   "near": [
+    13.535323,
+    46.906907,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "West Aut",
+   "at": [
+    15.6542,
+    48.1756
+   ],
+   "near": [
+    15.641699,
+    48.176043,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bessemerst",
+   "at": [
+    14.7431,
+    47.1848
+   ],
+   "near": [
+    14.757295,
+    47.192807,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gewerbepark",
+   "at": [
+    14.2194,
+    48.2358
+   ],
+   "near": [
+    14.228923,
+    48.233245,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Informst",
+   "at": [
+    16.2127,
+    47.2693
+   ],
+   "near": [
+    16.209805,
+    47.281413,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Rosegger",
+   "at": [
+    15.5146,
+    47.1161
+   ],
+   "near": [
+    15.496127,
+    47.103168,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Zum Seef",
+   "at": [
+    15.7954,
+    48.3394
+   ],
+   "near": [
+    15.782925,
+    48.354306,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Salon Ram",
+   "at": [
+    13.8619,
+    46.6175
+   ],
+   "near": [
+    13.843315,
+    46.613332,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sportverein Union Hart-P",
+   "at": [
+    15.5905,
+    47.1301
+   ],
+   "near": [
+    15.579168,
+    47.131811,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "St. Laurenz",
+   "at": [
+    16.2962,
+    47.6676
+   ],
+   "near": [
+    16.280886,
+    47.662451,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gedenktafel An",
+   "at": [
+    13.0495,
+    47.7969
+   ],
+   "near": [
+    13.045686,
+    47.799586,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Möbel Edel",
+   "at": [
+    15.0701,
+    48.173
+   ],
+   "near": [
+    15.085417,
+    48.170359,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Style Fri",
+   "at": [
+    14.3092,
+    48.2871
+   ],
+   "near": [
+    14.313309,
+    48.276022,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Postpart",
+   "at": [
+    16.0949,
+    48.3954
+   ],
+   "near": [
+    16.108732,
+    48.385873,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kriegerdenkmal",
+   "at": [
+    10.3828,
+    47.2674
+   ],
+   "near": [
+    10.379087,
+    47.260412,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Polizeiinspektion",
+   "at": [
+    16.04,
+    48.645
+   ],
+   "near": [
+    16.055498,
+    48.647376,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Pfarrkirche hl.",
+   "at": [
+    16.4043,
+    47.7857
+   ],
+   "near": [
+    16.416118,
+    47.783664,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "LKW-Parkp",
+   "at": [
+    14.603,
+    46.6586
+   ],
+   "near": [
+    14.611928,
+    46.658324,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Coburger",
+   "at": [
+    10.94,
+    47.3744
+   ],
+   "near": [
+    10.933534,
+    47.360008,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Autohau",
+   "at": [
+    16.3789,
+    48.186
+   ],
+   "near": [
+    16.361201,
+    48.186915,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Wohnstudio G",
+   "at": [
+    16.3961,
+    48.1961
+   ],
+   "near": [
+    16.400922,
+    48.190091,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kofl",
+   "at": [
+    12.238,
+    47.4431
+   ],
+   "near": [
+    12.256295,
+    47.449657,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Vapi",
+   "at": [
+    16.365,
+    48.1937
+   ],
+   "near": [
+    16.358452,
+    48.200467,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Römerma",
+   "at": [
+    15.5672,
+    48.405
+   ],
+   "near": [
+    15.574834,
+    48.394433,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dr Nicole Schneide",
+   "at": [
+    15.5963,
+    48.4123
+   ],
+   "near": [
+    15.60293,
+    48.408232,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Die Eism",
+   "at": [
+    16.6806,
+    47.7477
+   ],
+   "near": [
+    16.666327,
+    47.752288,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Privatzimmer Sc",
+   "at": [
+    12.25,
+    47.6491
+   ],
+   "near": [
+    12.232309,
+    47.647401,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bezirkspolizeikommando Mat",
+   "at": [
+    16.3911,
+    47.7445
+   ],
+   "near": [
+    16.397393,
+    47.737362,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Turmöl",
+   "at": [
+    13.7882,
+    47.4084
+   ],
+   "near": [
+    13.807907,
+    47.415613,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Smart",
+   "at": [
+    14.6314,
+    46.6589
+   ],
+   "near": [
+    14.634887,
+    46.660439,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Zwei Lin",
+   "at": [
+    15.4878,
+    48.1549
+   ],
+   "near": [
+    15.493625,
+    48.148148,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Freudenthalma",
+   "at": [
+    15.955,
+    48.7675
+   ],
+   "near": [
+    15.961181,
+    48.762914,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dr. Richard S",
+   "at": [
+    14.9865,
+    47.3194
+   ],
+   "near": [
+    14.974868,
+    47.314959,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Tisch der Freunds",
+   "at": [
+    16.3625,
+    48.2653
+   ],
+   "near": [
+    16.369428,
+    48.269053,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Nocky Fli",
+   "at": [
+    13.8657,
+    46.9003
+   ],
+   "near": [
+    13.868441,
+    46.91455,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Auwe",
+   "at": [
+    15.756,
+    48.0421
+   ],
+   "near": [
+    15.753018,
+    48.041821,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Leopol",
+   "at": [
+    13.4288,
+    47.7516
+   ],
+   "near": [
+    13.419888,
+    47.748675,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Privatklinik",
+   "at": [
+    15.4561,
+    47.0772
+   ],
+   "near": [
+    15.449349,
+    47.075509,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Südmähren",
+   "at": [
+    16.0385,
+    48.757
+   ],
+   "near": [
+    16.046828,
+    48.746603,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dr. Sigri",
+   "at": [
+    11.2443,
+    47.2884
+   ],
+   "near": [
+    11.240259,
+    47.273995,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Raika Nikol",
+   "at": [
+    12.92,
+    46.7874
+   ],
+   "near": [
+    12.905822,
+    46.78535,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Konditorei Kr",
+   "at": [
+    15.3822,
+    47.0524
+   ],
+   "near": [
+    15.395065,
+    47.047054,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dr. Christia",
+   "at": [
+    15.2677,
+    47.4169
+   ],
+   "near": [
+    15.268502,
+    47.40969,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Robinson Kinders",
+   "at": [
+    16.3336,
+    48.1607
+   ],
+   "near": [
+    16.314326,
+    48.153607,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Stögb",
+   "at": [
+    14.4403,
+    48.1147
+   ],
+   "near": [
+    14.435154,
+    48.100632,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Engel Apot",
+   "at": [
+    16.4528,
+    47.2954
+   ],
+   "near": [
+    16.441062,
+    47.305506,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Erlebnisfreibad Kirchberg an",
+   "at": [
+    15.4466,
+    48.0305
+   ],
+   "near": [
+    15.433531,
+    48.026395,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Energie Steiermark Char",
+   "at": [
+    15.5294,
+    47.151
+   ],
+   "near": [
+    15.548045,
+    47.144555,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Barfu",
+   "at": [
+    14.4646,
+    47.4354
+   ],
+   "near": [
+    14.466864,
+    47.437275,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Conen Wo",
+   "at": [
+    15.2848,
+    48.8108
+   ],
+   "near": [
+    15.302957,
+    48.809289,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "MONDI Hot",
+   "at": [
+    11.2818,
+    47.232
+   ],
+   "near": [
+    11.271451,
+    47.229421,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Santand",
+   "at": [
+    16.3454,
+    48.2003
+   ],
+   "near": [
+    16.328158,
+    48.198723,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Stoakoglhü",
+   "at": [
+    15.5694,
+    47.3508
+   ],
+   "near": [
+    15.568458,
+    47.355902,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Birken",
+   "at": [
+    9.7303,
+    47.1
+   ],
+   "near": [
+    9.741232,
+    47.106705,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Poso Bank",
+   "at": [
+    14.2931,
+    46.532
+   ],
+   "near": [
+    14.299,
+    46.526588,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Miller United",
+   "at": [
+    12.0511,
+    47.4853
+   ],
+   "near": [
+    12.064093,
+    47.487994,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kindergarten",
+   "at": [
+    15.4369,
+    46.7823
+   ],
+   "near": [
+    15.453252,
+    46.783521,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "McDona",
+   "at": [
+    16.2396,
+    47.8418
+   ],
+   "near": [
+    16.247071,
+    47.843931,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Amrai Suit",
+   "at": [
+    9.9119,
+    47.0951
+   ],
+   "near": [
+    9.915196,
+    47.081109,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Magnesitbu",
+   "at": [
+    14.4854,
+    47.4333
+   ],
+   "near": [
+    14.46555,
+    47.448058,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Museum Laxen",
+   "at": [
+    16.3482,
+    48.0624
+   ],
+   "near": [
+    16.357034,
+    48.069421,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hugo-Pepper",
+   "at": [
+    16.2726,
+    48.1718
+   ],
+   "near": [
+    16.27316,
+    48.176342,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "PSO-Nat",
+   "at": [
+    16.4187,
+    48.2245
+   ],
+   "near": [
+    16.431296,
+    48.219798,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bauernla",
+   "at": [
+    12.835,
+    47.4287
+   ],
+   "near": [
+    12.849172,
+    47.426898,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Sportalm K",
+   "at": [
+    16.3575,
+    48.2235
+   ],
+   "near": [
+    16.370952,
+    48.210137,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Privatzimmer-Ferienwo",
+   "at": [
+    12.019,
+    47.5491
+   ],
+   "near": [
+    12.012547,
+    47.556142,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gemeindeamt Puchbe",
+   "at": [
+    15.8942,
+    47.7902
+   ],
+   "near": [
+    15.913311,
+    47.789577,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gaudihof Kaltenb",
+   "at": [
+    15.3408,
+    48.2145
+   ],
+   "near": [
+    15.332835,
+    48.207793,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Evangelischer Kinder",
+   "at": [
+    16.3572,
+    48.2286
+   ],
+   "near": [
+    16.339616,
+    48.220327,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Selchhü",
+   "at": [
+    14.3761,
+    46.6278
+   ],
+   "near": [
+    14.364197,
+    46.631985,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Steinb",
+   "at": [
+    15.9422,
+    47.3027
+   ],
+   "near": [
+    15.945172,
+    47.29234,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "ROUTE",
+   "at": [
+    15.4393,
+    46.6805
+   ],
+   "near": [
+    15.438746,
+    46.670378,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bstän",
+   "at": [
+    16.4621,
+    48.1341
+   ],
+   "near": [
+    16.477281,
+    48.139559,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Volksschule S",
+   "at": [
+    14.3589,
+    46.9805
+   ],
+   "near": [
+    14.355987,
+    46.970232,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Poldi Fi",
+   "at": [
+    15.5737,
+    48.4008
+   ],
+   "near": [
+    15.587769,
+    48.404391,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Karl Bo",
+   "at": [
+    16.9967,
+    47.7558
+   ],
+   "near": [
+    16.983735,
+    47.765799,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dr. Christi",
+   "at": [
+    11.3813,
+    47.2669
+   ],
+   "near": [
+    11.390302,
+    47.26719,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Bezirksaltenhe",
+   "at": [
+    14.2544,
+    48.2738
+   ],
+   "near": [
+    14.248638,
+    48.282145,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "naschm",
+   "at": [
+    14.0119,
+    48.1692
+   ],
+   "near": [
+    14.022584,
+    48.15899,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Waldspielplatz",
+   "at": [
+    11.6382,
+    47.2911
+   ],
+   "near": [
+    11.626967,
+    47.297019,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Pizzeria To",
+   "at": [
+    11.4643,
+    47.1369
+   ],
+   "near": [
+    11.452165,
+    47.132197,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Fußballplat",
+   "at": [
+    15.8304,
+    47.2314
+   ],
+   "near": [
+    15.825982,
+    47.228716,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Skischule Fi",
+   "at": [
+    11.8352,
+    47.1581
+   ],
+   "near": [
+    11.82092,
+    47.153036,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Fissler /",
+   "at": [
+    16.8497,
+    47.9733
+   ],
+   "near": [
+    16.848972,
+    47.977392,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Lava I",
+   "at": [
+    15.8835,
+    46.963
+   ],
+   "near": [
+    15.883171,
+    46.953526,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Herm",
+   "at": [
+    13.0431,
+    47.8011
+   ],
+   "near": [
+    13.044996,
+    47.799434,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Pfarrkirche hl.",
+   "at": [
+    16.2027,
+    47.0636
+   ],
+   "near": [
+    16.209008,
+    47.075605,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gästehaus",
+   "at": [
+    12.3564,
+    47.0084
+   ],
+   "near": [
+    12.340141,
+    47.017606,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Elit Rest",
+   "at": [
+    16.7323,
+    48.3418
+   ],
+   "near": [
+    16.725362,
+    48.340364,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hotel Sa",
+   "at": [
+    10.1634,
+    46.9739
+   ],
+   "near": [
+    10.180205,
+    46.969007,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Blum",
+   "at": [
+    16.4366,
+    48.2377
+   ],
+   "near": [
+    16.433806,
+    48.243489,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Vulcano",
+   "at": [
+    16.3786,
+    48.2238
+   ],
+   "near": [
+    16.365582,
+    48.211136,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Pass Th",
+   "at": [
+    12.4142,
+    47.2905
+   ],
+   "near": [
+    12.41738,
+    47.29975,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Cafe Nuovo & Diamo",
+   "at": [
+    12.083,
+    47.4885
+   ],
+   "near": [
+    12.064454,
+    47.488296,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Kürsinge",
+   "at": [
+    12.2845,
+    47.1309
+   ],
+   "near": [
+    12.299883,
+    47.122754,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "BG/BRG Lil",
+   "at": [
+    15.6157,
+    48.0042
+   ],
+   "near": [
+    15.597576,
+    48.013104,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Noodle",
+   "at": [
+    16.0667,
+    48.5501
+   ],
+   "near": [
+    16.079106,
+    48.562715,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Haar V",
+   "at": [
+    15.4386,
+    47.062
+   ],
+   "near": [
+    15.444093,
+    47.07015,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Feriendorf",
+   "at": [
+    9.8989,
+    47.2819
+   ],
+   "near": [
+    9.907631,
+    47.284173,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Freiwillige Feuerwehr Wallern an d",
+   "at": [
+    13.9389,
+    48.2434
+   ],
+   "near": [
+    13.949599,
+    48.234227,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Turns",
+   "at": [
+    14.1479,
+    48.4764
+   ],
+   "near": [
+    14.130754,
+    48.490145,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Doug",
+   "at": [
+    15.4532,
+    47.07
+   ],
+   "near": [
+    15.438709,
+    47.070792,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Dorfbäckerei Cafe",
+   "at": [
+    13.908,
+    47.5566
+   ],
+   "near": [
+    13.892283,
+    47.569109,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Karl Schubert",
+   "at": [
+    16.2884,
+    48.152
+   ],
+   "near": [
+    16.270309,
+    48.152547,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Gusenspiel",
+   "at": [
+    14.4333,
+    48.2641
+   ],
+   "near": [
+    14.448569,
+    48.269598,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Haus Ka",
+   "at": [
+    13.1187,
+    47.8575
+   ],
+   "near": [
+    13.124172,
+    47.865976,
+    5
+   ]
+  },
+  {
+   "g": "half typed",
+   "q": "Hubertuska",
+   "at": [
+    15.2961,
+    48.6053
+   ],
+   "near": [
+    15.303522,
+    48.619438,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wageengasse Nord Wölbling",
+   "near": [
+    15.588835,
+    48.321099,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Acrainstraße Alberschwende",
+   "near": [
+    9.830968,
+    47.449767,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Zaubretal Perg",
+   "near": [
+    14.617784,
+    48.255353,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Blumauer Straßße Schlierbach",
+   "near": [
+    14.105621,
+    47.914395,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Himmmelreichweg Kalsdorf",
+   "near": [
+    15.49725,
+    46.938974,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Ebenwaldtsraße Thiersee",
+   "near": [
+    12.010742,
+    47.549066,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gaspoltshofener Srtaße Gaspoltshofen",
+   "near": [
+    13.698616,
+    48.145356,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bodnestraße Scharnitz",
+   "near": [
+    11.233456,
+    47.371275,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Brühwleg Braunau am Inn",
+   "near": [
+    13.018317,
+    48.233323,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Sesetraße Winden am See",
+   "near": [
+    16.757198,
+    47.946865,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kirchngasse Bad Sauerbrunn",
+   "near": [
+    16.320588,
+    47.774537,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Sankt Georggener Straße Villach",
+   "near": [
+    13.806722,
+    46.622522,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gauxwge Jochberg",
+   "near": [
+    12.387256,
+    47.356816,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Panoarmaweg Toldern Schmirn",
+   "near": [
+    11.56576,
+    47.08588,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hauptstrae Gössendorf",
+   "near": [
+    15.482848,
+    47.00181,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Therenplatz Laa an der Thaya",
+   "near": [
+    16.394786,
+    48.723421,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Krüuhb Kremsmünster",
+   "near": [
+    14.145534,
+    48.025996,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Waidhofeer Straße Göpfritz an der Wild",
+   "near": [
+    15.360403,
+    48.74112,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Leimsrestraße Kammern im Liesingtal",
+   "near": [
+    14.887604,
+    47.382556,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Leitnerwge Sölk",
+   "near": [
+    14.010669,
+    47.376918,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wimpffengase Wien",
+   "near": [
+    16.488922,
+    48.217763,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Langgassse Imst",
+   "near": [
+    10.74427,
+    47.230142,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Höngifeld Grünburg",
+   "near": [
+    14.258715,
+    47.969569,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kautzeenr Straße Dobersberg",
+   "near": [
+    15.318937,
+    48.915455,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Sonnnallee Wien",
+   "near": [
+    16.511757,
+    48.227261,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "St. Lorenzeen im Lesachtal Lesachtal",
+   "near": [
+    12.783384,
+    46.702152,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Plainstrßae Salzburg",
+   "near": [
+    13.040937,
+    47.818185,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hauptstraaße Ulrichskirchen-Schleinbach",
+   "near": [
+    16.515356,
+    48.419471,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kollwebewreg Leutschach an der Weinstraße",
+   "near": [
+    15.433821,
+    46.675839,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Brucker Shnellstraße Pernegg an der Mur",
+   "near": [
+    15.35147,
+    47.335905,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Banhofstraße Neuberg an der Mürz",
+   "near": [
+    15.576622,
+    47.660753,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gersdrfbergweg Pischelsdorf am Kulm",
+   "near": [
+    15.838933,
+    47.155218,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hauuptstraße Sankt Paul im Lavanttal",
+   "near": [
+    14.868701,
+    46.703423,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gartenlehnertsraße Leonding",
+   "near": [
+    14.219181,
+    48.276388,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Neuhusweg Stubenberg",
+   "near": [
+    15.776393,
+    47.246304,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mühlasse Harmannsdorf",
+   "near": [
+    16.37272,
+    48.394959,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Flattendorfstraaße Hartberg Umgebung",
+   "near": [
+    15.887432,
+    47.286949,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Römrstraße Straß in Steiermark",
+   "near": [
+    15.593813,
+    46.742078,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kraßwg Wies",
+   "near": [
+    15.230236,
+    46.723186,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bllekweg Feldbach",
+   "near": [
+    15.877271,
+    46.959049,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wiener Außenrign Autobahn Heiligenkreuz",
+   "near": [
+    16.13796,
+    48.060317,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Horvathasse Wien",
+   "near": [
+    16.305467,
+    48.205792,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Linke Wienzeiile Wien",
+   "near": [
+    16.317615,
+    48.186884,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Meierhofgsase Bernhardsthal",
+   "near": [
+    16.823202,
+    48.699548,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bahnnhofstraße Hartberg",
+   "near": [
+    15.9806,
+    47.282293,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Waiidhofner Straße Seitenstetten",
+   "near": [
+    14.650112,
+    48.034144,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Lederbahc Radstadt",
+   "near": [
+    13.469033,
+    47.387088,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Eberlessgmsoweg Waldhausen",
+   "near": [
+    15.32311,
+    48.538531,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Roltalstraße Gramastetten",
+   "near": [
+    14.190532,
+    48.382217,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Reiterrweg Sankt Veit in der Südsteiermark",
+   "near": [
+    15.648427,
+    46.751116,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Muttendofbergweg Dobl-Zwaring",
+   "near": [
+    15.361865,
+    46.921257,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bärnsetten St. Johann in Tirol",
+   "near": [
+    12.421091,
+    47.541118,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Feuerwehrstrßae Leopoldsdorf",
+   "near": [
+    16.390817,
+    48.109812,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mühlfelldstraße Neulengbach",
+   "near": [
+    15.899834,
+    48.188587,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Robiniigstraße Salzburg",
+   "near": [
+    13.061485,
+    47.813271,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kausenweg Eisenstadt",
+   "near": [
+    16.554798,
+    47.852955,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Rotte Nöching Sonntagberg",
+   "near": [
+    14.77379,
+    47.994626,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bahnbegleitweeg Schönaich Wettmannstätten",
+   "near": [
+    15.379813,
+    46.837656,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mosenthalweeg Wien",
+   "near": [
+    16.302533,
+    48.245332,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Inntal Auotbahn Münster",
+   "near": [
+    11.831991,
+    47.407327,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Burgerhofsttraße Scheibbs",
+   "near": [
+    15.171512,
+    48.004647,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Schwarzauer Strße Bad Erlach",
+   "near": [
+    16.181593,
+    47.722914,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kerrschbaumer Weg Lienz",
+   "near": [
+    12.777903,
+    46.822508,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Golpflatzstraße Puchenau",
+   "near": [
+    14.227115,
+    48.311501,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Khrstraße Feldkirch",
+   "near": [
+    9.581059,
+    47.221135,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Fucsrain Innsbruck",
+   "near": [
+    11.431519,
+    47.279735,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Donawuörther Straße Perchtoldsdorf",
+   "near": [
+    16.264129,
+    48.125858,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Brauentiin Ludesch",
+   "near": [
+    9.77054,
+    47.18206,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Aueneg Bad Sankt Leonhard im Lavanttal",
+   "near": [
+    14.8049,
+    46.954254,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pyhrn Auobahn Sankt Michael in Obersteiermark",
+   "near": [
+    15.007324,
+    47.340372,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gwerbestraße Judenburg",
+   "near": [
+    14.665002,
+    47.176791,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pahfurther Straße Bruck an der Leitha",
+   "near": [
+    16.786727,
+    48.028313,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Friedhfgasse Drösing",
+   "near": [
+    16.903244,
+    48.537572,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "West Autoabhn Hürm",
+   "near": [
+    15.416031,
+    48.187653,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Salzburger Strae Linz",
+   "near": [
+    14.295167,
+    48.259794,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Untere Klauusstraße Schladming",
+   "near": [
+    13.702507,
+    47.401243,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hintere Frßenitz Gratkorn",
+   "near": [
+    15.374331,
+    47.155018,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Orpheumgsse Graz",
+   "near": [
+    15.429941,
+    47.071748,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Haupptplatz Schladming",
+   "near": [
+    13.688047,
+    47.391306,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Frööstlweg Hinterstoder",
+   "near": [
+    14.166431,
+    47.687405,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Seebüühel Kramsach",
+   "near": [
+    11.877265,
+    47.452165,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hauptsstraße Sankt Veit in der Südsteiermark",
+   "near": [
+    15.639932,
+    46.782901,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Reichssttraße Fischamend",
+   "near": [
+    16.593837,
+    48.12204,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Knolllaustraße Bad Gastein",
+   "near": [
+    13.140136,
+    47.125138,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Welser Strße Schleißheim",
+   "near": [
+    14.075803,
+    48.158799,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Winer Straße Orth an der Donau",
+   "near": [
+    16.694793,
+    48.148897,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Dorfstraßße Sautens",
+   "near": [
+    10.870067,
+    47.211131,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Simmeringer Hauptstrae Wien",
+   "near": [
+    16.445936,
+    48.153494,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kreenaer Straße Altschwendt",
+   "near": [
+    13.690146,
+    48.31779,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Innerpenningbeg Hopfgarten im Brixental",
+   "near": [
+    12.100016,
+    47.415154,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bugsteinweg Traunkirchen",
+   "near": [
+    13.759823,
+    47.851864,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Untere Dorfstraeß Eggendorf im Traunkreis",
+   "near": [
+    14.154849,
+    48.135228,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hitzndorfweg Semriach",
+   "near": [
+    15.404155,
+    47.216127,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Anzgrraben Wölbling",
+   "near": [
+    15.595238,
+    48.321734,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Weidengases Leobendorf",
+   "near": [
+    16.349777,
+    48.3812,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Radlerstation Sandhf Berg im Drautal",
+   "near": [
+    13.121946,
+    46.734565,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Haus der Digitalisieerung Graz",
+   "near": [
+    15.4422,
+    47.061749,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Sparkases Kremsmünster",
+   "near": [
+    14.128393,
+    48.052915,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Unterstansdhütte Huberram Kaltenleutgeben",
+   "near": [
+    16.186534,
+    48.102148,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bank Asutria Feldbach",
+   "near": [
+    15.888957,
+    46.953647,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "SONNENWLET Großschönau",
+   "near": [
+    14.936566,
+    48.648852,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Klinikum Bad Gliechenberg Bad Gleichenberg",
+   "near": [
+    15.913924,
+    46.875398,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Stoober Pluter Stoob",
+   "near": [
+    16.478089,
+    47.523329,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Altsoffsammelstelle Parndorf Parndorf/Pandrof",
+   "near": [
+    16.84849,
+    47.996257,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pfarrkirche Lmabrechten Lambrechten",
+   "near": [
+    13.514556,
+    48.317581,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Fßuballplatz Friedberg Friedberg",
+   "near": [
+    16.05493,
+    47.429712,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Klammmrast Irdning-Donnersbachtal",
+   "near": [
+    14.13356,
+    47.44933,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Asiaofod Takeaway Wien",
+   "near": [
+    16.310294,
+    48.129771,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gasthof Bretzze Hall in Tirol",
+   "near": [
+    11.508792,
+    47.280666,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Heaadwork Wien",
+   "near": [
+    16.337776,
+    48.197224,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Bildsotck Teufenbach-Katsch",
+   "near": [
+    14.278065,
+    47.131901,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "La Soria Sankt Pantaleon-Erla",
+   "near": [
+    14.568245,
+    48.193942,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Dr. Jolanta Lindenr Tannheim",
+   "near": [
+    10.517362,
+    47.498338,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Cafe Nuovo & Diamond Coocktail Bar Wörgl",
+   "near": [
+    12.064454,
+    47.488296,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Freilaandeier Haag",
+   "near": [
+    14.528183,
+    48.090162,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Leopold Breinschmid Gedensktein Baden",
+   "near": [
+    16.201119,
+    47.994549,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kindergartn Pestalozzistraße St. Pölten",
+   "near": [
+    15.624576,
+    48.171588,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Sankt Kloomann Griffen",
+   "near": [
+    14.762275,
+    46.691016,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Polzeiinspektion Orth an der Donau Orth an der Donau",
+   "near": [
+    16.699986,
+    48.145499,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Tuumlerpark Innsbruck",
+   "near": [
+    11.395152,
+    47.24957,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pfaffstätten / Banhof Pfaffstätten",
+   "near": [
+    16.258837,
+    48.018434,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Zeltpatz Klosterneuburg",
+   "near": [
+    16.327841,
+    48.311061,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wilbach Weilbach",
+   "near": [
+    13.37354,
+    48.276498,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Petrenhof Kössen",
+   "near": [
+    12.438846,
+    47.671183,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gennnaro Sankt Johann im Pongau",
+   "near": [
+    13.204266,
+    47.348471,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Lmuikki Graz",
+   "near": [
+    15.441087,
+    47.064943,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Amrai Suties Bruder Schruns",
+   "near": [
+    9.915196,
+    47.081109,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wildwchs by Bettina Striegl Linz",
+   "near": [
+    14.286931,
+    48.304818,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gathof Aue Assling",
+   "near": [
+    12.662062,
+    46.783299,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Putzreei Klaus Korneuburg",
+   "near": [
+    16.33325,
+    48.343315,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "NÖ Landeskinderggarten II und III Bruck an der Leitha",
+   "near": [
+    16.781543,
+    48.029815,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Apparttement Michaela Westendorf",
+   "near": [
+    12.209349,
+    47.429453,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Unterbergeer Maishofen",
+   "near": [
+    12.807498,
+    47.360703,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Schnitzelewlt Feldkirchen in Kärnten",
+   "near": [
+    14.088208,
+    46.721361,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Dr. Gesien Schmücker-Schüßler Graz",
+   "near": [
+    15.453049,
+    47.071084,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Freiwillige Feuerwer Sebersdorf Bad Waltersdorf",
+   "near": [
+    15.990016,
+    47.186906,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Caamping Dreiländereck Ried im Oberinntal",
+   "near": [
+    10.657287,
+    47.055727,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Schirnhofers Gläserne Fabrki Kaindorf",
+   "near": [
+    15.921055,
+    47.214212,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kneipppanlage Pitztal Sankt Leonhard im Pitztal",
+   "near": [
+    10.863839,
+    47.046206,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "aPris Zeltweg",
+   "near": [
+    14.75411,
+    47.190553,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kritsall Bad Mitterndorf",
+   "near": [
+    14.009534,
+    47.567968,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Krezweg Station XII Vorderweißenbach",
+   "near": [
+    14.159218,
+    48.56025,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kneippbd Admont",
+   "near": [
+    14.608672,
+    47.529879,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Taufe Chirsti Großwarasdorf/Veliki Borištof",
+   "near": [
+    16.550758,
+    47.543493,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Perle Wien",
+   "near": [
+    16.317026,
+    48.198957,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Dr. Herwwig Geyer Graz",
+   "near": [
+    15.421248,
+    47.106209,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kindergarten Kittzeck Kitzeck im Sausal",
+   "near": [
+    15.453252,
+    46.783521,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Uhren Schmukc Optik Zieser Radenthein",
+   "near": [
+    13.703329,
+    46.800463,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Cafe Putseblume Sölden",
+   "near": [
+    11.009796,
+    46.96749,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Irma Polllitzer Wien",
+   "near": [
+    16.314521,
+    48.224052,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Marin my drogery Innsbruck",
+   "near": [
+    11.429769,
+    47.26243,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Aufbahrungshhalle Frankenau-Unterpullendorf",
+   "near": [
+    16.538436,
+    47.475842,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gästeahus Bauernladen Gamser Glanz an der Weinstraße",
+   "near": [
+    15.535794,
+    46.661989,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Blumenkkultur Wien",
+   "near": [
+    16.33294,
+    48.218237,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pfarrkirche Stuben am Alrberg Klösterle",
+   "near": [
+    10.15874,
+    47.138308,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Zum Bikerschhani Stronsdorf",
+   "near": [
+    16.281204,
+    48.637788,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gartestadtkirche Hollabrunn",
+   "near": [
+    16.081034,
+    48.549791,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mahlziet im Zoo Anif",
+   "near": [
+    13.065319,
+    47.756401,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "BP Tankstellle Linz",
+   "near": [
+    14.308462,
+    48.296231,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Erauftalbahn Scheibbs",
+   "near": [
+    15.16071,
+    47.999009,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Dr. Christa Weidigner Salzburg",
+   "near": [
+    13.049234,
+    47.80795,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Motorsprot Fanshop Gerasdorf bei Wien",
+   "near": [
+    16.461713,
+    48.344014,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hotel Montaa Telfes im Stubai",
+   "near": [
+    11.360394,
+    47.16444,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wienerrither Klagenfurt am Wörthersee",
+   "near": [
+    14.272774,
+    46.59163,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Das Pfandleer Eben am Achensee",
+   "near": [
+    11.698082,
+    47.437483,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Allgemeine Sondeerschule Loosdorf",
+   "near": [
+    15.399438,
+    48.199451,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "KFZ Karenr Fohnsdorf",
+   "near": [
+    14.693546,
+    47.201772,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Privatklinnik Leech Graz",
+   "near": [
+    15.449349,
+    47.075509,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Schischule Dorfgasteni Holleis Dorfgastein",
+   "near": [
+    13.10997,
+    47.244757,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Thoams Sabo Innsbruck",
+   "near": [
+    11.393854,
+    47.265804,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Wohnsstudio Georg Uher Wien",
+   "near": [
+    16.400922,
+    48.190091,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Großßer Saal St. Pölten",
+   "near": [
+    15.631198,
+    48.200916,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kolbri Wien",
+   "near": [
+    16.344627,
+    48.20721,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Lechtaler Hauussegen Elbigenalp",
+   "near": [
+    10.432413,
+    47.288595,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pensioon Edlinger Mallnitz",
+   "near": [
+    13.170431,
+    46.989675,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Burgraena Finkenstein Finkenstein",
+   "near": [
+    13.90279,
+    46.546523,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Sternwartepak Wien",
+   "near": [
+    16.333962,
+    48.23183,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Misster Minit Seiersberg-Pirka",
+   "near": [
+    15.410288,
+    47.011853,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mittelschule Veitinngergasse Wien",
+   "near": [
+    16.281682,
+    48.178851,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kreitthof Tristach",
+   "near": [
+    12.818352,
+    46.798001,
+    5
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Pichlwang Timelkkamer Straße Timelkam",
+   "near": [
+    13.615981,
+    47.991005,
+    5
+   ]
+  }
+ ]
+}

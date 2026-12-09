@@ -1,0 +1,173 @@
+{
+ "setup": {
+  "date": "2026-12-09 02:27",
+  "engine": "photon",
+  "cap": "8G",
+  "server_cpus": "0-7",
+  "load_cpus": "16-23",
+  "connections": 256,
+  "git": "a07986a",
+  "photon_download_running": false,
+  "data": "bench-data/photon/planet",
+  "loadavg": [
+   15.9482421875,
+   16.1884765625,
+   15.09912109375
+  ],
+  "binary": "photon-1.3.0.jar",
+  "options": {
+   "jitter": false,
+   "popular": 0.0,
+   "from_set": null,
+   "session": false,
+   "burst_rate": 2000
+  },
+  "heap": "4g"
+ },
+ "generator": {
+  "summary": {
+   "connections_opened": 1999,
+   "failed": 5604,
+   "gave_up": 22814,
+   "ok": 20560,
+   "other_status": 0,
+   "requests": 48978,
+   "seconds": 257.24
+  },
+  "stderr": "dispatch lag us: p50 0 p99 0 max 1664",
+  "cpu_seconds": 488.3
+ },
+ "marks": {
+  "changed_at": 60.0,
+  "stopped_at": 63.32,
+  "started_in": 3.609,
+  "answering_at": 66.94
+ },
+ "reload_seen_at_s": null,
+ "before": {
+  "requests": 12506,
+  "per_second": 208.4,
+  "answered": 0,
+  "last_keystroke": {
+   "sessions": 650,
+   "answered_share": 0.0,
+   "p50": null,
+   "p95": null,
+   "p99": null
+  },
+  "failed": 3900,
+  "gave_up": 8606,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 1.0,
+  "ms": {
+   "p50": null,
+   "p95": null,
+   "p99": null,
+   "p999": null,
+   "max": null
+  },
+  "service_ms": {
+   "p50": null,
+   "p99": null
+  },
+  "queue_wait_ms": {
+   "p50": null,
+   "p99": null,
+   "max": null
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 0.2
+  },
+  "empty_share": 0.0,
+  "answer_bytes": 0
+ },
+ "change_to_end": {
+  "requests": 36472,
+  "per_second": 202.6,
+  "answered": 20560,
+  "last_keystroke": {
+   "sessions": 1889,
+   "answered_share": 0.5532,
+   "p50": 11850.34,
+   "p95": 14383.0,
+   "p99": 15710.19
+  },
+  "failed": 1704,
+  "gave_up": 14208,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.43628,
+  "ms": {
+   "p50": 11849.02,
+   "p95": 13902.15,
+   "p99": 15546.39,
+   "p999": 16441.83,
+   "max": 18650.73
+  },
+  "service_ms": {
+   "p50": 1943.69,
+   "p99": 5566.06
+  },
+  "queue_wait_ms": {
+   "p50": 9980.03,
+   "p99": 9999.77,
+   "max": 10000.0
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 1.66
+  },
+  "empty_share": 0.0038,
+  "answer_bytes": 2766
+ },
+ "all": {
+  "requests": 48978,
+  "per_second": 204.1,
+  "answered": 20560,
+  "last_keystroke": {
+   "sessions": 2539,
+   "answered_share": 0.4116,
+   "p50": 11850.34,
+   "p95": 14383.0,
+   "p99": 15710.19
+  },
+  "failed": 5604,
+  "gave_up": 22814,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.58022,
+  "ms": {
+   "p50": 11849.02,
+   "p95": 13902.15,
+   "p99": 15546.39,
+   "p999": 16441.83,
+   "max": 18650.73
+  },
+  "service_ms": {
+   "p50": 1943.69,
+   "p99": 5566.06
+  },
+  "queue_wait_ms": {
+   "p50": 9980.03,
+   "p99": 9999.77,
+   "max": 10000.0
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 1.66
+  },
+  "empty_share": 0.0038,
+  "answer_bytes": 2766
+ },
+ "memory_events": {
+  "low": 0,
+  "high": 0,
+  "max": 467492,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0,
+  "sock_throttled": 26360
+ }
+}

@@ -1,0 +1,27 @@
+# Changelog
+
+## 0.1.0 (2026-12-09)
+
+Initial public release of **Tachyon**, a self-hosted world geocoder written in Rust with a drop-in Photon HTTP API.
+
+### Index and storage (`TACHYON\x03`)
+- One read-only, memory-mapped shard file per country plus `world.idx` for globally known places (full planet: 220 shards + `world.idx`, 9.57 GiB on disk vs 98.3 GB for Photon 1.3.0; built in ~22 minutes from a Photon planet dump).
+- Entries ordered by rank so top matches sit at the front of every posting list.
+- 64-bit letter masks and letter-pair hashes with runtime-dispatched AVX2 + POPCNT typo scanning.
+- Compact per-shard Bloom filter (`Sec::WordBloom`, ~1.25 bytes/word in level-0 warm data) so irrelevant countries are skipped in RAM without faulting dictionaries from disk under tight memory caps.
+- Simplified street polylines (`Sec::GeomOff`, `Sec::GeomData`) with multi-cell grid indexing and 20 m street tie-break bias for `/reverse`.
+- Multi-language display names (`Sec::LangNames` for `de`, `fr`, `it`), `locality` support, German phonetic codes, Latin transliteration for Greek and Cyrillic, half-width katakana folding, CJK character-pair search and Japanese block-address parsing.
+- Sources: OpenStreetMap via streamed Photon JSON dumps, raw `.osm.pbf` extracts with built-in boundary resolution, and Austria's BEV address register (`--register-at`).
+
+### HTTP API and serving
+- Drop-in Photon-compatible `/api`, `/reverse`, `/structured`, `/status`, plus `/health` and Prometheus `/metrics` (`tachyon_*`).
+- Search-as-you-type with prefixes, typos, compound splitting/joining, abbreviations, `osm_tag` and `layer` filters, `bbox`, and map-view bias (`lat`, `lon`, `zoom`).
+- Bounded worker pool with overload-gated queue shedding, per-session superseding (`429` on stale keystrokes), background warm-up (`MADV_POPULATE_READ`), page-fault watchdog (`io_mode`), and zero-downtime live shard hot-swap.
+- HTTP `Accept-Encoding: gzip` compression (-74.9 % response size), bounded HTTP header checks (`414`/`431`/`501`), and zero query logging.
+
+### Benchmark summary
+- **Planet load (8 GB RAM cap, 8 cores, open loop, answer cache off):** 1,000 req/s at 0.95 ms p50 / 7.20 ms p99 (1.35 cores, 181 MB own heap); sustained capacity 3,250 req/s (1.54 ms p50 / 10.18 ms p99, 0 errors) vs Photon 1.3.0 < 50 req/s; 2,000 req/s burst 100 % answered vs 2.5 %; 6,500 req/s burst (2x capacity) holds 1.86 ms p50 / 13.31 ms p99 on answered requests and recovers in 1 s.
+- **Planet under 2 GB RAM cap (`memory.max = 2G`):** 625 req/s sustained with 0 errors and 0 OOMs (1.67 ms p50, 29.5 ms p95, 1.08 cores, 192 MB own heap).
+- **Sealed search accuracy (20,292 queries across AT, DE, GR, JP):** Austria 92.9 % (+7.5 pts vs Photon), Germany 92.5 % (+8.1 pts), Greece 93.6 % (+3.4 pts, behind in none), Japan 92.7 % (+12.8 pts, behind in none), 9-country neighbours 92.6 % (+8.0 pts).
+- **Reverse geocoding:** Austria 75.8 % vs Photon 56.9 % (+18.9 pts, 0.6 ms cold p50), Greece 74.5 % vs 60.2 % (+14.3 pts, 0.3 ms cold p50).
+- **Five-engine regional comparison (8 GB cap, 8 cores, DE/BY):** Tachyon 92.5 % / >= 3,000 req/s vs Photon 1.3.0 84.4 % / 50-100 req/s, Nominatim 5.3.3 64.2 % / 200 req/s, Pelias 63.6 % / 200 req/s, Typesense 30.2 61.2 % / < 25 req/s.

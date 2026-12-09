@@ -1,0 +1,86 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 33,
+    "top1": 33,
+    "top3": 33,
+    "mrr": 1.0
+   },
+   "groups": {
+    "address": {
+     "n": 7,
+     "top1": 7,
+     "top3": 7,
+     "mrr": 1.0
+    },
+    "street": {
+     "n": 3,
+     "top1": 3,
+     "top3": 3,
+     "mrr": 1.0
+    },
+    "poi": {
+     "n": 9,
+     "top1": 9,
+     "top3": 9,
+     "mrr": 1.0
+    },
+    "town": {
+     "n": 4,
+     "top1": 4,
+     "top3": 4,
+     "mrr": 1.0
+    },
+    "partial": {
+     "n": 3,
+     "top1": 3,
+     "top3": 3,
+     "mrr": 1.0
+    },
+    "typo": {
+     "n": 5,
+     "top1": 5,
+     "top3": 5,
+     "mrr": 1.0
+    },
+    "variant": {
+     "n": 2,
+     "top1": 2,
+     "top3": 2,
+     "mrr": 1.0
+    }
+   },
+   "views": {
+    "written": {
+     "n": 33,
+     "top1": 33,
+     "top3": 33,
+     "mrr": 1.0
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 2.095373987685889,
+    "p95": 6.143852020613849,
+    "p99": 6.147722015157342
+   },
+   "warm": {
+    "p50": NaN,
+    "p95": NaN,
+    "p99": NaN
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 571.2,
+   "VmRSS": 571.2,
+   "RssAnon": 3.3,
+   "RssFile": 567.8,
+   "majflt": 1
+  },
+  "answer_bytes": 3153,
+  "misses": []
+ }
+}

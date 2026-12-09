@@ -1,0 +1,344 @@
+{
+ "search_synonyms": [],
+ "classification_terms": [
+  {
+   "key": "amenity",
+   "value": "atm",
+   "terms": [
+    "Geldautomat",
+    "ATM",
+    "Bancomat",
+    "Geldautomaat",
+    "Bankomat"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "bank",
+   "terms": [
+    "Bank",
+    "Banque",
+    "Banca",
+    "Banco"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "bar",
+   "terms": [
+    "Bar"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "cafe",
+   "terms": [
+    "Café",
+    "Cafe",
+    "Caffè",
+    "Cafetería",
+    "Kawiarnia"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "cinema",
+   "terms": [
+    "Kino",
+    "Cinema",
+    "Cinéma",
+    "Cine",
+    "Bioscoop",
+    "Biograf"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "dentist",
+   "terms": [
+    "Zahnarzt",
+    "Dentist",
+    "Dentiste",
+    "Dentista",
+    "Tandarts",
+    "Tandläkare"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "doctors",
+   "terms": [
+    "Arzt",
+    "Doctor",
+    "Docteur",
+    "Dokter",
+    "Przychodnia",
+    "Läkare"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "fast_food",
+   "terms": [
+    "Schnellimbiss",
+    "Snabbmat"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "fuel",
+   "terms": [
+    "Tankstelle",
+    "Fuel",
+    "Carburant",
+    "Gasolinera",
+    "Brandstof",
+    "Bränsle"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "hospital",
+   "terms": [
+    "Krankenhaus",
+    "Hospital",
+    "Hôpital",
+    "Ospedale",
+    "Ziekenhuis",
+    "Szpital",
+    "Sjukhus"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "kindergarten",
+   "terms": [
+    "Kindergarten",
+    "Kleuterschool",
+    "Przedszkole",
+    "Dagis"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "library",
+   "terms": [
+    "Bücherei",
+    "Library",
+    "Bibliothèque",
+    "Biblioteca",
+    "Bibliotheek",
+    "Biblioteka",
+    "Bibliotek"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "parking",
+   "terms": [
+    "Parkplatz",
+    "Parking"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "pharmacy",
+   "terms": [
+    "Apotheke",
+    "Pharmacy",
+    "Pharmacie",
+    "Farmacia",
+    "Apotheek",
+    "Apteka",
+    "Apotek"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "police",
+   "terms": [
+    "Polizei",
+    "Police",
+    "Polizia",
+    "Policía",
+    "Politie",
+    "Polis"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "post_office",
+   "terms": [
+    "Postamt",
+    "Postkantoor",
+    "Poczta",
+    "Postkontor",
+    "Pošta"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "pub",
+   "terms": [
+    "Kneipe",
+    "Bar",
+    "Pub",
+    "Café"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "restaurant",
+   "terms": [
+    "Restaurant",
+    "Food",
+    "Ristorante",
+    "Restaurante",
+    "Restauracja",
+    "Restaurang"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "school",
+   "terms": [
+    "Schule",
+    "School",
+    "École",
+    "Scuola",
+    "Escuela",
+    "Szkoła",
+    "Skola",
+    "Escola"
+   ]
+  },
+  {
+   "key": "amenity",
+   "value": "toilets",
+   "terms": [
+    "WC",
+    "Toilet",
+    "Toilettes",
+    "Aseos",
+    "Toaleta",
+    "Toalett",
+    "Toalety"
+   ]
+  },
+  {
+   "key": "leisure",
+   "value": "playground",
+   "terms": [
+    "Spielplatz",
+    "Playground",
+    "Speelplaats",
+    "Lekplats"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "bakery",
+   "terms": [
+    "Bäcker",
+    "Bakery",
+    "Boulangerie",
+    "Panetteria",
+    "Panadería",
+    "Bakkerij",
+    "Piekarnia",
+    "Bageri"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "butcher",
+   "terms": [
+    "Fleischerei",
+    "Butcher",
+    "Boucher",
+    "Macellaio",
+    "Carnicería",
+    "Slagerij",
+    "Rzeźnik",
+    "Slaktare"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "clothes",
+   "terms": [
+    "Bekleidungsgeschäft",
+    "Kledingwinkel"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "convenience",
+   "terms": [
+    "Tante-Emma-Laden",
+    "Épicerie",
+    "Gemakswinkel",
+    "Spożywczy",
+    "Närköp"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "florist",
+   "terms": [
+    "Blumenladen",
+    "Florist",
+    "Fleuriste",
+    "Fioraio",
+    "Floristería",
+    "Bloemist",
+    "Kwiaciarnia",
+    "Blommor"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "hairdresser",
+   "terms": [
+    "Frisör",
+    "Hairdresser",
+    "Coiffeur",
+    "Peluquería",
+    "Kapper",
+    "Fryzjer",
+    "Kadeřnictví"
+   ]
+  },
+  {
+   "key": "shop",
+   "value": "supermarket",
+   "terms": [
+    "Supermarkt",
+    "Supermarket",
+    "Supermarché",
+    "Supermercato",
+    "Supermercado"
+   ]
+  },
+  {
+   "key": "tourism",
+   "value": "hotel",
+   "terms": [
+    "Hotel",
+    "Hôtel",
+    "Hotell"
+   ]
+  },
+  {
+   "key": "tourism",
+   "value": "museum",
+   "terms": [
+    "Museum",
+    "Musée",
+    "Museo",
+    "Muzeum",
+    "Museu"
+   ]
+  }
+ ]
+}

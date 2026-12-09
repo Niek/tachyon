@@ -1,0 +1,489 @@
+{
+ "setup": {
+  "date": "2026-12-09 02:49",
+  "engine": "typesense",
+  "cap": "8G",
+  "server_cpus": "0-7",
+  "load_cpus": "16-23",
+  "connections": 256,
+  "git": "a07986a",
+  "photon_download_running": false,
+  "data": "bench-data/engines/typesense/data",
+  "loadavg": [
+   5.1396484375,
+   4.12255859375,
+   6.53662109375
+  ],
+  "binary": "bench-data/engines/typesense/bin/typesense-server (30.2)",
+  "options": {
+   "jitter": false,
+   "popular": 0.0,
+   "from_set": "bench/queries/de-view-9.json",
+   "session": false,
+   "burst_rate": 2000
+  }
+ },
+ "steps": [
+  {
+   "rate": 25,
+   "requests": 1264,
+   "per_second": 21.1,
+   "answered": 1264,
+   "last_keystroke": {
+    "sessions": 70,
+    "answered_share": 1.0,
+    "p50": 6.22,
+    "p95": 17.31,
+    "p99": 34.63
+   },
+   "failed": 0,
+   "gave_up": 0,
+   "other_status": 0,
+   "status_codes": {},
+   "error_share": 0.0,
+   "ms": {
+    "p50": 3.51,
+    "p95": 37.42,
+    "p99": 142.16,
+    "p999": 275.54,
+    "max": 315.98
+   },
+   "service_ms": {
+    "p50": 3.5,
+    "p99": 142.16
+   },
+   "queue_wait_ms": {
+    "p50": 0.01,
+    "p99": 0.11,
+    "max": 0.14
+   },
+   "dispatch_lag_ms": {
+    "p99": 0.0,
+    "max": 0.03
+   },
+   "empty_share": 0.0,
+   "answer_bytes": 6879,
+   "resources": {
+    "cpu_cores": 0.21,
+    "major_faults_per_s": 0.0,
+    "stages": {},
+    "disk_read_mb_s": 0.0,
+    "rss_mb_end": 2610,
+    "rss_mb_max": 2612,
+    "rss_anon_mb_end": 2567,
+    "cgroup_mb_end": 3273,
+    "cgroup_anon_mb_end": 2567,
+    "cgroup_file_mb_end": 667,
+    "cap_hits": 0,
+    "oom_kills": 0,
+    "psi": {
+     "psi_cpu_some": 2545,
+     "psi_mem_some": 0,
+     "psi_mem_full": 0,
+     "psi_io_some": 0,
+     "psi_io_full": 0,
+     "psi_cpu_host": 77219
+    }
+   },
+   "generator": {
+    "summary": {
+     "connections_opened": 256,
+     "failed": 0,
+     "gave_up": 0,
+     "ok": 2117,
+     "other_status": 0,
+     "requests": 2117,
+     "seconds": 90.0
+    },
+    "stderr": "dispatch lag us: p50 0 p99 0 max 48",
+    "cpu_seconds": 0.4
+   }
+  },
+  {
+   "rate": 50,
+   "requests": 2673,
+   "per_second": 44.5,
+   "answered": 2673,
+   "last_keystroke": {
+    "sessions": 141,
+    "answered_share": 1.0,
+    "p50": 7.62,
+    "p95": 17.89,
+    "p99": 181.46
+   },
+   "failed": 0,
+   "gave_up": 0,
+   "other_status": 0,
+   "status_codes": {},
+   "error_share": 0.0,
+   "ms": {
+    "p50": 3.92,
+    "p95": 40.09,
+    "p99": 189.04,
+    "p999": 339.65,
+    "max": 521.3
+   },
+   "service_ms": {
+    "p50": 3.86,
+    "p99": 189.03
+   },
+   "queue_wait_ms": {
+    "p50": 0.02,
+    "p99": 0.12,
+    "max": 0.23
+   },
+   "dispatch_lag_ms": {
+    "p99": 0.0,
+    "max": 0.08
+   },
+   "empty_share": 0.0,
+   "answer_bytes": 6543,
+   "resources": {
+    "cpu_cores": 0.55,
+    "major_faults_per_s": 0.0,
+    "stages": {},
+    "disk_read_mb_s": 0.0,
+    "rss_mb_end": 2606,
+    "rss_mb_max": 2619,
+    "rss_anon_mb_end": 2564,
+    "cgroup_mb_end": 3270,
+    "cgroup_anon_mb_end": 2564,
+    "cgroup_file_mb_end": 667,
+    "cap_hits": 0,
+    "oom_kills": 0,
+    "psi": {
+     "psi_cpu_some": 4232,
+     "psi_mem_some": 0,
+     "psi_mem_full": 0,
+     "psi_io_some": 0,
+     "psi_io_full": 0,
+     "psi_cpu_host": 61033
+    }
+   },
+   "generator": {
+    "summary": {
+     "connections_opened": 256,
+     "failed": 0,
+     "gave_up": 0,
+     "ok": 4305,
+     "other_status": 0,
+     "requests": 4305,
+     "seconds": 90.01
+    },
+    "stderr": "dispatch lag us: p50 0 p99 0 max 78",
+    "cpu_seconds": 0.8
+   }
+  },
+  {
+   "rate": 100,
+   "requests": 5879,
+   "per_second": 98.0,
+   "answered": 5879,
+   "last_keystroke": {
+    "sessions": 307,
+    "answered_share": 1.0,
+    "p50": 7.31,
+    "p95": 20.24,
+    "p99": 33.91
+   },
+   "failed": 0,
+   "gave_up": 0,
+   "other_status": 0,
+   "status_codes": {},
+   "error_share": 0.0,
+   "ms": {
+    "p50": 3.24,
+    "p95": 43.67,
+    "p99": 192.85,
+    "p999": 476.54,
+    "max": 513.62
+   },
+   "service_ms": {
+    "p50": 3.21,
+    "p99": 192.85
+   },
+   "queue_wait_ms": {
+    "p50": 0.02,
+    "p99": 0.11,
+    "max": 0.15
+   },
+   "dispatch_lag_ms": {
+    "p99": 0.0,
+    "max": 0.06
+   },
+   "empty_share": 0.0,
+   "answer_bytes": 6599,
+   "resources": {
+    "cpu_cores": 1.16,
+    "major_faults_per_s": 0.0,
+    "stages": {},
+    "disk_read_mb_s": 0.0,
+    "rss_mb_end": 2643,
+    "rss_mb_max": 2664,
+    "rss_anon_mb_end": 2601,
+    "cgroup_mb_end": 3307,
+    "cgroup_anon_mb_end": 2601,
+    "cgroup_file_mb_end": 667,
+    "cap_hits": 0,
+    "oom_kills": 0,
+    "psi": {
+     "psi_cpu_some": 9240,
+     "psi_mem_some": 0,
+     "psi_mem_full": 0,
+     "psi_io_some": 0,
+     "psi_io_full": 0,
+     "psi_cpu_host": 60813
+    }
+   },
+   "generator": {
+    "summary": {
+     "connections_opened": 256,
+     "failed": 0,
+     "gave_up": 0,
+     "ok": 8681,
+     "other_status": 0,
+     "requests": 8681,
+     "seconds": 90.01
+    },
+    "stderr": "dispatch lag us: p50 0 p99 0 max 4193",
+    "cpu_seconds": 1.6
+   }
+  },
+  {
+   "rate": 200,
+   "requests": 11834,
+   "per_second": 197.2,
+   "answered": 11834,
+   "last_keystroke": {
+    "sessions": 619,
+    "answered_share": 1.0,
+    "p50": 7.88,
+    "p95": 23.67,
+    "p99": 107.52
+   },
+   "failed": 0,
+   "gave_up": 0,
+   "other_status": 0,
+   "status_codes": {},
+   "error_share": 0.0,
+   "ms": {
+    "p50": 3.56,
+    "p95": 48.67,
+    "p99": 192.53,
+    "p999": 386.16,
+    "max": 650.84
+   },
+   "service_ms": {
+    "p50": 3.53,
+    "p99": 192.53
+   },
+   "queue_wait_ms": {
+    "p50": 0.01,
+    "p99": 0.11,
+    "max": 0.15
+   },
+   "dispatch_lag_ms": {
+    "p99": 0.0,
+    "max": 0.05
+   },
+   "empty_share": 0.0,
+   "answer_bytes": 6576,
+   "resources": {
+    "cpu_cores": 2.5,
+    "major_faults_per_s": 0.0,
+    "stages": {},
+    "disk_read_mb_s": 0.0,
+    "rss_mb_end": 2635,
+    "rss_mb_max": 2652,
+    "rss_anon_mb_end": 2592,
+    "cgroup_mb_end": 3298,
+    "cgroup_anon_mb_end": 2592,
+    "cgroup_file_mb_end": 667,
+    "cap_hits": 0,
+    "oom_kills": 0,
+    "psi": {
+     "psi_cpu_some": 318963,
+     "psi_mem_some": 0,
+     "psi_mem_full": 0,
+     "psi_io_some": 0,
+     "psi_io_full": 0,
+     "psi_cpu_host": 320252
+    }
+   },
+   "generator": {
+    "summary": {
+     "connections_opened": 256,
+     "failed": 0,
+     "gave_up": 0,
+     "ok": 18209,
+     "other_status": 0,
+     "requests": 18209,
+     "seconds": 90.01
+    },
+    "stderr": "dispatch lag us: p50 0 p99 0 max 2539",
+    "cpu_seconds": 3.3
+   }
+  },
+  {
+   "rate": 500,
+   "requests": 28476,
+   "per_second": 474.6,
+   "answered": 23563,
+   "last_keystroke": {
+    "sessions": 1477,
+    "answered_share": 0.8233,
+    "p50": 10034.33,
+    "p95": 10843.73,
+    "p99": 11463.08
+   },
+   "failed": 103,
+   "gave_up": 4810,
+   "other_status": 0,
+   "status_codes": {},
+   "error_share": 0.17253,
+   "ms": {
+    "p50": 9998.71,
+    "p95": 11551.57,
+    "p99": 16410.08,
+    "p999": 26960.36,
+    "max": 30616.8
+   },
+   "service_ms": {
+    "p50": 225.11,
+    "p99": 6969.52
+   },
+   "queue_wait_ms": {
+    "p50": 9759.61,
+    "p99": 9999.57,
+    "max": 10000.0
+   },
+   "dispatch_lag_ms": {
+    "p99": 0.0,
+    "max": 0.08
+   },
+   "empty_share": 0.0,
+   "answer_bytes": 6517,
+   "resources": {
+    "cpu_cores": 7.96,
+    "major_faults_per_s": 0.0,
+    "stages": {},
+    "disk_read_mb_s": 0.0,
+    "rss_mb_end": 2838,
+    "rss_mb_max": 2838,
+    "rss_anon_mb_end": 2795,
+    "cgroup_mb_end": 3502,
+    "cgroup_anon_mb_end": 2795,
+    "cgroup_file_mb_end": 667,
+    "cap_hits": 0,
+    "oom_kills": 0,
+    "psi": {
+     "psi_cpu_some": 59031439,
+     "psi_mem_some": 0,
+     "psi_mem_full": 0,
+     "psi_io_some": 118,
+     "psi_io_full": 0,
+     "psi_cpu_host": 53338991
+    }
+   },
+   "generator": {
+    "summary": {
+     "connections_opened": 648,
+     "failed": 176,
+     "gave_up": 4810,
+     "ok": 38752,
+     "other_status": 0,
+     "requests": 43738,
+     "seconds": 102.91
+    },
+    "stderr": "dispatch lag us: p50 0 p99 0 max 1933",
+    "cpu_seconds": 7.7
+   }
+  },
+  {
+   "rate": 350,
+   "requests": 20556,
+   "per_second": 342.6,
+   "answered": 20556,
+   "last_keystroke": {
+    "sessions": 1068,
+    "answered_share": 1.0,
+    "p50": 9.44,
+    "p95": 59.81,
+    "p99": 270.19
+   },
+   "failed": 0,
+   "gave_up": 0,
+   "other_status": 0,
+   "status_codes": {},
+   "error_share": 0.0,
+   "ms": {
+    "p50": 5.41,
+    "p95": 95.07,
+    "p99": 310.08,
+    "p999": 835.4,
+    "max": 1482.29
+   },
+   "service_ms": {
+    "p50": 5.38,
+    "p99": 310.0
+   },
+   "queue_wait_ms": {
+    "p50": 0.01,
+    "p99": 0.09,
+    "max": 0.15
+   },
+   "dispatch_lag_ms": {
+    "p99": 0.0,
+    "max": 0.95
+   },
+   "empty_share": 0.0,
+   "answer_bytes": 6537,
+   "resources": {
+    "cpu_cores": 5.31,
+    "major_faults_per_s": 0.0,
+    "stages": {},
+    "disk_read_mb_s": 0.0,
+    "rss_mb_end": 2666,
+    "rss_mb_max": 2698,
+    "rss_anon_mb_end": 2624,
+    "cgroup_mb_end": 3330,
+    "cgroup_anon_mb_end": 2624,
+    "cgroup_file_mb_end": 667,
+    "cap_hits": 0,
+    "oom_kills": 0,
+    "psi": {
+     "psi_cpu_some": 9100307,
+     "psi_mem_some": 0,
+     "psi_mem_full": 0,
+     "psi_io_some": 0,
+     "psi_io_full": 0,
+     "psi_cpu_host": 8179660
+    }
+   },
+   "generator": {
+    "summary": {
+     "connections_opened": 256,
+     "failed": 0,
+     "gave_up": 0,
+     "ok": 29795,
+     "other_status": 0,
+     "requests": 29795,
+     "seconds": 90.24
+    },
+    "stderr": "dispatch lag us: p50 0 p99 0 max 3921",
+    "cpu_seconds": 5.4
+   }
+  }
+ ],
+ "broke_at": 500,
+ "memory_events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0,
+  "sock_throttled": 0
+ },
+ "capacity_last_good": 350
+}

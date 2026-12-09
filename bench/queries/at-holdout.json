@@ -1,0 +1,377 @@
+{
+ "name": "at-holdout",
+ "country": "at",
+ "about": "Questions of the same kinds written after the ranking was tuned, never used for tuning.",
+ "licence": "CC0",
+ "queries": [
+  {
+   "g": "address",
+   "q": "Stadtplatz 1 Steyr",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "stadtplatz 1",
+    "steyr"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Marktstraße 10 Dornbirn",
+   "at": [
+    9.75,
+    47.45
+   ],
+   "want": [
+    "marktstrasse 10",
+    "dornbirn"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Neubaugasse 20 Graz",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "neubaugasse 20",
+    "graz"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Lerchenfelder Straße 100",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "lerchenfelder strasse 100"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Praterstraße 50",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "praterstrasse 50"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Taborstraße 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "taborstrasse 1"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Kaiser-Josef-Platz 1 Wels",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "kaiser josef platz 1",
+    "wels"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Universitätsstraße",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "universitatsstrasse",
+    "graz"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Herzog-Friedrich-Straße",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "herzog friedrich strasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Neutorgasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "neutorgasse"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Riesenrad",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "riesenrad"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Karlskirche",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karlskirche"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Votivkirche",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "votivkirche"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Murinsel",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "murinsel"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Lentos",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "lentos"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Mirabellgarten",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "mirabell"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Hofkirche Innsbruck",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "hofkirche"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Minimundus",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "minimundus"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Schloss Belvedere",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "belvedere"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Feldkirch",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "feldkirch"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Steyr",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "steyr"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Baden bei Wien",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "baden"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Melk",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "melk"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Karlsk",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karlskirche"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Lerchenfelder Str",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "lerchenfelder strasse"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Riesenr",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "riesenrad"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Votivkriche",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "votivkirche"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Neutrogasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "neutorgasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Feldkrich",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "feldkirch"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mirabelgarten",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "mirabell"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Taborstrase 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "taborstrasse 1"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Universitaetsstrasse",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "universitatsstrasse",
+    "graz"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Herzog Friedrich Strasse",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "herzog friedrich strasse"
+   ]
+  }
+ ]
+}

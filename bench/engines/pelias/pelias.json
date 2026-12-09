@@ -1,0 +1,29 @@
+{
+  "logger": { "level": "info", "timestamp": true },
+  "esclient": { "apiVersion": "7.5", "hosts": [ { "host": "127.0.0.1", "port": 8951 } ] },
+  "elasticsearch": {
+    "settings": { "index": { "refresh_interval": "10s", "number_of_replicas": "0", "number_of_shards": "1" } }
+  },
+  "api": {
+    "services": {
+      "pip": { "url": "http://127.0.0.1:8954" },
+      "libpostal": { "url": "http://127.0.0.1:8955" },
+      "placeholder": { "url": "http://127.0.0.1:8953" }
+    }
+  },
+  "imports": {
+    "adminLookup": { "enabled": true },
+    "openstreetmap": {
+      "leveldbpath": "/data/leveldb",
+      "datapath": "/data/openstreetmap",
+      "import": [ { "filename": "bayern-261206.osm.pbf" } ]
+    },
+    "polyline": { "datapath": "/data/polylines", "files": [ "extract.0sv" ] },
+    "whosonfirst": {
+      "datapath": "/data/whosonfirst",
+      "countryCode": "DE",
+      "importPostalcodes": false,
+      "importPlace": [ "85633111" ]
+    }
+  }
+}

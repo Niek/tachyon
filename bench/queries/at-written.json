@@ -1,0 +1,1563 @@
+{
+ "name": "at-written",
+ "country": "at",
+ "about": "136 questions as people type them into a map of Austria: addresses with numbers, streets, objects by name and by kind, towns, districts, half-typed words, umlaut and ß spellings, typos. Written by hand. Ortolan's ranking was tuned on this set, so it is no fair measure on its own; see at-holdout.json.",
+ "licence": "CC0",
+ "queries": [
+  {
+   "g": "address",
+   "q": "Mariahilfer Straße 120",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse 120"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Stephansplatz 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "stephansplatz 1"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Favoritenstraße 15",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "favoritenstrasse 15"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Landstraßer Hauptstraße 2",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "landstrasser hauptstrasse 2"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Thaliastraße 50",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "thaliastrasse 50"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Wiedner Hauptstraße 7",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "wiedner hauptstrasse 7"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Neubaugasse 64",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "neubaugasse 64"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Kirchengasse 5",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "kirchengasse 5",
+    "wien"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Schönbrunner Schloßstraße 47",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schonbrunner schlossstrasse 47"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Linzer Straße 400",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "linzer strasse 400",
+    "wien"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Am Hof 2",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "am hof 2",
+    "wien"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Universitätsring 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "universitatsring 1"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Favoritenstraße 100 1100 Wien",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "favoritenstrasse 100"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Herrengasse 16 Graz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "herrengasse 16",
+    "graz"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Hauptplatz 1 Linz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hauptplatz 1",
+    "linz"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Getreidegasse 9 Salzburg",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "getreidegasse 9",
+    "salzburg"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Maria-Theresien-Straße 18",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "maria theresien strasse 18",
+    "innsbruck"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Annenstraße 30",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "annenstrasse 30",
+    "graz"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Landstraße 1",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "landstrasse 1",
+    "linz"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Alter Platz 1",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "alter platz 1",
+    "klagenfurt"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Hauptstraße 5 Mödling",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hauptstrasse",
+    " 5",
+    "modling"
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Rathausplatz 1 St. Pölten",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "rathausplatz 1",
+    "polten"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Mariahilfer Straße",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse",
+    "wien"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Ottakringer Straße",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "ottakringer strasse",
+    "wien"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Rennweg",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "rennweg",
+    "wien"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Burggasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "burggasse",
+    "wien"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Lerchenfelder Gürtel",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "lerchenfelder gurtel"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Wienerbergstraße",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "wienerbergstrasse"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Herrengasse",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "herrengasse",
+    "graz"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Herrengasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "herrengasse",
+    "wien"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Sporgasse",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "sporgasse",
+    "graz"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Linzer Gasse",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "linzer gasse",
+    "salzburg"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Landstraße",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "landstrasse",
+    "linz"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Museumstraße",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "museumstrasse",
+    "innsbruck"
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Bahnhofstraße",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "bahnhofstrasse",
+    "klagenfurt"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Schloss Schönbrunn",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schonbrunn"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Stephansdom",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "stephansdom"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Hofburg",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hofburg"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Albertina",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "albertina"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Belvedere",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "belvedere"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Naschmarkt",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "naschmarkt"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Hauptbahnhof",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hauptbahnhof",
+    "wien"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Westbahnhof",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "westbahnhof"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Flughafen Wien",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "flughafen"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Ernst-Happel-Stadion",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "ernst happel stadion"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Haus des Meeres",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "haus des meeres"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Tiergarten Schönbrunn",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "tiergarten schonbrunn"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Café Central",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "cafe central"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Figlmüller",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "figlmuller"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Plachutta",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "plachutta"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Donauinsel",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "donauinsel"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Schloßberg",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "schlossberg",
+    "graz"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Kunsthaus Graz",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "kunsthaus"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Pöstlingberg",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "postlingberg"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Ars Electronica Center",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "ars electronica"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Festung Hohensalzburg",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "hohensalzburg"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Goldenes Dachl",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "goldenes dachl"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Bergisel",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "bergisel"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Wörthersee",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "worthersee"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Großglockner",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "grossglockner"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "IKEA Vösendorf",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "ikea"
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Allgemeines Krankenhaus",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "allgemeines krankenhaus"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Apotheke",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "apotheke"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Billa",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "billa"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Spar",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "any": [
+    "spar",
+    "eurospar",
+    "interspar"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Hofer",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "hofer"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Supermarkt",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "any": [
+    "billa",
+    "spar",
+    "hofer",
+    "lidl",
+    "penny",
+    "merkur",
+    "mpreis",
+    "unimarkt",
+    "supermarkt",
+    "nah frisch",
+    "denn"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Tankstelle",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "any": [
+    "omv",
+    "bp",
+    "shell",
+    "eni",
+    "avanti",
+    "turmol",
+    "jet",
+    "tankstelle",
+    "genol",
+    "a1",
+    "diesel"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Krankenhaus",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "any": [
+    "krankenhaus",
+    "klinikum",
+    "spital",
+    "kepler"
+   ]
+  },
+  {
+   "g": "category",
+   "q": "Bäckerei",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "any": [
+    "backerei",
+    "ankerbrot",
+    "anker",
+    "stroeck",
+    "felber",
+    "der mann",
+    "joseph"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Linz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "linz"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Graz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "graz"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Hallstatt",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hallstatt"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Zell am See",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "zell am see"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Bad Ischl",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "bad ischl"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Kitzbühel",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "kitzbuhel"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "St. Pölten",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "polten"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Wiener Neustadt",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "wiener neustadt"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Mödling",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "modling"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Krems",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "krems"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Villach",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "villach"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Bregenz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "bregenz"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Schladming",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "schladming"
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Leoben",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "leoben"
+   ]
+  },
+  {
+   "g": "district",
+   "q": "Ottakring",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "ottakring"
+   ]
+  },
+  {
+   "g": "district",
+   "q": "Floridsdorf",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "floridsdorf"
+   ]
+  },
+  {
+   "g": "district",
+   "q": "Hietzing",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hietzing"
+   ]
+  },
+  {
+   "g": "district",
+   "q": "Eggenberg",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "eggenberg"
+   ]
+  },
+  {
+   "g": "district",
+   "q": "Urfahr",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "urfahr"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Mariahilfer Str",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "mariahi",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilf"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Stephansp",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "stephansplatz"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Schönbr",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schonbrunn"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Westbah",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "westbahn"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Hauptbahnh",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "hauptbahnhof",
+    "graz"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Getreideg",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "getreidegasse"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Praterst",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "praterst"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Ottakringer Straße 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "ottakringer strasse 1"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Naschm",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "naschmarkt"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Herreng",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "herrengasse",
+    "graz"
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Kärntner",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karntner"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Mariahilfer Strasse 120",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse 120"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Mariahilferstraße",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "mariahilferstrasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Mariahilfer Str. 120",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse 120"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Schoenbrunn",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schonbrunn"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Schonbrunn",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schonbrunn"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Doebling",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "dobling"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Waehringer Strasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "wahringer strasse"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Währinger Str. 10",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "wahringer strasse 10"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Muerzzuschlag",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "murzzuschlag"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Grossglockner",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "grossglockner"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Schlossberg Graz",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "schlossberg"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Sankt Pölten",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "polten"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "St Poelten",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "polten"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Kaerntner Strasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karntner strasse"
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Maria Theresien Strasse",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "maria theresien strasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mariahilfer Strase",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "mariahilfer strasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Stefansplatz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "stephansplatz"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Schönbrun",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schonbrunn"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Favoritenstrase 15",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "favoritenstrasse 15"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Weiringergasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "weyringergasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Schwedenplaz",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "schwedenplatz"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Kärntnerstraße",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karntner strasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Lerchenfelderstrasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "lerchenfelder strasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Hietzinger Hauptstrase",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "hietzinger hauptstrasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Praterstren",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "praterstern"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Getreidegase",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "getreidegasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Innsbruk",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "innsbruck"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Salzbrug",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "salzburg"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Klagenfrut",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "klagenfurt"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Belvedre",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "belvedere"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Albertna",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "albertina"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Gumpendorfer Strase 10",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "gumpendorfer strasse 10"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Daliastraße",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "thaliastrasse"
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Meidlinger Haupstrasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "meidlinger hauptstrasse"
+   ]
+  }
+ ]
+}

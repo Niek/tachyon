@@ -1,0 +1,131 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 136,
+    "top1": 134,
+    "top3": 136,
+    "mrr": 0.9926
+   },
+   "groups": {
+    "address": {
+     "n": 22,
+     "top1": 22,
+     "top3": 22,
+     "mrr": 1.0
+    },
+    "street": {
+     "n": 13,
+     "top1": 13,
+     "top3": 13,
+     "mrr": 1.0
+    },
+    "poi": {
+     "n": 27,
+     "top1": 26,
+     "top3": 27,
+     "mrr": 0.9815
+    },
+    "category": {
+     "n": 8,
+     "top1": 8,
+     "top3": 8,
+     "mrr": 1.0
+    },
+    "town": {
+     "n": 14,
+     "top1": 14,
+     "top3": 14,
+     "mrr": 1.0
+    },
+    "district": {
+     "n": 5,
+     "top1": 5,
+     "top3": 5,
+     "mrr": 1.0
+    },
+    "partial": {
+     "n": 12,
+     "top1": 12,
+     "top3": 12,
+     "mrr": 1.0
+    },
+    "variant": {
+     "n": 16,
+     "top1": 16,
+     "top3": 16,
+     "mrr": 1.0
+    },
+    "typo": {
+     "n": 19,
+     "top1": 18,
+     "top3": 19,
+     "mrr": 0.9737
+    }
+   },
+   "views": {
+    "written": {
+     "n": 136,
+     "top1": 134,
+     "top3": 136,
+     "mrr": 0.9926
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 3.1620580120943487,
+    "p95": 11.663912970107049,
+    "p99": 14.896546956151724
+   },
+   "warm": {
+    "p50": NaN,
+    "p95": NaN,
+    "p99": NaN
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 1960.5,
+   "VmRSS": 1960.5,
+   "RssAnon": 3.0,
+   "RssFile": 1957.5,
+   "majflt": 45
+  },
+  "answer_bytes": 3548,
+  "misses": [
+   {
+    "g": "poi",
+    "view": "written",
+    "cc": null,
+    "q": "Allgemeines Krankenhaus",
+    "at": [
+     16.35,
+     48.2
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "akh wien wahringer gurtel 18 20 1090 wien alsergrund osterreich",
+     "allgemeines krankenhaus wahringer gurtel 18 20 1090 wien alsergrund osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "written",
+    "cc": null,
+    "q": "Stefansplatz",
+    "at": [
+     16.35,
+     48.2
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "stefansplatz 8200 albersdorf prebuch osterreich",
+     "stephansplatz 1010 wien innere stadt osterreich"
+    ]
+   }
+  ]
+ }
+}

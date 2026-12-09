@@ -1,0 +1,1553 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 1298,
+    "top1": 1032,
+    "top3": 1070,
+    "mrr": 0.8111
+   },
+   "groups": {
+    "address": {
+     "n": 110,
+     "top1": 56,
+     "top3": 56,
+     "mrr": 0.5091
+    },
+    "street": {
+     "n": 110,
+     "top1": 93,
+     "top3": 93,
+     "mrr": 0.8455
+    },
+    "street on map": {
+     "n": 110,
+     "top1": 109,
+     "top3": 109,
+     "mrr": 0.9909
+    },
+    "object": {
+     "n": 110,
+     "top1": 80,
+     "top3": 85,
+     "mrr": 0.751
+    },
+    "object on map": {
+     "n": 110,
+     "top1": 109,
+     "top3": 109,
+     "mrr": 0.9932
+    },
+    "place": {
+     "n": 110,
+     "top1": 103,
+     "top3": 107,
+     "mrr": 0.9545
+    },
+    "half typed": {
+     "n": 220,
+     "top1": 198,
+     "top3": 211,
+     "mrr": 0.9313
+    },
+    "typo": {
+     "n": 198,
+     "top1": 144,
+     "top3": 150,
+     "mrr": 0.742
+    },
+    "without accents": {
+     "n": 110,
+     "top1": 91,
+     "top3": 94,
+     "mrr": 0.8409
+    },
+    "kind on map": {
+     "n": 110,
+     "top1": 49,
+     "top3": 56,
+     "mrr": 0.4877
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 3.6943989689461887,
+    "p95": 53.08547697495669,
+    "p99": 185.7037179870531
+   },
+   "warm": {
+    "p50": 1.7114380025304854,
+    "p95": 6.194827961735427,
+    "p99": 9.388977021444589
+   },
+   "keystrokes": {
+    "n": 24262,
+    "p50": 1.658662047702819,
+    "p95": 10.560355964116752,
+    "p99": 37.14218101231381,
+    "max": 576.9536989973858
+   },
+   "typed_until_found": {
+    "found": 1147,
+    "of": 1298,
+    "median_share": 0.467
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 5896.2,
+   "VmRSS": 5896.2,
+   "RssAnon": 4.2,
+   "RssFile": 5892.0
+  },
+  "answer_bytes": 2631,
+  "misses": [
+   {
+    "g": "address",
+    "q": "Minoritenplatz 1, Bruck an der Mur",
+    "rank": 0,
+    "got": [
+     "bruck an der mur 8600 bezirk bruck murzzuschlag steiermark osterreich",
+     "pernegg an der mur bezirk bruck murzzuschlag steiermark osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Dorf 2b, Vomp",
+    "rank": 0,
+    "got": [
+     "abzugsgraben vom alten dorf hellwege landkreis rotenburg wumme niedersachsen deutschland",
+     "schones vom dorf dorfstrasse 21514 fitzen kreis herzogtum lauenburg schleswig holstein deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Otto-Glöckel-Straße 3, Pottendorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Schröck 4, Kollerschlag",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Barbarasiedlung 117, Turracher Höhe",
+    "rank": 0,
+    "got": [
+     "drogheria louisenstrasse 84a 61348 bad homburg vor der hohe innenstadt hochtaunuskreis hessen deutschland",
+     "thurgauer strasse 78224 singen hohentwiel landkreis konstanz baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Oswald-Milser-Straße 6, Mils",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Pyhra 20, Oed-Oehling",
+    "rank": 0,
+    "got": [
+     "oed oehling 3312 bezirk amstetten niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Pilgrimweg 8, Krenglbach",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Vinzenz-Till-Gasse 4, Bruck an der Mur",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Kirchensiedlung 15, Grabern",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Kramerweg 10, Schlierbach",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Pruggererberg 66, Michaelerberg-Pruggern",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "St.Georgnerstraße 58, Waidhofen an der Ybbs",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "August Novy-Straße 18, St. Pölten",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Schloßstraße 37, Hausmening",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Hörgas 128, Hörgas",
+    "rank": 0,
+    "got": [
+     "horgau 86497 landkreis augsburg bayern deutschland",
+     "horga 737243 vaslui romania"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Hauptstraße 45, Mautern in Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Florianiplatz 4, Michelhausen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Westgasse 33, Kapellerfeld",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Spitzzicken 85, Rotenturm an der Pinka",
+    "rank": 0,
+    "got": [
+     "rotenturm an der pinka 7501 bezirk oberwart burgenland osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Klosterstraße 18, Biedermannsdorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Harruckerstraße 31, Schenkenfelden",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Stanger Straße 21f, Kirchschlag in der Buckligen Welt",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Erlenweg 7, Eugendorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Am Anger 11, Großengersdorf",
+    "rank": 0,
+    "got": [
+     "am anger 11 02979 elsterheide bergen landkreis bautzen sachsen deutschland",
+     "am anger 11 39171 sulzetal schwaneberg borde sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "23. Straße 20, Kematen an der Ybbs",
+    "rank": 0,
+    "got": [
+     "kematen an der ybbs 3331 bezirk amstetten niederosterreich osterreich",
+     "hubsch rosa luxemburg strasse 16727 velten an der marwitzer trift oberhavel brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Anton-Windhager-Straße 21, Seekirchen am Wallersee",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Marktplatz 18, Haag am Hausruck",
+    "rank": 0,
+    "got": [
+     "marktplatz 18 84559 kraiburg haag landkreis muhldorf am inn bayern deutschland",
+     "haag am hausruck 4680 bezirk grieskirchen oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Amselstraße 2, Wolfern",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Koglerstraße 17, Laussa",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Ferndorfer Straße 4, Uggowitz",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Teichstraße 6, Wartberg an der Krems",
+    "rank": 0,
+    "got": [
+     "teichstrasse 99326 stadtilm dornfeld an der ilm ilm kreis thuringen deutschland",
+     "ferienapartment an der kunstakademie teichstrasse 22a 52396 heimbach hausen kreis duren nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Bründlgasse 1, Sieghartskirchen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Fuchsgasse 19, Seyring",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Lödersdorf II 33, Riegersburg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Hauptstraße 22, Edelstal",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Steinbruchstraße 1, Erlauf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Aug 5, St. Roman",
+    "rank": 0,
+    "got": [
+     "roman street 5 k0k 2s0 stone mills lennox and addington ontario canada",
+     "impasse romane 5 1955 st pierre de clages saint pierre de clages conthey valais wallis schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Edling 57, Ludmannsdorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Mühlgasse 16, Drösing",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Altau 15, Senftenberg",
+    "rank": 0,
+    "got": [
+     "senftenberger strasse 03205 calau altnau hołtna oberspreewald lausitz gorne błota łuzyca brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Leoprechting 68, Taufkirchen an der Pram",
+    "rank": 0,
+    "got": [
+     "taufkirchen an der pram 4775 bezirk scharding oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Lehenweg 30, Hard",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Karlsdorf 8, Lieserbrücke",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Hans-Treml-Straße 7, Bischofshofen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Eichberg 161, Sankt Johann im Saggautal",
+    "rank": 0,
+    "got": [
+     "sankt johann im saggautal 8453 bezirk leibnitz steiermark osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Zur Leithamühle 3, Neudörfl",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Thann 4, Hargelsberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Artolz 17, Pfaffenschlag bei Waidhofen a.d.Thaya",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Kuchling 35, Maria Saal",
+    "rank": 0,
+    "got": [
+     "maria saal 9063 bezirk klagenfurt land karnten osterreich",
+     "santa maria di sala 30036 venezia veneto italia"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Haid 21, Saalfelden am Steinernen Meer",
+    "rank": 0,
+    "got": [
+     "saalfelden am steinernen meer 5760 bezirk zell am see salzburg osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Schönfeldweg 1, Schlitters",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Holzhauserweg 7, Lamprechtshausen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "q": "Gerstberg 3, Strengberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Desselbrunner Straße, Pinsdorf",
+    "rank": 0,
+    "got": [
+     "piesdorfer strasse 06420 konnern belleben salzlandkreis sachsen anhalt deutschland",
+     "piesdorfer strasse 06347 gerbstedt ihlewitz mansfeld sudharz sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "Passauer Straße, Kirchberg am Wagram",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Südsteirische Grenz Straße, Straß in Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Dorf, Hittisau",
+    "rank": 0,
+    "got": [
+     "kolberger dorfstrasse 15754 heidesee kolberg dahme spreewald brandenburg deutschland",
+     "gussower dorfstrasse 15754 heidesee gussow dahme spreewald brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "Süd Autobahn, Arnoldstein",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Zementwerkstraße, Bludenz",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Am Stollingbach, Sankt Lorenzen im Mürztal",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Pyhrn Autobahn, Wald am Schoberpaß",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Am Limberg, Krems an der Donau",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Leobengraben, Krems in Kärnten",
+    "rank": 0,
+    "got": [
+     "krems in karnten bezirk spittal an der drau karnten osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "Güterweg St. Margarethen - Milchgrub, Sankt Margarethen im Burgenland",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Kirchplatz, Kraubath an der Mur",
+    "rank": 0,
+    "got": [
+     "kirchplatz 71711 steinheim an der murr hagnachhof landkreis ludwigsburg baden wurttemberg deutschland",
+     "kirchplatz 71737 kirchberg an der murr rems murr kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "St.-Martiner-Straße, Velden",
+    "rank": 0,
+    "got": [
+     "st martin zurcher strasse 253 9014 st gallen bruggen wahlkreis st gallen st gallen schweiz suisse svizzera svizra",
+     "staatsstrasse 8888 heiligkreuz mels st martin wahlkreis sarganserland st gallen schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "Fischerweg, Maria Wörth",
+    "rank": 0,
+    "got": [
+     "maria worth bezirk klagenfurt land karnten osterreich",
+     "maria drive 76108 fort worth tarrant county texas united states"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "Wölkartweg, Maria Lankowitz",
+    "rank": 0,
+    "got": [
+     "maria lankowitz bezirk voitsberg steiermark osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "q": "Arnfels-Eichbergweg, Leutschach an der Weinstraße",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "q": "Pühretstraße, Kematen am Innbach",
+    "rank": 0,
+    "got": [
+     "kematen am innbach 4633 bezirk grieskirchen oberosterreich osterreich",
+     "blumenweg 4633 kematen innbach kematen am innbach osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "q": "Koglerweg",
+    "rank": 0,
+    "got": [
+     "koglerweg 8832 oberwolz katastralgemeinde winklern bezirk murau steiermark osterreich",
+     "koglerweg 8831 oberwolz katastralgemeinde schonberg bezirk murau steiermark osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Tabak trafik Wien",
+    "rank": 9,
+    "got": [
+     "tabak trafik gartenheimstrasse 47 1220 wien donaustadt osterreich",
+     "tabak trafik landstrasser hauptstrasse 70 1030 wien landstrasse osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Maria grüßt den Wanderer Neustift im Stubaital",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Camping Breznik Sankt Kanzian am Klopeiner See",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Wildauer's Edelbrände Aschau im Zillertal",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Kapelle in Boden Sankt Leonhard im Pitztal",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Skateboardplatz Amstetten",
+    "rank": 2,
+    "got": [
+     "skateboardplatz stadionstrasse 3363 amstetten katastralgemeinde hausmening bezirk amstetten niederosterreich osterreich",
+     "skateboardplatz heidestrasse 3300 amstetten katastralgemeinde mauer bei amstetten bezirk amstetten niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Appartementhaus Höller Sankt Georgen am Kreischberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Klosterbauer Maria Enzersdorf",
+    "rank": 0,
+    "got": [
+     "maria enzersdorf 2344 bezirk modling niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Betreutes Wohnen St. Johann in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "St. Martin Obertraun",
+    "rank": 0,
+    "got": [
+     "st martin tr12 6bw kernow cornwall england united kingdom",
+     "saint martin g0m 1b0 beauce sartigan quebec canada"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "5-Sterne-Camping Zugspitz Resort Ehrwald",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Ferienwohnungen Schönangerhof Seefeld in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Hotel Montjola St. Anton am Arlberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Der Schatz im Sacke Gerlos",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Unsere Liebe Frau und hl. Anna am Kirchanger Kirchberg in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Bonita Wien",
+    "rank": 2,
+    "got": [
+     "bonita breitenfurter strasse 372 5 1230 wien liesing osterreich",
+     "bonita elterleinplatz 1170 wien hernals osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Zwingermauer Eggenburg",
+    "rank": 2,
+    "got": [
+     "zwingermauer pater fischer weg 3730 eggenburg katastralgemeinde eggenburg bezirk horn niederosterreich osterreich",
+     "zwingermauer schwarze gasse 3730 eggenburg katastralgemeinde eggenburg bezirk horn niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Ottenhof Brixen im Thale",
+    "rank": 0,
+    "got": [
+     "brixen im thale 6364 bezirk kitzbuhel tirol osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Heilig-Kreuz Kirche Hall in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Oberbank Waidhofen an der Ybbs",
+    "rank": 2,
+    "got": [
+     "waidhofen an der ybbs 3340 niederosterreich osterreich",
+     "waidhofen an der ybbs 3340 waidhofen an der ybbs niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "De Merin - Boutique Hotel Straden Straden",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Flaschenpost -Weinbar Waidhofen an der Ybbs",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Friedhofskapelle Krems an der Donau",
+    "rank": 0,
+    "got": [
+     "krems an der donau niederosterreich osterreich",
+     "mautern an der donau bezirk krems niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Florian Morawith Kreuz Sigleß",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Land lebt auf Weißkirchen in Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Lacknerhof Jugendheim St. Johann in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Rastplatz Oule Hopfgarten in Defereggen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Gasthof Pension Jägerheim Wald am Arlberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "q": "Gnadenstuhl Zwettl-Niederösterreich",
+    "rank": 2,
+    "got": [
+     "gnadenstuhl propstei 3910 zwettl niederosterreich katastralgemeinde koppenzeil bezirk zwettl niederosterreich osterreich",
+     "gnadenstuhl oberstrahlbacher strasse 3910 zwettl niederosterreich katastralgemeinde oberstrahlbach bezirk zwettl niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "q": "Gemeindeamt Katzelsdorf Katzelsdorf an der Leitha",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object on map",
+    "q": "Miranda",
+    "rank": 4,
+    "got": [
+     "miranda isernia molise italia",
+     "miranda 191520 norte cauca colombia"
+    ]
+   },
+   {
+    "g": "place",
+    "q": "Neukirchen an der Wild, Niederösterreich",
+    "rank": 0,
+    "got": [
+     "gopfritz an der wild bezirk zwettl niederosterreich osterreich",
+     "reichenau an der rax 2651 bezirk neunkirchen niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "q": "Altenberg an der Rax, Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "place",
+    "q": "Ring, Steiermark",
+    "rank": 2,
+    "got": [
+     "fehring bezirk sudoststeiermark steiermark osterreich",
+     "ring 8230 hartberg bezirk hartberg furstenfeld steiermark osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "q": "Eichberg, Niederösterreich",
+    "rank": 2,
+    "got": [
+     "eichberg grossdietmanns bezirk gmund niederosterreich osterreich",
+     "eichberg 2640 gloggnitz bezirk neunkirchen niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "q": "St. Pankraz, Oberösterreich",
+    "rank": 0,
+    "got": [
+     "st florian 4490 bezirk linz land oberosterreich osterreich",
+     "st lorenz bezirk vocklabruck oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "q": "Ebersdorf, Steiermark",
+    "rank": 2,
+    "got": [
+     "ebersdorf 8273 bezirk hartberg furstenfeld steiermark osterreich",
+     "ebersdorf 8342 gnas bezirk sudoststeiermark steiermark osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "q": "Lanzendorf, Niederösterreich",
+    "rank": 2,
+    "got": [
+     "lanzendorf 2326 bezirk bruck an der leitha niederosterreich osterreich",
+     "lanzendorf 2130 mistelbach bezirk mistelbach niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Wiener",
+    "rank": 2,
+    "got": [
+     "wiener neustadt 2700 niederosterreich osterreich",
+     "wiener strasse 4053 ansfelden osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Ostri",
+    "rank": 2,
+    "got": [
+     "ostritz gorlitz sachsen deutschland",
+     "ostring 2334 vosendorf katastralgemeinde vosendorf bezirk modling niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Prome",
+    "rank": 2,
+    "got": [
+     "ပြည် 08151 bago region မြန်မာ",
+     "promenade 3970 weitra osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Bahnhofs",
+    "rank": 2,
+    "got": [
+     "bahnhofsplatz 93333 neustadt an der donau mauern landkreis kelheim bayern deutschland",
+     "bahnhofsstrasse 4840 vocklabruck buchleiten bezirk vocklabruck oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Pressin",
+    "rank": 2,
+    "got": [
+     "pressins 38480 isere auvergne rhone alpes france",
+     "pressingberg 9861 krems in karnten bezirk spittal an der drau karnten osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Rosegg",
+    "rank": 3,
+    "got": [
+     "rosegg 9232 bezirk villach land karnten osterreich",
+     "rosegg 8191 birkfeld osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Keller",
+    "rank": 3,
+    "got": [
+     "keller 76248 tarrant county texas united states",
+     "keller accomack virginia united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Wiesen",
+    "rank": 3,
+    "got": [
+     "wiesen bezirk mattersburg burgenland osterreich",
+     "wiesen 63831 landkreis aschaffenburg bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Johann-Staud-St",
+    "rank": 10,
+    "got": [
+     "st johann 4056 basel basel stadt schweiz suisse svizzera svizra",
+     "st johann hagenaustrasse 4056 basel st johann basel stadt schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Dunk",
+    "rank": 2,
+    "got": [
+     "dunkerque nord hauts de france france",
+     "dunk shop gumpendorfer strasse 1060 wien mariahilf osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Opel Pl",
+    "rank": 0,
+    "got": [
+     "opelplatz 4633 kematen innbach kematen am innbach osterreich",
+     "orel 330 35 listany okres plzen sever plzensky kraj cesko"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Easy Dr",
+    "rank": 0,
+    "got": [
+     "driffield east riding of yorkshire england united kingdom",
+     "dronfield north east derbyshire derbyshire england united kingdom"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Pear",
+    "rank": 4,
+    "got": [
+     "pearl city 96782 honolulu hawaii united states",
+     "pearl rankin mississippi united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Zum Grünen",
+    "rank": 2,
+    "got": [
+     "zum grunen 32469 petershagen seelenfeld kreis minden lubbecke nordrhein westfalen deutschland",
+     "zum grunen haus markt 48 5360 st wolfgang im salzkammergut st wolfgang bezirk gmunden oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Polvere di St",
+    "rank": 0,
+    "got": [
+     "strada piscin di polvere 01100 viterbo centro giovanni xxiii viterbo lazio italia",
+     "polvere di stelle via elena fioretti 62100 macerata vergini macerata marche italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Donaus",
+    "rank": 2,
+    "got": [
+     "donaustadt 1220 wien donaustadt osterreich",
+     "donaustadtbrucke donauufer autobahn 1220 wien donaustadt osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Müll",
+    "rank": 3,
+    "got": [
+     "mull argyll and bute alba scotland united kingdom",
+     "mull ml6 8dr chapelhall north lanarkshire alba scotland united kingdom"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Trini",
+    "rank": 10,
+    "got": [
+     "trinidad and tobago trinidad and tobago",
+     "trinidad 81082 las animas colorado united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Derend",
+    "rank": 2,
+    "got": [
+     "derendorf 40476 dusseldorf nordrhein westfalen deutschland",
+     "derendinger steiermarker strasse 14 4560 kirchdorf an der krems bezirk kirchdorf oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Yama",
+    "rank": 4,
+    "got": [
+     "yama saji rano kano nigeria",
+     "yuma yuma arizona united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Birken",
+    "rank": 10,
+    "got": [
+     "birken kempten allgau bayern deutschland",
+     "birken honigsessen 57587 landkreis altenkirchen westerwald rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "q": "Lucky",
+    "rank": 4,
+    "got": [
+     "lucky 072 34 okres michalovce kosicky kraj slovensko",
+     "lucky 967 01 okres ziar nad hronom banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Raßbergsrtaße Stallhofen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Bahcäcker Nikitsch/Filež",
+    "rank": 2,
+    "got": [
+     "nikitsch filez 7302 bezirk oberpullendorf burgenland osterreich",
+     "bachacker 7361 kroatisch geresdorf nikitsch osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Großnondorf Kellergase 2A Guntersdorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Kamhsofweg Leobendorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Gaber Dörflwge Schöder",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Weiteentalweg St. Stefan ob Leoben",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Süd Autboahn Griffen",
+    "rank": 0,
+    "got": [
+     "griffon commune arniquet 3e arniquet arrondissement port salut sud ayiti",
+     "griffon club route de colmar 67600 selestat zone d activite sud bas rhin grand est france"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Kremmünsterer Straße Kremsmünster",
+    "rank": 2,
+    "got": [
+     "kremsmunsterer strasse 4030 linz osterreich",
+     "kremsmunsterer strasse 4532 rohr kremstal rohr im kremstal osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Dirnbergwweg Losenstein",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Grabenmlülerweg Wettmannstätten",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Kirchpplatz Kraubath an der Mur",
+    "rank": 0,
+    "got": [
+     "kirchplatz 71711 steinheim an der murr hagnachhof landkreis ludwigsburg baden wurttemberg deutschland",
+     "kirchplatz 71737 kirchberg an der murr rems murr kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Hügelgsase Würmla",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Alte Kriisplerstraße Adnet",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Pankrazzberg Fügenberg",
+    "rank": 2,
+    "got": [
+     "pankrazberg 6264 fugenberg bezirk schwaz tirol osterreich",
+     "pankrazberg 6264 fugenberg pankrazberg bezirk schwaz tirol osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Karl Wurrzingerstraße Tulbing",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Alte Spieldorfestraße Eberstalzell",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Loebner Straße Niklasdorf",
+    "rank": 0,
+    "got": [
+     "lohner strasse 49439 steinfeld landkreis vechta niedersachsen deutschland",
+     "lohner strasse 34281 gudensberg gleichen schwalm eder kreis hessen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Siedlungseg Hof Kirchberg an der Raab",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Weiserstrae Salzburg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Wiseenweg Reitdorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Oberneukrchner Straße Oberneukirchen",
+    "rank": 4,
+    "got": [
+     "oberneukirchener strasse 84570 polling furth landkreis muhldorf am inn bayern deutschland",
+     "oberneukirchner strasse 4180 zwettl rodl zwettl an der rodl osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Schwrzweg Schäffern",
+    "rank": 0,
+    "got": [
+     "schwarzweg 8244 schaffern katastralgemeinde anger bezirk hartberg furstenfeld steiermark osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Hansebnerwge Sölk",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Griener Straße St. Georgen am Walde",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Landstrßae Höchst",
+    "rank": 3,
+    "got": [
+     "hochstadter landstrasse 63454 dornigheim main kinzig kreis hessen deutschland",
+     "hochstadter landstrasse 63454 hanau nordwest hessen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Mariahofer Sttraße Neumarkt in der Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Waaslau Kranz II Erl",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Felixgaasse Hausleiten",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Am Sonnehang Rohrbach",
+    "rank": 0,
+    "got": [
+     "rohrbach am giesshubel eppingen landkreis heilbronn baden wurttemberg deutschland",
+     "am rohrbachle 74909 meckesheim meckesheim rhein neckar kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Kohlnager Hohenberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Filialkiche Heilige Magdalena Brückl",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Pop's Rooms - Trasilvania Böheimkirchen",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Comfortcammp Grän im Tannheimertal Grän",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Hotel Montjoola St. Anton am Arlberg",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Pfarrkirche hl. Katharrina Neumarkt in der Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "F Hotel & Restaurnt Hörsching",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Märchenwald Mühlgraebn Neuhaus am Klausenbach",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "MasssengräberSkradnji Brig Siegendorf/Cindrof",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Das Schäfr Fontanella",
+    "rank": 0,
+    "got": [
+     "fontanelas sao joao das lampas lisboa portugal",
+     "piazza fontanella avenida das ondas 4604 piracicaba ondas sao paulo brasil"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Jack's Buurger Klagenfurt",
+    "rank": 0,
+    "got": [
+     "jack s burger ffordd caergybi 17 ll57 2eg bangor upper bangor gwynedd cymru wales united kingdom",
+     "jack s burger shack jasper avenue nw 10354 t5j 1y7 edmonton central core ab canada"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Peter Brunnold Hard",
+    "rank": 0,
+    "got": [
+     "st peter am hart 4963 bezirk braunau oberosterreich osterreich",
+     "hart bei graz 8075 bezirk graz umgebung steiermark osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Outlet by Morau Kaprun",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Fit-Point Seeikrchen Seekirchen am Wallersee",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Café Anntlas St. Pölten",
+    "rank": 0,
+    "got": [
+     "st klemens jedwabnicza 66 400 gorzow wielkopolski os ustronie wojewodztwo lubuskie polska"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "WAM's Miniigolf Schörfling am Attersee",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Segafreod Wien",
+    "rank": 2,
+    "got": [
+     "segafredo grinzinger strasse 112 1190 wien dobling osterreich",
+     "segafredo landstrasser hauptstrasse 99 1030 wien landstrasse osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "HYPO NOE Landsbank St. Pölten",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Nah & Frich Leiben",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Ferienwohnungen Schönnagerhof Seefeld in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Obstresse Tratten Sankt Stefan im Gailtal",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "P Blaueer Tumpf Malta",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Michaelsskapelle Niederhollabrunn",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Buschenschannk Ringbauer Straß in Steiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "q": "Yamuachi Graz",
+    "rank": 3,
+    "got": [
+     "hohenegg 8323 st marein b graz sankt marein bei graz osterreich",
+     "hohenegg 8323 st marein bei graz katastralgemeinde krumegg bezirk graz umgebung steiermark osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "q": "Ferienwohnungen Schoenangerhof Seefeld in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Doenermeister Wien",
+    "rank": 2,
+    "got": [
+     "donermeister hermann bahr strasse 1210 wien floridsdorf osterreich",
+     "donermeister hernalser gurtel 43 1170 wien hernals osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "q": "Maria Lanzendorferstrasse Leopoldsdorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Melker Strasse Kirchberg an der Pielach",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Leopoldsdorfer Strasse Achau",
+    "rank": 0,
+    "got": [
+     "achauerstrasse 78647 trossingen landkreis tuttlingen baden wurttemberg deutschland",
+     "leppelsdorfer strasse 96169 lauter deusdorf landkreis bamberg bayern deutschland"
+    ]
+   },
+   {
+    "g": "without accents",
+    "q": "Gertrude-Liebhart-Strasse Langenzersdorf",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Pass-Thurn-Strasse Oberndorf in Tirol",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Weinstrasse Grafenwoerth",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Weisswald Sankt Leonhard im Pitztal",
+    "rank": 0,
+    "got": [
+     "sankt leonhard im pitztal 6481 bezirk imst tirol osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "q": "K. H. Waggerl-Strasse Bad Gastein",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Sued Autobahn Klagenfurt",
+    "rank": 2,
+    "got": [
+     "sud autobahn 9061 klagenfurt wolfnitz karnten osterreich",
+     "sud autobahn 9020 klagenfurt blasendorf karnten osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "q": "Perbersdorferstrasse Sankt Veit in der Suedsteiermark",
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "q": "Alte Landstrasse St. Gallenkirch",
+    "rank": 0,
+    "got": [
+     "alte landstrasse 8872 weesen tutz wahlkreis see gaster st gallen schweiz suisse svizzera svizra",
+     "alte landstrasse 9435 heerbrugg wahlkreis rheintal st gallen schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "without accents",
+    "q": "Sued Autobahn Klagenfurt",
+    "rank": 2,
+    "got": [
+     "sud autobahn 9061 klagenfurt wolfnitz karnten osterreich",
+     "sud autobahn 9020 klagenfurt blasendorf karnten osterreich"
+    ]
+   }
+  ]
+ }
+}

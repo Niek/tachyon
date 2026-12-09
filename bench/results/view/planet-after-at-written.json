@@ -1,0 +1,131 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 136,
+    "top1": 134,
+    "top3": 136,
+    "mrr": 0.9926
+   },
+   "groups": {
+    "address": {
+     "n": 22,
+     "top1": 22,
+     "top3": 22,
+     "mrr": 1.0
+    },
+    "street": {
+     "n": 13,
+     "top1": 13,
+     "top3": 13,
+     "mrr": 1.0
+    },
+    "poi": {
+     "n": 27,
+     "top1": 26,
+     "top3": 27,
+     "mrr": 0.9815
+    },
+    "category": {
+     "n": 8,
+     "top1": 8,
+     "top3": 8,
+     "mrr": 1.0
+    },
+    "town": {
+     "n": 14,
+     "top1": 14,
+     "top3": 14,
+     "mrr": 1.0
+    },
+    "district": {
+     "n": 5,
+     "top1": 5,
+     "top3": 5,
+     "mrr": 1.0
+    },
+    "partial": {
+     "n": 12,
+     "top1": 12,
+     "top3": 12,
+     "mrr": 1.0
+    },
+    "variant": {
+     "n": 16,
+     "top1": 16,
+     "top3": 16,
+     "mrr": 1.0
+    },
+    "typo": {
+     "n": 19,
+     "top1": 18,
+     "top3": 19,
+     "mrr": 0.9737
+    }
+   },
+   "views": {
+    "written": {
+     "n": 136,
+     "top1": 134,
+     "top3": 136,
+     "mrr": 0.9926
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 2.2876730072312057,
+    "p95": 6.635011988691986,
+    "p99": 9.84739896375686
+   },
+   "warm": {
+    "p50": NaN,
+    "p95": NaN,
+    "p99": NaN
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 1298.9,
+   "VmRSS": 1298.9,
+   "RssAnon": 3.7,
+   "RssFile": 1295.2,
+   "majflt": 18
+  },
+  "answer_bytes": 3547,
+  "misses": [
+   {
+    "g": "poi",
+    "view": "written",
+    "cc": null,
+    "q": "Allgemeines Krankenhaus",
+    "at": [
+     16.35,
+     48.2
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "akh wien wahringer gurtel 18 20 1090 wien alsergrund osterreich",
+     "allgemeines krankenhaus wahringer gurtel 18 20 1090 wien alsergrund osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "written",
+    "cc": null,
+    "q": "Salzbrug",
+    "at": [
+     16.35,
+     48.2
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "schlosspark schonbrunn wien hietzing osterreich",
+     "salzburg salzburg osterreich"
+    ]
+   }
+  ]
+ }
+}

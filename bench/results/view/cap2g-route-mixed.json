@@ -1,0 +1,3257 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 1776,
+    "top1": 1585,
+    "top3": 1665,
+    "mrr": 0.9165
+   },
+   "groups": {
+    "street on map": {
+     "n": 160,
+     "top1": 152,
+     "top3": 156,
+     "mrr": 0.9615
+    },
+    "object": {
+     "n": 160,
+     "top1": 148,
+     "top3": 154,
+     "mrr": 0.949
+    },
+    "typo": {
+     "n": 270,
+     "top1": 236,
+     "top3": 248,
+     "mrr": 0.8987
+    },
+    "place": {
+     "n": 157,
+     "top1": 136,
+     "top3": 154,
+     "mrr": 0.9199
+    },
+    "without accents": {
+     "n": 160,
+     "top1": 153,
+     "top3": 156,
+     "mrr": 0.9646
+    },
+    "street": {
+     "n": 160,
+     "top1": 148,
+     "top3": 154,
+     "mrr": 0.9478
+    },
+    "half typed": {
+     "n": 318,
+     "top1": 270,
+     "top3": 287,
+     "mrr": 0.8784
+    },
+    "object on map": {
+     "n": 160,
+     "top1": 148,
+     "top3": 153,
+     "mrr": 0.9449
+    },
+    "address": {
+     "n": 160,
+     "top1": 150,
+     "top3": 151,
+     "mrr": 0.9396
+    },
+    "latin letters": {
+     "n": 31,
+     "top1": 24,
+     "top3": 28,
+     "mrr": 0.828
+    },
+    "kind on map": {
+     "n": 40,
+     "top1": 20,
+     "top3": 24,
+     "mrr": 0.5621
+    }
+   },
+   "views": {
+    "map": {
+     "n": 678,
+     "top1": 590,
+     "top3": 620,
+     "mrr": 0.895
+    },
+    "country": {
+     "n": 227,
+     "top1": 195,
+     "top3": 213,
+     "mrr": 0.8975
+    },
+    "far": {
+     "n": 192,
+     "top1": 164,
+     "top3": 174,
+     "mrr": 0.8836
+    },
+    "near": {
+     "n": 679,
+     "top1": 636,
+     "top3": 658,
+     "mrr": 0.9536
+    }
+   },
+   "sets": {
+    "mixed-drawn-45-view": {
+     "n": 1776,
+     "top1": 1585,
+     "top3": 1665,
+     "mrr": 0.9165
+    }
+   },
+   "countries": {
+    "br": {
+     "n": 106,
+     "top1": 92,
+     "top3": 97,
+     "mrr": 0.8965
+    },
+    "nl": {
+     "n": 108,
+     "top1": 104,
+     "top3": 105,
+     "mrr": 0.9676
+    },
+    "ch": {
+     "n": 117,
+     "top1": 109,
+     "top3": 112,
+     "mrr": 0.949
+    },
+    "gb": {
+     "n": 116,
+     "top1": 103,
+     "top3": 111,
+     "mrr": 0.9267
+    },
+    "cz": {
+     "n": 108,
+     "top1": 105,
+     "top3": 106,
+     "mrr": 0.9776
+    },
+    "mx": {
+     "n": 110,
+     "top1": 89,
+     "top3": 98,
+     "mrr": 0.8511
+    },
+    "in": {
+     "n": 116,
+     "top1": 98,
+     "top3": 105,
+     "mrr": 0.8736
+    },
+    "es": {
+     "n": 108,
+     "top1": 103,
+     "top3": 106,
+     "mrr": 0.9676
+    },
+    "fr": {
+     "n": 105,
+     "top1": 98,
+     "top3": 100,
+     "mrr": 0.9429
+    },
+    "au": {
+     "n": 119,
+     "top1": 103,
+     "top3": 107,
+     "mrr": 0.884
+    },
+    "pl": {
+     "n": 109,
+     "top1": 101,
+     "top3": 104,
+     "mrr": 0.9442
+    },
+    "za": {
+     "n": 106,
+     "top1": 92,
+     "top3": 101,
+     "mrr": 0.9088
+    },
+    "jp": {
+     "n": 109,
+     "top1": 88,
+     "top3": 94,
+     "mrr": 0.8401
+    },
+    "it": {
+     "n": 106,
+     "top1": 95,
+     "top3": 101,
+     "mrr": 0.9245
+    },
+    "se": {
+     "n": 108,
+     "top1": 101,
+     "top3": 107,
+     "mrr": 0.9614
+    },
+    "us": {
+     "n": 125,
+     "top1": 104,
+     "top3": 111,
+     "mrr": 0.8621
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 127.05509195802733,
+    "p95": 725.3556830110028,
+    "p99": 1152.8774780454114
+   },
+   "warm": {
+    "p50": NaN,
+    "p95": NaN,
+    "p99": NaN
+   },
+   "keystrokes": {
+    "n": 9187,
+    "p50": 14.639218978118151,
+    "p95": 283.7126039667055,
+    "p99": 592.1636610291898,
+    "max": 1656.3255459768698
+   },
+   "typed_until_found": {
+    "found": 447,
+    "of": 472,
+    "median_share": 0.333
+   },
+   "shards_per_keystroke": {
+    "mean": 4.26,
+    "p95": 7,
+    "max": 15
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 2010.8,
+   "VmRSS": 1986.3,
+   "RssAnon": 5.5,
+   "RssFile": 1980.8,
+   "majflt": 5251786
+  },
+  "answer_bytes": 3204,
+  "misses": [
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "gb",
+    "q": "Hadley, England",
+    "at": [
+     103.82,
+     1.352
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "hadley tf1 5rh telford hadley and leegomery telford and wrekin england united kingdom",
+     "hadley en5 4pe london england united kingdom"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "fr",
+    "q": "Rue des Éco",
+    "at": [
+     2.3785,
+     49.0687
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "ecole maternelle orgemont rue des auvergnats 95100 argenteuil val d oise ile de france france",
+     "rue des ecoles 38830 saint pierre d allevard l ecoffon isere auvergne rhone alpes france"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": "au",
+    "q": "My Florist Sydney",
+    "at": [
+     151.1994,
+     -33.8631
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "my fast ferry cahill walk 2000 sydney sydney new south wales australia",
+     "my phone rescue napoleon bridge 2000 sydney sydney new south wales australia"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "in",
+    "q": "Bilara, Rajasthan",
+    "at": [
+     80.666,
+     19.6089
+    ],
+    "zoom": 5,
+    "rank": 3,
+    "got": [
+     "bilara 342602 bilara tehsil rajasthan india",
+     "bilara 342602 bilara bilara tehsil rajasthan india"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": "in",
+    "q": "ఆర స ఎం చరచ Pangidigudem",
+    "at": [
+     81.2032,
+     16.8138
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "view": "country",
+    "cc": "br",
+    "q": "Rodovia Governador Antonio Mariz Santa Rita",
+    "at": [
+     -45.3449,
+     -16.3568
+    ],
+    "zoom": 5,
+    "rank": 2,
+    "got": [
+     "rodovia governador antonio mariz santa rita distrito industrial metropolitano paraiba brasil",
+     "rodovia governador antonio mariz 58300 220 santa rita vale das aguas paraiba brasil"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "gb",
+    "q": "Box Of De",
+    "at": [
+     -4.3833,
+     52.2037
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "box of delights glyn square sa45 9nq new quay new quay ceredigion cymru wales united kingdom",
+     "box of delights bridge street sa46 0ap aberaeron aberaeron ceredigion cymru wales united kingdom"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "au",
+    "q": "Waren Street Brisbane",
+    "at": [
+     134.5052,
+     -29.5534
+    ],
+    "zoom": 6,
+    "rank": 3,
+    "got": [
+     "ware street 4305 brisbane north ipswich queensland australia",
+     "wren street 4301 brisbane redbank plains queensland australia"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "fr",
+    "q": "Camping des Surces Gordes",
+    "at": [
+     2.9645,
+     46.3074
+    ],
+    "zoom": 6,
+    "rank": 0,
+    "got": [
+     "camping des 3 sources rue de la wiaule 20 5555 bievre bievre dinant namur belgie belgique belgien",
+     "parc des sources rue de la sauveniere 141 4900 spa spa verviers liege belgie belgique belgien"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": "se",
+    "q": "Cervera Täby",
+    "at": [
+     151.209,
+     -33.869
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "cervera kundvagen 1 187 66 taby kommun arninge stockholms lan sverige",
+     "cervera stora marknadsvagen 15 183 34 taby grindtorp stockholms lan sverige"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "us",
+    "q": "McFarland Boulevard, Northport",
+    "at": [
+     -87.6734,
+     33.4129
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "mcfarland boulevard 35452 northport brookmeade tuscaloosa alabama united states",
+     "mcfarland boulevard 35476 northport dutton place tuscaloosa alabama united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Privada Segunda 5",
+    "at": [
+     -98.2792,
+     19.2437
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "segunda privada 5 sur 90796 tenancingo tenancingo tlaxcala mexico",
+     "segunda privada 5 de febrero 72620 san antonio mihuacan coronango puebla mexico"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "near",
+    "cc": "us",
+    "q": "Noodle Talk",
+    "at": [
+     -121.8473,
+     37.4991
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "noodle talk west el camino real 150 94807 sunnyvale santa clara california united states",
+     "福牛堂 noodle talk west el camino real 4546 94022 los altos santa clara ca united states"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "za",
+    "q": "Quickshop Centurion",
+    "at": [
+     28.1852,
+     -25.8511
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "quickshop jean avenue 0246 centurion tshwane ward 57 city of tshwane metropolitan municipality gauteng south africa",
+     "quickshop heuwel avenue 0051 centurion tshwane ward 78 city of tshwane metropolitan municipality gauteng south africa"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "petrol station",
+    "at": [
+     144.9788,
+     -37.7419
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "solo petrol station jacksons road 139 3174 melbourne noble park north vic australia",
+     "liberty petrol station kilmore lancefield road 3764 kilmore victoria australia"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "far",
+    "cc": "us",
+    "q": "Nara Express",
+    "at": [
+     12.496,
+     41.903
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": [
+     "pizza express московская улица 9б 143302 наро фоминск наро фоминскии городскои округ московская область россия",
+     "pizz express улица парк воровского 12 143302 наро фоминск наро фоминскии городскои округ московская область россия"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Liver",
+    "at": [
+     -99.0885,
+     19.3373
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "liverpool anillo periferico canal de garay 09880 iztapalapa ciudad de mexico mexico",
+     "liverpool l2 3sw liverpool city region england united kingdom"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "za",
+    "q": "Shell Seletc Randburg",
+    "at": [
+     24.7485,
+     -29.2694
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "shell select linden road 2195 randburg johannesburg ward 88 city of johannesburg metropolitan municipality gauteng south africa",
+     "shell select c r swart drive 2188 randburg johannesburg ward 114 city of johannesburg metropolitan municipality gauteng south africa"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "fr",
+    "q": "Nizas, Occitanie",
+    "at": [
+     2.9645,
+     46.3074
+    ],
+    "zoom": 6,
+    "rank": 2,
+    "got": [
+     "nizas 32130 gers occitanie france",
+     "nizas 34320 herault occitanie france"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "gb",
+    "q": "hairdresser",
+    "at": [
+     -2.1376,
+     52.5357
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "hairdresser higgs road wv11 2pd wolverhampton ashmore park west midlands england united kingdom",
+     "hairdresser brownshore lane wv11 2al south staffordshire essington staffordshire england united kingdom"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "mx",
+    "q": "Sunglass Hut Playa del Carmen",
+    "at": [
+     -86.4728,
+     20.2627
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "sunglass hut 5 avenida norte 77720 playa del carmen quintana roo mexico",
+     "sunglass hut 10 avenida sur 77720 playa del carmen quintana roo mexico"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "gb",
+    "q": "WHSmth Liverpool",
+    "at": [
+     -2.2923,
+     53.2015
+    ],
+    "zoom": 8,
+    "rank": 2,
+    "got": [
+     "whsmith liverpool road m44 6fw manchester higher irlam greater manchester england united kingdom",
+     "whsmith speke hall avenue l24 1yd liverpool speke liverpool city region england united kingdom"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "br",
+    "q": "Lojas Americanas",
+    "at": [
+     -51.0511,
+     0.0501
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "lojas americanas avenida presidente getulio vargas 341 68900 070 macapa central amapa brasil",
+     "lojas americanas rua leopoldo machado 2334 68901 971 macapa central amapa brasil"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "jp",
+    "q": "渦森台５号線, 神戸市",
+    "at": [
+     135.2562,
+     34.7263
+    ],
+    "zoom": 15,
+    "rank": 5,
+    "got": [
+     "渦森台７号線 658 0063 神戸市 東灘区 兵庫県 日本",
+     "渦森台２号線 658 0063 神戸市 東灘区 兵庫県 日本"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "playground",
+    "at": [
+     153.115,
+     -26.6705
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "playground 4551 caloundra caloundra west queensland australia",
+     "playground new south wales australia"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "se",
+    "q": "Ickholmsvägen, Vikarbyn",
+    "at": [
+     14.9279,
+     60.9085
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "jp",
+    "q": "市立領御小学校 天草市",
+    "at": [
+     3.379,
+     6.524
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "pl",
+    "q": "Euronet Warszawa",
+    "at": [
+     21.2049,
+     52.218
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "euronet szeroka 05 075 warszawa wesoła wojewodztwo mazowieckie polska",
+     "euronet korkowa 96 04 519 warszawa wawer wojewodztwo mazowieckie polska"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "es",
+    "q": "Espai per a ús esportiu lliure",
+    "at": [
+     2.1531,
+     41.3481
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "espai per a us esportiu lliure passeig del mare nostrum 08039 barcelona ciutat vella barcelones catalunya espana",
+     "espai per a us esportiu lliure passeig maritim de la barceloneta oriol bohigas i guardiola 08003 barcelona ciutat vella barcelones catalunya espana"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "au",
+    "q": "Fish Creek - Fost",
+    "at": [
+     146.2979,
+     -38.629
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "foster road 3959 fish creek victoria australia",
+     "fish creek foster road 3960 foster victoria australia"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "in",
+    "q": "Puublic Toilet Bengaluru",
+    "at": [
+     80.666,
+     19.6089
+    ],
+    "zoom": 6,
+    "rank": 3,
+    "got": [
+     "public toilet 5th cross road 560032 bengaluru ganganagar bangalore north karnataka india",
+     "public toilet indiranagar double road 560008 bengaluru domluru bangalore north karnataka india"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Via I",
+    "at": [
+     11.3081,
+     45.0926
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "via bancare i 46020 borgofranco sul po bancare primo mantova lombardia italia",
+     "via giovanni paolo i 45030 ceneselli ca bonafini rovigo veneto italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "in",
+    "q": "Sarov",
+    "at": [
+     74.9811,
+     30.4082
+    ],
+    "zoom": 12,
+    "rank": 6,
+    "got": [
+     "sarovar lambwali jaitu tahsil punjab india",
+     "sarovar 151202 jaito jaitu tahsil punjab india"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "se",
+    "q": "Björnsholm",
+    "at": [
+     16.227,
+     60.6322
+    ],
+    "zoom": 5,
+    "rank": 2,
+    "got": [
+     "bjørnsholm 1403 københavn christianshavn region hovedstaden danmark",
+     "bjornsholm 594 93 kalmar lan sverige"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "br",
+    "q": "Avenida Sã",
+    "at": [
+     -49.3213,
+     -16.6911
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "avenida santa clara 74420 010 goiania ipiranga goias brasil",
+     "avenida salvador batalha 74415 010 goiania vila maua goias brasil"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "near",
+    "cc": "jp",
+    "q": "MOS Burger",
+    "at": [
+     139.7504,
+     35.6278
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "モスバーガー 5 7 140 0004 品川区 南品川 東京都 日本",
+     "モスバーガー 1 1 141 6002 品川区 大崎 東京都 日本"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "pl",
+    "q": "Kogucik",
+    "at": [
+     19.8619,
+     50.134
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "kogucik bronowicka 30 091 krakow bronowice wojewodztwo małopolskie polska",
+     "kogucik wrocławska 30 022 krakow krowodrza wojewodztwo małopolskie polska"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "in",
+    "q": "pharm",
+    "at": [
+     76.3546,
+     10.32
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "pharma agencies pallikkulam road 680005 chembukkavu thrissur kerala india",
+     "pharma plus medicals hmt road 683104 kalamassery pathadipalam kanayannur kerala india"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "near",
+    "cc": "jp",
+    "q": "2179 209, 佐久市",
+    "at": [
+     138.397,
+     36.2739
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "佐久市 長野県 日本",
+     "佐久市立天来記念館 東部望月線 佐久市 長野県 日本"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "near",
+    "cc": "jp",
+    "q": "2048 1, 佐久市",
+    "at": [
+     138.5287,
+     36.3324
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "佐久市 長野県 日本",
+     "佐久市立国保浅間総合病院 1862 1 385 0022 佐久市 長野県 日本"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "supermarket",
+    "at": [
+     150.1118,
+     -36.2118
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "super market 75900 لیاقت اباد ٹاون لياقت اباد سندھ پاکستان",
+     "supermarket monrovia greater monrovia montserrado liberia"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "jp",
+    "q": "国道122号旧道, 館林市",
+    "at": [
+     139.2016,
+     36.3179
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "国道354号旧道 374 0042 館林市 群馬県 日本",
+     "国道122号旧道 374 0041 館林市 群馬県 日本"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": "br",
+    "q": "Sicoob Joinville",
+    "at": [
+     37.618,
+     55.756
+    ],
+    "zoom": 9,
+    "rank": 7,
+    "got": [
+     "sicoob rua apus 140 89231 700 joinville jardim paraiso santa catarina brasil",
+     "sicoob avenida milano 89219 600 joinville zona industrial norte santa catarina brasil"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "in",
+    "q": "Anakapalli - Visakhapatnam - Anandpauram Main Road - Old NH16 Road Visakhapatnam",
+    "at": [
+     83.2784,
+     17.7939
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "anakapalli visakhapatnam anandapuram main road old nh16 road 530001 visakha valley road thatichetlapalem visakhapatnam urban mandal andhra pradesh india",
+     "anakapalli visakhapatnam anandapuram anakapalli visakhapatnam anandapuram main road old nh16 road road old nh16 road 530001 visakhapatnam marripalem visakhapatnam urban mandal andhra pradesh india"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "pl",
+    "q": "Krzyżowniki, województwo wielkopolskie",
+    "at": [
+     19.2619,
+     51.9452
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "krzyzowniki 63 630 powiat kepinski wojewodztwo wielkopolskie polska",
+     "krzyzowniki powiat poznanski wojewodztwo wielkopolskie polska"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Via Mace",
+    "at": [
+     16.5,
+     39.7953
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "via macedonia 87011 cassano all ionio sibari cosenza calabria italia",
+     "via macerato 40020 casalfiumanese macerato bologna emilia romagna italia"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "se",
+    "q": "Sokenvägen Stockholm",
+    "at": [
+     17.9064,
+     59.2765
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "stenvagen 141 71 huddinge kommun segeltorp stockholms lan sverige",
+     "sockenvagen 120 40 stockholm stureby stockholms lan sverige"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": "ch",
+    "q": "McDonald's Zürich",
+    "at": [
+     11.576,
+     48.137
+    ],
+    "zoom": 11,
+    "rank": 6,
+    "got": [
+     "mcdonald s tal 6 80331 munchen altstadt bayern deutschland",
+     "mcdonald s hofwiesenstrasse 350 354 8050 zurich kreis 11 bezirk zurich zurich schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "br",
+    "q": "Avenida Brasil",
+    "at": [
+     -47.206,
+     -23.125
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "avenida brasil 13337 240 indaiatuba chacara alvorada sao paulo brasil",
+     "avenida brasil 13295 000 itupeva parque amarylis sao paulo brasil"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "it",
+    "q": "Residenza La Cerosa di Pavia Certosa di Pavia",
+    "at": [
+     -46.633,
+     -23.551
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "us",
+    "q": "Stinkin' Crrawfish Los Angeles",
+    "at": [
+     -117.7658,
+     34.1967
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "stinkin crawfish east workman avenue 91723 west covina los angeles california united states",
+     "stinkin crawfish nordhoff street 91343 los angeles north hills east neighborhood council district los angeles california united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Calle Fortuna",
+    "at": [
+     -92.6592,
+     17.7659
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "calle fortuna 72828 san bernardino tlaxcalancingo san andres cholula puebla mexico",
+     "calle fortuna tejeria pantepec puebla mexico"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "au",
+    "q": "Officewo",
+    "at": [
+     144.6819,
+     -37.8091
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "officeworks old geelong road 3029 melbourne hoppers crossing victoria australia",
+     "officeworks panamax road 3023 melbourne ravenhall victoria australia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "cz",
+    "q": "květ",
+    "at": [
+     12.5903,
+     50.3185
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "kvetna 357 08 krajkova okres sokolov karlovarsky kraj cesko",
+     "ket 935 64 okres levice nitriansky kraj slovensko"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "us",
+    "q": "Ming Avenue",
+    "at": [
+     -119.0667,
+     35.3894
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "ming avenue 93309 bakersfield kern california united states",
+     "ming avenue 93304 bakersfield kern california united states"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": "br",
+    "q": "Área de Manobras Frente de Corte Ituiutaba",
+    "at": [
+     -58.382,
+     -34.604
+    ],
+    "zoom": 9,
+    "rank": 4,
+    "got": [
+     "area de manobras frente de corte estrada agricola ituiutaba ituiutaba minas gerais brasil",
+     "area de manobras frente de corte estrada agricola ituiutaba ituiutaba minas gerais brasil"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "us",
+    "q": "petrol station",
+    "at": [
+     -86.955,
+     34.7724
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "محطة الاسطل للبترول الرشيد المواصي قطاع غزة",
+     "station service charette chemin du tour du lac 2142 j0w 1r0 nominingue antoine labelle quebec canada"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "country",
+    "cc": "us",
+    "q": "Saint Joseph Vietnamese Catholic Church",
+    "at": [
+     -96.6155,
+     35.879
+    ],
+    "zoom": 6,
+    "rank": 3,
+    "got": [
+     "saint joseph vietnamese catholic church sandy porter road 4929 28273 charlotte mecklenburg nc united states",
+     "saint joseph vietnamese catholic church hanley road 5601 33634 tampa hillsborough fl united states"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "country",
+    "cc": "za",
+    "q": "10th Street, Johannesburg",
+    "at": [
+     24.7485,
+     -29.2694
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "10th street 2709 roodepoort johannesburg ward 70 city of johannesburg metropolitan municipality gauteng south africa",
+     "10th street 2195 albertskroon johannesburg ward 86 city of johannesburg metropolitan municipality gauteng south africa"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "bakery",
+    "at": [
+     148.2499,
+     -20.0025
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "bakery kampala central region uganda",
+     "bakery 2105 mariveles mountain view bataan philippines"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": "mx",
+    "q": "San Quintín",
+    "at": [
+     -121.7812,
+     27.884
+    ],
+    "zoom": 7,
+    "rank": 3,
+    "got": [
+     "san quintin 2444 pangasinan philippines",
+     "san quintin 2808 abra philippines"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "jp",
+    "q": "首都高速6",
+    "at": [
+     139.842,
+     35.7613
+    ],
+    "zoom": 12,
+    "rank": 7,
+    "got": [
+     "首都高速中央環状線 124 0006 東京都 葛飾区 日本",
+     "首都高速6号向島線 131 0031 東京都 墨田区 日本"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "jp",
+    "q": "内山歯医科院 永平寺町",
+    "at": [
+     136.3375,
+     37.8654
+    ],
+    "zoom": 7,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "za",
+    "q": "De Vllebois Mareuil Drive Pretoria",
+    "at": [
+     72.878,
+     19.076
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "mx",
+    "q": "Aevnida Quetzal Xalapa",
+    "at": [
+     100.502,
+     13.756
+    ],
+    "zoom": 9,
+    "rank": 2,
+    "got": [
+     "south avenida xalapa 85706 tucson pima arizona united states",
+     "avenida quetzal 91096 xalapa colonia santa barbara xalapa veracruz mexico"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "in",
+    "q": "Krishnapuram, Tamil Nadu",
+    "at": [
+     80.666,
+     19.6089
+    ],
+    "zoom": 6,
+    "rank": 0,
+    "got": [
+     "krishnapuram 621601 lalgudi lalgudi tamil nadu india",
+     "krishnapuram 632520 wallajah tamil nadu india"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "country",
+    "cc": "us",
+    "q": "Nekter",
+    "at": [
+     -96.6155,
+     35.879
+    ],
+    "zoom": 5,
+    "rank": 0,
+    "got": [
+     "nekter westlawn boulevard rutherford tennessee united states",
+     "nekter west ray road 7131 85226 chandler maricopa az united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "us",
+    "q": "Walgr",
+    "at": [
+     -111.6159,
+     33.4578
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "walgreens north 32nd street 10602 85028 phoenix paradise valley maricopa arizona united states",
+     "walgreens east main street 9230 85207 mesa maricopa az united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "br",
+    "q": "Rua",
+    "at": [
+     -50.1541,
+     -30.0612
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "rua celle di macra cuneo piemonte italia",
+     "rua sao leopoldo 97935 000 mato queimado mato queimado rio grande do sul brasil"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "far",
+    "cc": "in",
+    "q": "डॉ महश मलकडी Indore",
+    "at": [
+     139.692,
+     35.69
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "it",
+    "q": "Bike Sharing Firenze",
+    "at": [
+     11.2624,
+     43.7677
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "bike sharing piazza dei cavalleggeri 50122 firenze quartiere 1 firenze toscana italia",
+     "bike sharing piazza gaetano salvemini 50122 firenze quartiere 1 firenze toscana italia"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "za",
+    "q": "Gouda",
+    "at": [
+     24.7485,
+     -29.2694
+    ],
+    "zoom": 7,
+    "rank": 3,
+    "got": [
+     "gouda zuid holland nederland",
+     "gouda zuid holland nederland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "za",
+    "q": "Town Cen",
+    "at": [
+     18.6401,
+     -33.8244
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "century city milnerton city of cape town western cape south africa",
+     "park central durbanville cape town ward 112 city of cape town western cape south africa"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "us",
+    "q": "restaurant",
+    "at": [
+     -82.4396,
+     34.9109
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant angkor east north street 3795 29615 greenville kingsgate greenville sc united states",
+     "restaurant court 28802 asheville buncombe north carolina united states"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": "in",
+    "q": "C-3404 Baba Bhagel Singh Marg, Faridabad",
+    "at": [
+     80.666,
+     19.6089
+    ],
+    "zoom": 6,
+    "rank": 0,
+    "got": [
+     "baba bhagel singh marg 121001 faridabad greenfield faridabad haryana india"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "jp",
+    "q": "中野歯科",
+    "at": [
+     139.4564,
+     35.9072
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "中野歯科 江戸通り 111 0052 東京都 台東区 日本",
+     "中野歯科医院 大正浪漫夢通り 350 0056 川越市 埼玉県 日本"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "in",
+    "q": "Katraj - Dehu Road",
+    "at": [
+     73.7649,
+     18.3618
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "katraj dehu road bypass 412205 shindewadi bhor maharashtra india",
+     "katraj dehu road bypass 411406 kolewadi haveli subdistrict maharashtra india"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "se",
+    "q": "Trädgårdsg",
+    "at": [
+     16.461,
+     56.6746
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "tradgardsgrand 386 32 farjestaden kalmar lan sverige",
+     "tradgardsgatan 386 32 farjestaden kalmar lan sverige"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "mx",
+    "q": "Benito Juárez, Baja California Sur",
+    "at": [
+     -102.5704,
+     24.739
+    ],
+    "zoom": 6,
+    "rank": 2,
+    "got": [
+     "benito juarez municipio de comondu baja california sur mexico",
+     "benito juarez municipio de mulege baja california sur mexico"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "petrol station",
+    "at": [
+     148.6247,
+     -32.2639
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "petrol station 6058 perth forrestfield western australia australia",
+     "petrol station 2540 sanctuary point new south wales australia"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "br",
+    "q": "Super Nosso",
+    "at": [
+     -43.946,
+     -19.8912
+    ],
+    "zoom": 13,
+    "rank": 10,
+    "got": [
+     "super nosso avenida cristiano machado 31170 020 belo horizonte cidade nova minas gerais brasil",
+     "super nosso rua artur de sa 864 31170 230 belo horizonte cidade nova minas gerais brasil"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "jp",
+    "q": "豊後高田国東線",
+    "at": [
+     131.6718,
+     33.5074
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "豊後高田国東線 国東市 大分県 日本",
+     "豊後高田国東線 873 0511 国東市 大分県 日本"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "nl",
+    "q": "Van der Woude Caraans Enkhuizen",
+    "at": [
+     -3.704,
+     40.417
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": "za",
+    "q": "223 Anne Marie Street, Pretoria",
+    "at": [
+     24.7485,
+     -29.2694
+    ],
+    "zoom": 6,
+    "rank": 0,
+    "got": [
+     "anne marie street 223 0167 pretoria tshwane ward 41 city of tshwane metropolitan municipality gauteng south africa",
+     "rang marie anne 223 j0h 1j0 saint damase les maskoutains quebec canada"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "us",
+    "q": "school",
+    "at": [
+     -119.7685,
+     39.2956
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "school yard road washoe nevada united states",
+     "school of law nathan abbott way 559 94305 stanford stanford santa clara ca united states"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": "za",
+    "q": "Zwelitsha, Eastern Cape",
+    "at": [
+     28.6884,
+     -30.7848
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "zwelitsha matatiele local municipality matatiele ward 6 alfred nzo district municipality eastern cape south africa",
+     "zwelitsha elundini local municipality joe gqabi district municipality eastern cape south africa"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "us",
+    "q": "Cherry Aveenue Birmingham",
+    "at": [
+     -87.4443,
+     33.8025
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "fourth avenue historic district 35203 birmingham jefferson alabama united states",
+     "highland avenue historic district 35025 birmingham highland residence park jefferson alabama united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "fr",
+    "q": "Intermar",
+    "at": [
+     -4.0373,
+     48.1992
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "intermarche rue paul gauguin 29150 chateaulin lostang finistere bretagne france",
+     "intermarche rue pierre dinasquet 29190 pleyben kerflouz finistere bretagne france"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "es",
+    "q": "Barber ki",
+    "at": [
+     3.0748,
+     41.9948
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "kiowa barber kansas united states",
+     "barber sea wing court 27948 kill devil hills dare north carolina united states"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "ch",
+    "q": "Hunzenschwierstrasse Rupperswil",
+    "at": [
+     8.1526,
+     47.4092
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Gas \"Je",
+    "at": [
+     -98.952,
+     22.9702
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "gas jebla periferico anillo periferico libramiento sur 333 79094 ciudad valles ciudad valles san luis potosi mexico",
+     "gas jebla carretera federal mexico laredo 79960 tamazunchale san rafael tamazunchale san luis potosi mexico"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "petrol station",
+    "at": [
+     151.0979,
+     -33.7168
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "derelict petrol station quarry loop 2077 hornsby new south wales australia",
+     "calvi petrol station lane cove road 2113 sydney north ryde new south wales australia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Circuito Haciend",
+    "at": [
+     -103.337,
+     25.5619
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "hacienda chihuahua 88500 reynosa residencial loma bonita reynosa tamaulipas mexico",
+     "hacienda sauzillo 37295 leon leon guanajuato mexico"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "br",
+    "q": "Manhattan B",
+    "at": [
+     -43.6186,
+     -22.7407
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "manhattan rua luis sergio person 22775 048 rio de janeiro barra olimpica rio de janeiro brasil",
+     "manhattan rua general severiano 176 22290 040 rio de janeiro botafogo rio de janeiro brasil"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": "jp",
+    "q": "28 2, 大田区",
+    "at": [
+     136.3375,
+     37.8654
+    ],
+    "zoom": 7,
+    "rank": 0,
+    "got": [
+     "大田区 東京都 日本",
+     "大田区立洗足池小学校 35 2 145 0063 大田区 大田区 東京都 日本"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "gb",
+    "q": "school",
+    "at": [
+     -1.2348,
+     51.9348
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "school drop off ox25 5hd cherwell heyford park oxfordshire england united kingdom",
+     "school lane ox25 4aw cherwell middleton stoney oxfordshire england united kingdom"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "fr",
+    "q": "Place du Suvenir Français La Seyne-sur-Mer",
+    "at": [
+     31.236,
+     30.044
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "us",
+    "q": "South Derby",
+    "at": [
+     -97.3048,
+     37.5866
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "south jade court 67037 derby sedgwick ks united states",
+     "south cedardale avenue 67037 derby sand burr hill sedgwick ks united states"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "mx",
+    "q": "Abarrotes La Pasadita Soledad de Graciano Sánchez",
+    "at": [
+     -100.9561,
+     22.183
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "abarrotes la pasadita calle prolongacion san jorge 105 78433 soledad de graciano sanchez soledad de graciano sanchez san luis potosi mexico",
+     "abarrotes la pasadita calle fausto nieto 804a 78434 soledad de graciano sanchez soledad de graciano sanchez san luis potosi mexico"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "au",
+    "q": "Kiingdon Ponds Rural Fire Brigade Scone",
+    "at": [
+     -74.006,
+     40.713
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "gb",
+    "q": "Orchard Way, Mid Sussex",
+    "at": [
+     -0.0981,
+     50.9851
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "orchard way rh16 1ux mid sussex haywards heath west sussex england united kingdom",
+     "orchard way rh15 9pd mid sussex burgess hill west sussex england united kingdom"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "in",
+    "q": "Ration Shop",
+    "at": [
+     76.374,
+     9.9023
+    ],
+    "zoom": 16,
+    "rank": 3,
+    "got": [
+     "ration shop ettumanoor ernakulam road 682307 nadakkavu kanayannur kerala india",
+     "ration shop ettumanoor ernakulam road 682307 nadakkavu kanayannur kerala india"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "se",
+    "q": "Hätabäcken Hagfors kommun",
+    "at": [
+     16.227,
+     60.6322
+    ],
+    "zoom": 6,
+    "rank": 2,
+    "got": [
+     "harabacken 683 60 hagfors kommun varmlands lan sverige",
+     "hastabacken hagfors kommun varmlands lan sverige"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "gb",
+    "q": "Greggs",
+    "at": [
+     -3.9671,
+     51.5653
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "greggs newton road 2 4 sa3 4at swansea mumbles swansea cymru wales united kingdom",
+     "greggs mumbles road sa2 8pp swansea sketty swansea cymru wales united kingdom"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "far",
+    "cc": "in",
+    "q": "Partap Nagar",
+    "at": [
+     11.576,
+     48.137
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "partap nagar 125102 ellenabad rania haryana india",
+     "partap nagar 143001 amritsar golden avenue amritsar i tahsil punjab india"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "gb",
+    "q": "Brynrefail, Cymru / Wales",
+    "at": [
+     135.502,
+     34.694
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "brynrefail ll70 9ez ynys mon cymru wales united kingdom",
+     "brynrefail ll55 3ny gwynedd cymru wales united kingdom"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "in",
+    "q": "Balamgarh, Punjab",
+    "at": [
+     80.666,
+     19.6089
+    ],
+    "zoom": 6,
+    "rank": 4,
+    "got": [
+     "balamgarh 147103 patiala tahsil punjab india",
+     "balamgarh samana tahsil punjab india"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "gb",
+    "q": "school",
+    "at": [
+     -4.277,
+     57.5548
+    ],
+    "zoom": 14,
+    "rank": 6,
+    "got": [
+     "school iv7 8hz dingwall easter kinkell highland alba scotland united kingdom",
+     "school brae iv9 8qy avoch highland alba scotland united kingdom"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "near",
+    "cc": "jp",
+    "q": "2140 3, 佐久市",
+    "at": [
+     138.6268,
+     36.4123
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "佐久市 長野県 日本",
+     "佐久市臼田支所 89 3 384 0303 佐久市 長野県 日本"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "country",
+    "cc": "jp",
+    "q": "国道23号, 安城市",
+    "at": [
+     136.3375,
+     37.8654
+    ],
+    "zoom": 7,
+    "rank": 5,
+    "got": [
+     "新安城 国道1号 446 8522 安城市 愛知県 日本",
+     "国道1号 446 0008 安城市 愛知県 日本"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "es",
+    "q": "Colegio de Educación Infantil y Prima",
+    "at": [
+     -1.1823,
+     37.9805
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "colegio de educacion infantil y primaria nuestra senora de la encarnacion carretera puebla de soto 30836 murcia puebla de soto area metropolitana de murcia region de murcia espana",
+     "colegio de educacion infantil y primaria nuestra senora de cortes calle castanos 30167 murcia nonduermas area metropolitana de murcia region de murcia espana"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "jp",
+    "q": "国道18",
+    "at": [
+     133.1446,
+     35.3506
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "荒島停車場線 692 0007 安来市 島根県 日本",
+     "玉湯吾妻山線 699 0292 松江市 玉湯町 島根県 日本"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "it",
+    "q": "San Savino, Emilia-Romagna",
+    "at": [
+     -87.63,
+     41.878
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "san savino 47853 monte colombo rimini emilia romagna italia",
+     "san savino 42024 castelnovo di sotto reggio emilia emilia romagna italia"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "br",
+    "q": "Paquevira, Pernambuco",
+    "at": [
+     -45.3449,
+     -16.3568
+    ],
+    "zoom": 5,
+    "rank": 2,
+    "got": [
+     "paquevira saloa pernambuco brasil",
+     "paquevira canhotinho pernambuco brasil"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": "mx",
+    "q": "Calle 20 391, Mérida",
+    "at": [
+     -102.5704,
+     24.739
+    ],
+    "zoom": 5,
+    "rank": 0,
+    "got": [
+     "calle merida 20 06700 ciudad de mexico ciudad de mexico ciudad de mexico mexico",
+     "calle merida 20 38654 acambaro acambaro guanajuato mexico"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "ch",
+    "q": "Cenntro Zürich",
+    "at": [
+     8.0135,
+     46.8048
+    ],
+    "zoom": 9,
+    "rank": 4,
+    "got": [
+     "zurich via giovan battista viotti 13100 vercelli centro vercelli piemonte italia",
+     "zurich viale aurelio saffi 40026 imola centro bologna emilia romagna italia"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "cz",
+    "q": "AlzaBox Kralupy nad Vltavou",
+    "at": [
+     14.2713,
+     50.244
+    ],
+    "zoom": 14,
+    "rank": 4,
+    "got": [
+     "alzabox v ruzovem udoli 278 65 kralupy nad vltavou mikovice okres melnik stredocesky kraj cesko",
+     "alzabox na velvarske silnici 278 65 kralupy nad vltavou mikovice okres melnik stredocesky kraj cesko"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Chiesa di San Francesco",
+    "at": [
+     15.8911,
+     38.4331
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "chiesa di san francesco via angelo scarsellini 46100 mantova valletta paiolo mantova lombardia italia",
+     "chiesa di san francesco via padre enrico bortolucci mercatello sul metauro castello della pieve pesaro e urbino marche italia"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "jp",
+    "q": "国道169号",
+    "at": [
+     135.833,
+     34.6438
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "国道169号 630 8142 奈良市 奈良県 日本",
+     "国道169号 630 8442 奈良市 奈良県 日本"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "br",
+    "q": "Caixa Econômica Federal",
+    "at": [
+     -51.136,
+     -29.8665
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "caixa economica federal rua padre felipe 93260 970 esteio centro rio grande do sul brasil",
+     "caixa economica federal rua nossa senhora das gracas 100 93220 971 sapucaia do sul centro rio grande do sul brasil"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "ch",
+    "q": "Supermarkt",
+    "at": [
+     7.4213,
+     47.344
+    ],
+    "zoom": 14,
+    "rank": 4,
+    "got": [
+     "migros lehenmattstrasse 260 4052 basel breite basel stadt schweiz suisse svizzera svizra",
+     "coop maulbeerweg 4600 olten amtei olten gosgen solothurn schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "za",
+    "q": "Njala",
+    "at": [
+     31.0255,
+     -24.4866
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "njala maruleng local municipality maruleng ward 2 mopani district municipality limpopo south africa",
+     "njala moyamba southern province sierra leone"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": "fr",
+    "q": "33 bis Rue du Bac, Ablon-sur-Seine",
+    "at": [
+     2.9645,
+     46.3074
+    ],
+    "zoom": 7,
+    "rank": 0,
+    "got": [
+     "rue du bac 33 94480 ablon sur seine val de marne ile de france france",
+     "pharmacie du bac rue du marechal foch 94480 ablon sur seine val de marne ile de france france"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "za",
+    "q": "Rgania Bow: Alpha Hide Kgetleng River Local Municipality",
+    "at": [
+     14.438,
+     50.076
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": "au",
+    "q": "Chua Bo Đe Melbourne",
+    "at": [
+     144.8549,
+     -37.6373
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "chua bo de buddist temple south 13th street 1114 19147 philadelphia south philadelphia philadelphia pa united states"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": "br",
+    "q": "Caixa Economica Federal Sorocaba",
+    "at": [
+     -47.7126,
+     -23.9187
+    ],
+    "zoom": 10,
+    "rank": 3,
+    "got": [
+     "caixa economica federal avenida antonio carlos comitre 18047 620 sorocaba parque campolim sao paulo brasil",
+     "caixa economica federal avenida antonio carlos comitre 18047 620 sorocaba jardim pitangui sao paulo brasil"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "us",
+    "q": "school",
+    "at": [
+     -89.0277,
+     42.9558
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "school of law nathan abbott way 559 94305 stanford stanford santa clara ca united states",
+     "penn state university 16802 university park centre pa united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "ch",
+    "q": "Stalden",
+    "at": [
+     8.5167,
+     46.8872
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "stalden 6461 isenthal uri schweiz suisse svizzera svizra",
+     "stalden 6390 engelberg dagenstal obwalden schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "gb",
+    "q": "Co-op Food",
+    "at": [
+     -1.3264,
+     52.4142
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "co op food townsend lane 205 cv23 9de long lawford long lawford warwickshire england united kingdom",
+     "co op food main street 19 cv21 1hh newbold new bilton warwickshire england united kingdom"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "pl",
+    "q": "Rogallik Gdynia",
+    "at": [
+     18.4764,
+     54.4768
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "rogalik nagietkowa 81 589 gdynia dabrowa wojewodztwo pomorskie polska",
+     "rogalik gryfa pomorskiego 52c 81 572 gdynia wielki kack gdynia wojewodztwo pomorskie polska"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "near",
+    "cc": "jp",
+    "q": "4 1, 金沢市",
+    "at": [
+     136.6138,
+     36.5451
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "金沢市 石川県 日本",
+     "百万石通り 920 0962 金沢市 石川県 日本"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "us",
+    "q": "West 3rd Avenue, Gary",
+    "at": [
+     -86.665,
+     41.3063
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "gary metro center west 4th avenue 200 46402 gary lake county in united states",
+     "west 5th avenue 46404 gary lake county in united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Plaza principal",
+    "at": [
+     -103.5621,
+     20.2317
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "plaza principal 45920 ajijic chapala jalisco mexico",
+     "plaza principal de zacoalco zacoalco de torres zacoalco de torres jalisco mexico"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Calle Río",
+    "at": [
+     -98.8229,
+     20.0767
+    ],
+    "zoom": 14,
+    "rank": 4,
+    "got": [
+     "rio missisipi 42026 pachuca pachuca de soto hidalgo mexico",
+     "rio papaloapan 42171 ixcuinquitlapilco san agustin tlaxiaca hidalgo mexico"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "mx",
+    "q": "Farmacais del Ahorro Rosarito",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": [
+     "farmacia los caminitos calle bolivar 1080 parroquia nuestra senora del rosario baruta municipio baruta miranda venezuela"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "nl",
+    "q": "Molen",
+    "at": [
+     4.8256,
+     52.4902
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "molenplein wormer bartelsluis noord holland nederland",
+     "molenstraat 1502 th zaandam noord holland nederland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "us",
+    "q": "T Mobile",
+    "at": [
+     -80.1672,
+     26.0207
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "t mobile federal highway 2410 33020 hollywood broward fl united states",
+     "t mobile west hallandale beach boulevard 750 33009 hallandale beach ro len lake gardens broward fl united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "in",
+    "q": "Pune - Machilipatna",
+    "at": [
+     77.699,
+     17.698
+    ],
+    "zoom": 12,
+    "rank": 7,
+    "got": [
+     "pune machilipatnam highway 502321 zaheerabad huggelli sangareddy telangana india",
+     "pune machilipatnam highway 502321 kohir digwal sangareddy telangana india"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "jp",
+    "q": "センイレブン 太田市",
+    "at": [
+     136.3375,
+     37.8654
+    ],
+    "zoom": 6,
+    "rank": 5,
+    "got": [
+     "セブンイレブン 国定藪塚線 379 2304 太田市 群馬県 日本",
+     "セブンイレブン 北関東自動車道 379 2304 太田市 群馬県 日本"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "fr",
+    "q": "Chemin des",
+    "at": [
+     0.4158,
+     46.8231
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "chemin des vallees 86540 thure servollet vienne nouvelle aquitaine france",
+     "chemin des noyers 86130 marigny brizay parigny vienne nouvelle aquitaine france"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": "gb",
+    "q": "Vernye Road London",
+    "at": [
+     -2.2923,
+     53.2015
+    ],
+    "zoom": 8,
+    "rank": 2,
+    "got": [
+     "verney road se16 3ay london bermondsey england united kingdom",
+     "verney road rm9 5jj london becontree england united kingdom"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "jp",
+    "q": "天水龍大御神御の嶽 那覇市",
+    "at": [
+     127.7248,
+     26.18
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "pl",
+    "q": "Cieszyń",
+    "at": [
+     18.975,
+     49.7996
+    ],
+    "zoom": 14,
+    "rank": 4,
+    "got": [
+     "cieszyn 43 400 powiat cieszynski wojewodztwo slaskie polska",
+     "cieszyn 43 400 powiat cieszynski wojewodztwo slaskie polska"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Viale",
+    "at": [
+     12.2739,
+     46.1173
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "viale asti piemonte italia",
+     "viale delle grazie 35027 padova camin padova veneto italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "es",
+    "q": "El Pas",
+    "at": [
+     -0.0516,
+     39.9883
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "el paso el paso texas united states",
+     "paseo buenavista 12100 castello de la plana castellon de la plana el grau de castello la plana alta comunitat valenciana espana"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "pl",
+    "q": "Bugaj, województwo wielkopolskie",
+    "at": [
+     19.2619,
+     51.9452
+    ],
+    "zoom": 8,
+    "rank": 3,
+    "got": [
+     "bugaj 62 620 powiat kolski wojewodztwo wielkopolskie polska",
+     "bugaj powiat poznanski wojewodztwo wielkopolskie polska"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "mx",
+    "q": "Cajero Automático Banamex",
+    "at": [
+     -98.1905,
+     25.993
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "cajero automatico banamex carretera reynosa rio bravo 88500 reynosa reynosa tamaulipas mexico",
+     "cajero automatico banamex carretera reynosa rio bravo 88500 reynosa reynosa tamaulipas mexico"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "school",
+    "at": [
+     144.9644,
+     -37.7355
+    ],
+    "zoom": 13,
+    "rank": 5,
+    "got": [
+     "school lane 3055 melbourne brunswick west victoria australia",
+     "sirius college dallas campus dallas drive 149 3047 melbourne dallas victoria australia"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "us",
+    "q": "North West Aveune Fresno",
+    "at": [
+     -119.2901,
+     36.4283
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "main avenue 58121 west fargo cass north dakota united states",
+     "pane fresco main street west 1579 l8s 1e6 hamilton ainslie wood north ontario canada"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "in",
+    "q": "Krunal Char Rasta Rd",
+    "at": [
+     73.1695,
+     22.3248
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "krunal char rasta road 390021 gotri vadodara west taluka gujarat india",
+     "krunal char rasta 390021 gotri vadodara west taluka gujarat india"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "es",
+    "q": "La Zarragozana Zaragoza",
+    "at": [
+     -1.1491,
+     41.9299
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "la zaragozana valdelinares gudar javalambre aragon espana",
+     "la zaragozana calle de alfonso i 23 50001 zaragoza casco antiguo zaragoza aragon espana"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "in",
+    "q": "4th Cross Road, Bengaluru",
+    "at": [
+     77.3421,
+     12.6777
+    ],
+    "zoom": 10,
+    "rank": 9,
+    "got": [
+     "4th cross road 560078 bengaluru jp nagar bangalore south karnataka india",
+     "4th cross road 560056 bengaluru jnana bharathi ward bangalore north karnataka india"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": "pl",
+    "q": "Solec 34, Solec",
+    "at": [
+     19.2619,
+     51.9452
+    ],
+    "zoom": 8,
+    "rank": 3,
+    "got": [
+     "solec 34 09 500 solec lubazne powiat gostyninski wojewodztwo mazowieckie polska",
+     "solec 34 05 532 solec powiat piaseczynski wojewodztwo mazowieckie polska"
+    ]
+   },
+   {
+    "g": "latin letters",
+    "view": "far",
+    "cc": "jp",
+    "q": "Sumitomo Mitsui Banking Corporation",
+    "at": [
+     8.541,
+     47.377
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": [
+     "三井住友銀行 760 0024 高松市 香川県 日本",
+     "三井住友銀行 574 0062 大東市 大阪府 日本"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "us",
+    "q": "Subway Port Charlotte",
+    "at": [
+     -82.073,
+     27.0108
+    ],
+    "zoom": 15,
+    "rank": 5,
+    "got": [
+     "port charlotte charlotte florida united states",
+     "stump pass beach state park manasota key charlotte florida united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "ch",
+    "q": "Schule",
+    "at": [
+     7.7943,
+     47.4584
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "schule fur gestaltung vogelsangstrasse 15 4058 basel wettstein basel stadt schweiz suisse svizzera svizra",
+     "schule sappeten talhausstrasse 4416 bubendorf bezirk liestal basel landschaft schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "mx",
+    "q": "Calle 8",
+    "at": [
+     -94.4945,
+     17.9725
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "calle 8 27333 bucken calle landkreis nienburg weser niedersachsen deutschland",
+     "calle 8 8320000 penalolen penalolen provincia de santiago region metropolitana de santiago chile"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "mx",
+    "q": "Privad",
+    "at": [
+     -101.0565,
+     19.7187
+    ],
+    "zoom": 14,
+    "rank": 5,
+    "got": [
+     "privada rayon 02647 charo charo michoacan mexico",
+     "privada mujeres pirindas 02647 charo charo michoacan mexico"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "za",
+    "q": "Shell Se",
+    "at": [
+     26.2161,
+     -29.0926
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "shell select melanne lane 9301 bloemfontein mangaung ward 21 mangaung metropolitan municipality free state south africa",
+     "shell select nelson mandela drive 9301 bloemfontein westdene mangaung metropolitan municipality free state south africa"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "it",
+    "q": "Ciclabile Auronzo - Misruina Auronzo di Cadore",
+    "at": [
+     12.0846,
+     46.48
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "ciclabile auronzo misurina 32041 auronzo di cadore stabiziane belluno veneto italia",
+     "centro visite riserva di somadida ciclabile auronzo misurina 32041 auronzo di cadore san marco belluno veneto italia"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": "cz",
+    "q": "Uhřice, Jihomoravský kraj",
+    "at": [
+     17.4955,
+     49.256
+    ],
+    "zoom": 9,
+    "rank": 3,
+    "got": [
+     "uhrice okres vyskov jihomoravsky kraj cesko",
+     "uhrice okres blansko jihomoravsky kraj cesko"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "au",
+    "q": "Lincoln",
+    "at": [
+     151.2556,
+     -33.6506
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "lincoln lancaster nebraska united states",
+     "lincoln ln2 1da lincolnshire england united kingdom"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "gb",
+    "q": "restaurant",
+    "at": [
+     -3.1621,
+     51.4571
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "ikea restaurant ferry road cf11 0jr cardiff grangetown cardiff cymru wales united kingdom",
+     "sara restaurant clare road 170 cf11 6rx cardiff grangetown cardiff cymru wales united kingdom"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": "za",
+    "q": "Richmond",
+    "at": [
+     24.7485,
+     -29.2694
+    ],
+    "zoom": 7,
+    "rank": 0,
+    "got": [
+     "richmond virginia united states",
+     "richmond metro vancouver british columbia canada"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "jp",
+    "q": "川越栗橋線, 久喜市",
+    "at": [
+     140.0981,
+     35.903
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "川越栗橋線 340 0214 久喜市 埼玉県 日本",
+     "川越栗橋線 346 0021 久喜市 埼玉県 日本"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "au",
+    "q": "restaurant",
+    "at": [
+     145.0095,
+     -37.8492
+    ],
+    "zoom": 16,
+    "rank": 3,
+    "got": [
+     "restaurant 1903 spencer street 3000 melbourne melbourne victoria australia",
+     "eureka hotel church street 1 3121 melbourne richmond victoria australia"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "mx",
+    "q": "El Terrero, Guerrero",
+    "at": [
+     -118.244,
+     34.052
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "el terrero san miguel totolapan guerrero mexico",
+     "el terrero coyuca de benitez guerrero mexico"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": "br",
+    "q": "Tavessa 34 Praia Grande",
+    "at": [
+     -50.0963,
+     -29.584
+    ],
+    "zoom": 10,
+    "rank": 5,
+    "got": [
+     "travessa praia grande 88790 000 laguna mar grosso santa catarina brasil",
+     "praia grande 95560 000 torres rio grande do sul brasil"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Strada Provincia",
+    "at": [
+     8.9326,
+     40.069
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "strada provinciale 30 09080 neunele neoneli aristanis oristano sardigna sardegna italia",
+     "strada provinciale 85 09081 ardaule ardauli aristanis oristano sardigna sardegna italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "ch",
+    "q": "Route du Grand-Sa",
+    "at": [
+     7.1176,
+     46.0919
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "route du grand st bernard 1934 vens entremont valais wallis schweiz suisse svizzera svizra",
+     "route du grand saint bernard 1933 sembrancher chamoille sembrancher entremont valais wallis schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "us",
+    "q": "bank",
+    "at": [
+     -71.2262,
+     42.2788
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "bank street 02158 newton newton upper falls middlesex massachusetts united states",
+     "bank 2653 nograd megye alfold es eszak magyarorszag"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Salon",
+    "at": [
+     10.7444,
+     46.6301
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "salon renate kapuzinerstrasse via cappuccini 39028 schlanders silandro goflan covelano bolzano bozen trentino alto adige sudtirol italia",
+     "salon carmen loretzgasse via loretz 39023 laas lasa tarnell tarnello bolzano bozen trentino alto adige sudtirol italia"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "au",
+    "q": "Bruce Highwaay Sunshine Coast",
+    "at": [
+     116.407,
+     39.904
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "tanawha tourist drive 4556 sunshine coast forest glen queensland australia",
+     "steve irwin way 4550 sunshine coast landsborough queensland australia"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "nl",
+    "q": "Goes",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "goes 64400 pyrenees atlantiques nouvelle aquitaine france",
+     "goes zeeland nederland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "it",
+    "q": "Strada Statale 77 della Val",
+    "at": [
+     13.4246,
+     43.1912
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "strada statale 77 della val di chienti 63870 tolentino macerata marche italia",
+     "strada statale 77 della val di chienti tolentino macerata marche italia"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "pl",
+    "q": "ESE kabbiny sanitarne i systemowe Łaziska Górne",
+    "at": [
+     3.379,
+     6.524
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": "mx",
+    "q": "FARMACIA LA PAZ Guadalajara",
+    "at": [
+     -103.3565,
+     20.6956
+    ],
+    "zoom": 15,
+    "rank": 3,
+    "got": [
+     "farmacia la paz manuel avila camacho 1847 0 44210 guadalajara guadalajara jalisco mexico",
+     "farmacia la paz tenerias 692 0 44310 guadalajara guadalajara jalisco mexico"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": "jp",
+    "q": "長田１５３号線",
+    "at": [
+     135.1675,
+     34.6681
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "長田 長田東１１号線 653 0003 神戸市 長田区 兵庫県 日本",
+     "長田東１号線 652 0803 神戸市 兵庫区 兵庫県 日本"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "mx",
+    "q": "Santander",
+    "at": [
+     -87.1842,
+     20.6644
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "santander cantabria cantabria espana",
+     "santander avenida de los gavilanes 77723 playa del carmen quintana roo mexico"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "br",
+    "q": "Rua",
+    "at": [
+     -36.1165,
+     -8.9671
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "rua celle di macra cuneo piemonte italia",
+     "rua sao leopoldo 97935 000 mato queimado mato queimado rio grande do sul brasil"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "gb",
+    "q": "Crag Hill",
+    "at": [
+     -2.4924,
+     54.1757
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "crag hill westmorland and furness england united kingdom",
+     "crag hill ribble valley lancashire england united kingdom"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": "nl",
+    "q": "Sportpark Dr",
+    "at": [
+     4.626,
+     52.4429
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "dr hans weiss sportpark rudolf diesel strasse 97688 bad kissingen arnshausen landkreis bad kissingen bayern deutschland",
+     "aktiv sportpark moers dr berns strasse 37a 47441 moers moers kreis wesel nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "se",
+    "q": "Hoverberg",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "havelberg 39539 landkreis stendal sachsen anhalt deutschland",
+     "hoverberg 845 31 jamtlands lan sverige"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": "za",
+    "q": "Beyers Naude Drive Randburg",
+    "at": [
+     27.9655,
+     -26.1152
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "beyers naude drive 2115 randburg johannesburg ward 88 city of johannesburg metropolitan municipality gauteng south africa",
+     "beyers naude drive 2118 randburg johannesburg ward 98 city of johannesburg metropolitan municipality gauteng south africa"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "mx",
+    "q": "Calle Cuauhtémco Xalacapan",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "us",
+    "q": "Southwest Freeway, Houston",
+    "at": [
+     -95.8398,
+     29.9661
+    ],
+    "zoom": 10,
+    "rank": 7,
+    "got": [
+     "southwest freeway 77036 houston sharpstown harris texas united states",
+     "southwest freeway 77074 houston sharpstown harris texas united states"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": "us",
+    "q": "Saint Libory, Illinois",
+    "at": [
+     18.069,
+     59.329
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "st libory 62282 saint clair illinois united states",
+     "saint libory 62282 st libory saint clair illinois united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": "ch",
+    "q": "Supermarkt",
+    "at": [
+     7.708,
+     47.1932
+    ],
+    "zoom": 15,
+    "rank": 5,
+    "got": [
+     "coop maulbeerweg 4600 olten amtei olten gosgen solothurn schweiz suisse svizzera svizra",
+     "spar konizstrasse 155 3097 liebefeld liebefeld verwaltungskreis bern mittelland bern berne schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": "in",
+    "q": "Stoneberrry Resort Madhupur",
+    "at": [
+     100.502,
+     13.756
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": "in",
+    "q": "Vijayawada Road, Amaravati",
+    "at": [
+     80.6581,
+     16.4527
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "vijayawada road 521225 amaravati mandadam thullur mandal andhra pradesh india",
+     "vijayawada road amaravati velagapudi thullur mandal andhra pradesh india"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": "za",
+    "q": "Bridal Veil Falls",
+    "at": [
+     30.7358,
+     -25.0958
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "bridal veil falls thaba chweu local municipality ehlanzeni mpumalanga south africa",
+     "bridal veil falls fanie botha 1260 thaba chweu local municipality thaba chweu ward 4 ehlanzeni mpumalanga south africa"
+    ]
+   }
+  ]
+ }
+}

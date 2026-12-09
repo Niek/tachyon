@@ -1,0 +1,727 @@
+{
+ "cases": [
+  {
+   "endpoint": "api",
+   "case": "plain",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 398,
+   "ortolan_bytes_per_feature": 379,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "limit",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 3,
+   "ortolan_answers": 3,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "county",
+    "locality",
+    "state"
+   ],
+   "photon_bytes_per_feature": 438,
+   "ortolan_bytes_per_feature": 383,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lat lon",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 4,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "county",
+    "locality",
+    "state"
+   ],
+   "photon_bytes_per_feature": 449,
+   "ortolan_bytes_per_feature": 362,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "zoom",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 12,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "county",
+    "locality"
+   ],
+   "photon_bytes_per_feature": 448,
+   "ortolan_bytes_per_feature": 366,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "location_bias_scale",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 10,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "county",
+    "locality"
+   ],
+   "photon_bytes_per_feature": 442,
+   "ortolan_bytes_per_feature": 366,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "bbox",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 12,
+   "ortolan_answers": 4,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "county",
+    "locality",
+    "state"
+   ],
+   "photon_bytes_per_feature": 458,
+   "ortolan_bytes_per_feature": 381,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lang de",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 389,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lang en",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 393,
+   "ortolan_bytes_per_feature": 368,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lang fr",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": false,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 387,
+   "ortolan_bytes_per_feature": 368,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lang it",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": false,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 385,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lang default",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 389,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "osm_tag key:value",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "county",
+    "locality",
+    "state"
+   ],
+   "photon_bytes_per_feature": 408,
+   "ortolan_bytes_per_feature": 416,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "osm_tag key",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 14,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 415,
+   "ortolan_bytes_per_feature": 347,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "osm_tag !key",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 414,
+   "ortolan_bytes_per_feature": 409,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "osm_tag :value",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 448,
+   "ortolan_bytes_per_feature": 430,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "osm_tag !key:value",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 410,
+   "ortolan_bytes_per_feature": 392,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "layer city",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 2,
+   "ortolan_answers": 4,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [],
+   "photon_bytes_per_feature": 355,
+   "ortolan_bytes_per_feature": 356,
+   "pass": true
+  },
+  {
+   "endpoint": "api",
+   "case": "layer street",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 6,
+   "ortolan_answers": 7,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 401,
+   "ortolan_bytes_per_feature": 421,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "layer house",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 5,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 414,
+   "ortolan_bytes_per_feature": 393,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "two layers",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 12,
+   "ortolan_answers": 10,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "district",
+    "locality"
+   ],
+   "photon_bytes_per_feature": 419,
+   "ortolan_bytes_per_feature": 360,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "dedupe 0",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 388,
+   "ortolan_bytes_per_feature": 368,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "debug",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 15,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 1581,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "geometry",
+   "photon_status": 400,
+   "ortolan_status": 200,
+   "photon_answers": 0,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "empty q",
+   "photon_status": 400,
+   "ortolan_status": 400,
+   "photon_answers": 0,
+   "ortolan_answers": 0,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": null,
+   "pass": true
+  },
+  {
+   "endpoint": "api",
+   "case": "no q",
+   "photon_status": 400,
+   "ortolan_status": 400,
+   "photon_answers": 0,
+   "ortolan_answers": 0,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": null,
+   "pass": true
+  },
+  {
+   "endpoint": "api",
+   "case": "bad lat",
+   "photon_status": 400,
+   "ortolan_status": 200,
+   "photon_answers": 0,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "lat without lon",
+   "photon_status": 400,
+   "ortolan_status": 200,
+   "photon_answers": 0,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "limit 0",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 1,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": 334,
+   "ortolan_bytes_per_feature": 322,
+   "pass": true
+  },
+  {
+   "endpoint": "api",
+   "case": "limit 100",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 50,
+   "ortolan_answers": 50,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 377,
+   "ortolan_bytes_per_feature": 387,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "bad bbox",
+   "photon_status": 400,
+   "ortolan_status": 200,
+   "photon_answers": 0,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "api",
+   "case": "unknown lang",
+   "photon_status": 400,
+   "ortolan_status": 200,
+   "photon_answers": 0,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": 371,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "plain",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 1,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 409,
+   "ortolan_bytes_per_feature": 425,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "limit 3",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 3,
+   "ortolan_answers": 3,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 410,
+   "ortolan_bytes_per_feature": 381,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "radius",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 1,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 409,
+   "ortolan_bytes_per_feature": 425,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "layer street",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 1,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality",
+    "osm_id",
+    "osm_type"
+   ],
+   "photon_bytes_per_feature": 442,
+   "ortolan_bytes_per_feature": 378,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "osm_tag",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 3,
+   "ortolan_answers": 3,
+   "photon_rule": true,
+   "ortolan_rule": true,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 400,
+   "ortolan_bytes_per_feature": 416,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "distance_sort 0",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 3,
+   "ortolan_answers": 3,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "housenumber",
+    "locality"
+   ],
+   "photon_bytes_per_feature": 391,
+   "ortolan_bytes_per_feature": 381,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "query_string_filter",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 1,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "housenumber",
+    "locality"
+   ],
+   "photon_bytes_per_feature": 429,
+   "ortolan_bytes_per_feature": 425,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "lang en",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 1,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 407,
+   "ortolan_bytes_per_feature": 421,
+   "pass": false
+  },
+  {
+   "endpoint": "reverse",
+   "case": "no lat",
+   "photon_status": 400,
+   "ortolan_status": 400,
+   "photon_answers": 0,
+   "ortolan_answers": 0,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": null,
+   "pass": true
+  },
+  {
+   "endpoint": "structured",
+   "case": "street and number",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 5,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [
+    "locality"
+   ],
+   "photon_bytes_per_feature": 414,
+   "ortolan_bytes_per_feature": 373,
+   "pass": false
+  },
+  {
+   "endpoint": "structured",
+   "case": "city",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 14,
+   "ortolan_answers": 10,
+   "photon_rule": false,
+   "ortolan_rule": false,
+   "missing_fields": [],
+   "photon_bytes_per_feature": 377,
+   "ortolan_bytes_per_feature": 368,
+   "pass": false
+  },
+  {
+   "endpoint": "structured",
+   "case": "postcode",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 6,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": 409,
+   "ortolan_bytes_per_feature": 411,
+   "pass": true
+  },
+  {
+   "endpoint": "structured",
+   "case": "state",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 1,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": 336,
+   "ortolan_bytes_per_feature": 371,
+   "pass": true
+  },
+  {
+   "endpoint": "structured",
+   "case": "district",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 2,
+   "ortolan_answers": 10,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": 378,
+   "ortolan_bytes_per_feature": 379,
+   "pass": true
+  },
+  {
+   "endpoint": "status",
+   "case": "status",
+   "photon_status": 200,
+   "ortolan_status": 200,
+   "photon_answers": 0,
+   "ortolan_answers": 0,
+   "photon_rule": null,
+   "ortolan_rule": null,
+   "missing_fields": [],
+   "photon_bytes_per_feature": null,
+   "ortolan_bytes_per_feature": null,
+   "pass": true
+  }
+ ],
+ "passed": 9,
+ "of": 46
+}

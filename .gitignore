@@ -1,0 +1,5 @@
+/target
+*.idx
+*.part
+__pycache__/
+/release/

@@ -1,0 +1,30 @@
+[package]
+name = "tachyon"
+version = "0.1.0"
+edition = "2021"
+description = "A geocoder for the whole world that runs on a small server"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/marselnenaj/tachyon"
+homepage = "https://github.com/marselnenaj/tachyon"
+keywords = ["geocoder", "openstreetmap", "search", "autocomplete", "address"]
+categories = ["command-line-utilities", "science::geo"]
+exclude = ["bench/", "docs/img/", "release/"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+memmap2 = "0.9"
+unicode-normalization = "0.1"
+flate2 = "1"
+mimalloc = { version = "0.1", optional = true, default-features = false }
+
+[features]
+# another allocator, tried once for the plan's step P7; off by default
+mimalloc = ["dep:mimalloc"]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = false

@@ -1,0 +1,142 @@
+<p align="center"><img src="docs/img/banner.webp" alt="Tachyon: a world geocoder in one 2 MB Rust binary" width="100%"></p>
+
+# Tachyon
+
+A world geocoder in one 2 MB Rust binary. No JVM, no OpenSearch, no database beside it. Drop-in [Photon](https://github.com/komoot/photon) API.
+
+Tachyon turns typed text into addresses, house numbers, streets, towns and points of interest while you type, handling typos, missing accents, abbreviations and mixed scripts. Every country compiles into a single read-only memory-mapped file (`.idx`). The entire OpenStreetMap planet fits in **9.57 GiB** on disk, sustains **3,250 req/s on 8 GB RAM**, and still holds **625 req/s inside a hard 2 GB RAM cap** with zero OOM kills.
+
+General-purpose search engines pay for inverted-index segments, live document updates and long-text scoring that a geocoder never uses. Designing the file format and search engine strictly for geocoding cuts disk usage by **10.3x**, lifts planet throughput by **more than 65x**, and beats Photon's accuracy in every country I tested.
+
+---
+
+## Planet performance & low-RAM footprint
+
+Measured open-loop on one machine (CPUs 0-7, 256 connections, answer cache off) against Photon 1.3.0 on the exact same planet export. Full methodology, hardware specs and raw tables live in [docs/benchmark.md](docs/benchmark.md).
+
+<p align="center"><img src="docs/img/planet-load.webp" alt="Tachyon whole planet throughput on 8 GB and 2 GB RAM caps, disk footprint, and 6,500 req/s overload burst" width="100%"></p>
+
+---
+
+## Accuracy, reverse geocoding & five-engine comparison
+
+All 20,292 quality questions were drawn at random from the data both engines hold and kept sealed during tuning. On regional benchmarks (8 GB cap, CPUs 0-7), Tachyon was tested on the same machine against Photon 1.3.0, Nominatim 5.3.3, Pelias and Typesense 30.2.
+
+<p align="center"><img src="docs/img/accuracy-engines.webp" alt="Tachyon vs Photon on 20,292 sealed queries across Austria, Germany, Greece and Japan, reverse geocoding, and five-engine comparison" width="100%"></p>
+
+---
+
+## Quick start
+
+Requires Rust 1.75+.
+
+```sh
+# Install from GitHub (or `cargo install --path .` from a clone)
+cargo install --git https://github.com/marselnenaj/tachyon
+
+# Download one country from GraphHopper's weekly Photon export and build a shard
+curl -LO https://download1.graphhopper.com/public/europe/austria/photon-dump-austria-1.0-latest.jsonl.zst
+zstd -dc photon-dump-austria-1.0-latest.jsonl.zst | tachyon build --dump - --out shards
+
+# Query from the CLI
+tachyon query --data shards --at 16.37,48.21 Mariahilfer Str 120
+
+# Start the HTTP server (drop-in Photon API)
+tachyon serve --data shards --listen 127.0.0.1:8789
+```
+
+Query over HTTP:
+
+```sh
+curl 'http://127.0.0.1:8789/api?q=stephansp&lat=48.21&lon=16.37&limit=1'
+```
+
+```json
+{
+  "features": [
+    {
+      "geometry": { "coordinates": [16.3725, 48.2085], "type": "Point" },
+      "properties": {
+        "city": "Wien",
+        "country": "Österreich",
+        "countrycode": "AT",
+        "district": "Innere Stadt",
+        "name": "Stephansplatz",
+        "osm_key": "highway",
+        "osm_value": "pedestrian",
+        "postcode": "1010",
+        "type": "street"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}
+```
+
+### Build the entire planet (~22 minutes on one machine)
+
+```sh
+zstd -dc photon-dump-planet-1.0-latest.jsonl.zst | tachyon build --dump - --out world --world
+tachyon serve --data world --listen 127.0.0.1:8789
+```
+
+### Build directly from a raw `.osm.pbf` extract
+
+No Photon dump or Nominatim database required:
+
+```sh
+tachyon build --pbf austria-latest.osm.pbf --cc at --out shards
+```
+
+---
+
+## How it works
+
+<p align="center"><img src="docs/img/how-it-works.webp" alt="How Tachyon turns a keystroke into a ranked GeoJSON answer and how a shard is laid out" width="100%"></p>
+
+1. **One read-only `mmap` shard per country.** Nothing is parsed on startup. The OS kernel pages in hot sections on demand and reclaims pages cleanly under memory pressure.
+2. **Rank-ordered entries.** Entries are numbered by importance at build time, so posting lists naturally yield the best candidates first.
+3. **64-bit letter masks and AVX2.** Dictionary words carry a 64-bit letter mask so the typo scanner rejects non-matching words 32 at a time with SIMD before any edit distance runs.
+4. **Per-shard WordBloom filters.** Each shard packs a 1.25 byte/word bloom filter in its hot header. Cross-country routing skips irrelevant shards in RAM without faulting their dictionaries from disk, which keeps the entire planet fast even inside a 2 GB RAM cap.
+5. **Simplified street polylines.** Streets store compact polylines indexed across grid cells for accurate, sub-millisecond `/reverse` lookups along long roads.
+6. **Zero-downtime hot-swap.** Drop fresh `.idx` files into `--data`. Tachyon detects changes within 30 seconds, warms only the new shards within available headroom, and swaps them in atomically without a restart.
+
+Supported query types include abbreviations (`Mariahilfer Str 120`), compound words (`mariahilferstrasse`), live prefixes (`stephansp`), typos (`Innsbruk`), German phonetics (`Daliastraße`), house number ranges (`Hauptstraße 14`), POI categories (`Apotheke`, `pharmacy`), cross-script transliteration (`athina`, `beograd`) and Japanese block addresses (`丸の内1-9-1`, `東京タ`).
+
+Full binary specification: [docs/format.md](docs/format.md). Data sources and build pipeline: [docs/pipeline.md](docs/pipeline.md).
+
+---
+
+## HTTP API & operations
+
+Point any existing Photon client at Tachyon without changing request or response parsing. No query is ever logged.
+
+- **`GET /api`** takes `q`, `lat`, `lon`, `zoom`, `limit`, `lang` (`en`, `de`, `fr`, `it`), `bbox`, `osm_tag`, `layer` and `session`. Answers with Photon GeoJSON (`Accept-Encoding: gzip` cuts wire size by ~75 %). Response header `X-Shards` lists queried shards.
+- **`GET /reverse`** takes `lon`, `lat`, `limit`, `radius`, `lang`, `osm_tag` and `layer`. Returns the nearest house, POI, street or place.
+- **`GET /structured`** takes `street`, `housenumber`, `postcode`, `city`, `district`, `county`, `state` and `countrycode`.
+- **`GET /status`** returns service status and newest shard `import_date`.
+- **`GET /health`** returns `503` while hot sections warm and `200` once ready, plus shard inventory and recent latency percentiles.
+- **`GET /metrics`** exposes Prometheus counters and histograms (`tachyon_requests_total`, per-stage CPU seconds, shed counts, shard hits).
+
+Key `tachyon serve` flags: `--data <path>`, `--listen <addr>` (default `127.0.0.1:8789`), `--workers <n>` (default CPU count), `--io-workers <n>` (extra workers enabled automatically while warming or under page-fault pressure), `--warm <cc,...>` / `--no-warm`, `--expand-cache-mb <n>` (default `32`), `--queue-ms <n>` (default `250`; overload shedding with `503` + `Retry-After`, and `session=` replaces older queued keystrokes with `429`).
+
+---
+
+## Where Photon is still ahead
+
+- **Three small sealed subcategories:** Germany complete addresses (400 vs 395 of 400), Austria streets without a map position (398 vs 390) and Austria objects on the map (396 vs 386). Greece and Japan are ahead or level in every category.
+- **Austrian reverse house-level precision:** 91 vs 77 of 110 (Tachyon leads Greece houses 62 vs 59 and leads overall reverse accuracy by +14 to +19 points).
+- **Continuous minute-by-minute updates:** Photon follows OpenStreetMap continuously through Nominatim. Tachyon rebuilds country shards from fresh exports and hot-swaps them live without a restart.
+- **Production tenure:** Photon has been battle-tested in production for years. Tachyon is `0.1.0`.
+
+---
+
+## Data attribution & licence
+
+- Places, streets and objects: (c) [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL. A built shard is a derived database under the ODbL.
+- [GraphHopper](https://download1.graphhopper.com/public/) publishes the weekly exports Tachyon can build from, produced by [Photon](https://github.com/komoot/photon) and [Nominatim](https://nominatim.org). Tachyon implements Photon's response format; no Photon code is used.
+- Optional Austrian house numbers (`--register-at`): (c) Österreichisches Adressregister, [BEV](https://www.bev.gv.at), CC BY 4.0.
+- Letter masks, stamped word marks and rank-ordered entries are inspired by [flea](https://github.com/thisisgm/flea).
+
+Code licence: **MIT**. See [LICENSE](LICENSE).

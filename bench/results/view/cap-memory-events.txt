@@ -1,0 +1,6 @@
+[cap4g-route-mixed] memory.events: low 0 high 0 max 34885 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 53  peak: 4294967296 current: 4294889472
+[cap2g-route-at] memory.events: low 0 high 0 max 30996 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 77  peak: 2147483648 current: 2147479552
+[cap2g-route-mixed] memory.events: low 0 high 0 max 118314 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 8  peak: 2147483648 current: 2147401728
+[cap2g-head-at] memory.events: low 0 high 0 max 66730 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 0  peak: 2147483648 current: 2146144256
+[cap1g-route-at] memory.events: low 0 high 0 max 79285 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 37  peak: 1073741824 current: 1073631232
+[cap1g-neigh-at] memory.events: low 0 high 0 max 5660 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 0  peak: 1073741824 current: 1073614848

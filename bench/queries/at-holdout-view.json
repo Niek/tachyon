@@ -1,0 +1,641 @@
+{
+ "name": "at-holdout-view",
+ "country": "at",
+ "about": "Questions of the same kinds written after the ranking was tuned, never used for tuning. Map views added by bench/add_views.py.",
+ "licence": "CC0",
+ "queries": [
+  {
+   "g": "address",
+   "q": "Stadtplatz 1 Steyr",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "stadtplatz 1",
+    "steyr"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    14.0803,
+    48.2086,
+    14.5197,
+    48.3914
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Marktstraße 10 Dornbirn",
+   "at": [
+    9.75,
+    47.45
+   ],
+   "want": [
+    "marktstrasse 10",
+    "dornbirn"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    9.5303,
+    47.3571,
+    9.9697,
+    47.5429
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Neubaugasse 20 Graz",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "neubaugasse 20",
+    "graz"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    15.1803,
+    46.9564,
+    15.6197,
+    47.1436
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Lerchenfelder Straße 100",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "lerchenfelder strasse 100"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Praterstraße 50",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "praterstrasse 50"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Taborstraße 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "taborstrasse 1"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "address",
+   "q": "Kaiser-Josef-Platz 1 Wels",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "kaiser josef platz 1",
+    "wels"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    14.0803,
+    48.2086,
+    14.5197,
+    48.3914
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Universitätsstraße",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "universitatsstrasse",
+    "graz"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    15.1803,
+    46.9564,
+    15.6197,
+    47.1436
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Herzog-Friedrich-Straße",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "herzog friedrich strasse"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    11.1803,
+    47.1568,
+    11.6197,
+    47.3432
+   ]
+  },
+  {
+   "g": "street",
+   "q": "Neutorgasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "neutorgasse"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Riesenrad",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "riesenrad"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Karlskirche",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karlskirche"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Votivkirche",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "votivkirche"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Murinsel",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "murinsel"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    15.1803,
+    46.9564,
+    15.6197,
+    47.1436
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Lentos",
+   "at": [
+    14.3,
+    48.3
+   ],
+   "want": [
+    "lentos"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    14.0803,
+    48.2086,
+    14.5197,
+    48.3914
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Mirabellgarten",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "mirabell"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    12.7803,
+    47.7078,
+    13.2197,
+    47.8922
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Hofkirche Innsbruck",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "hofkirche"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    11.1803,
+    47.1568,
+    11.6197,
+    47.3432
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Minimundus",
+   "at": [
+    14.3,
+    46.65
+   ],
+   "want": [
+    "minimundus"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    14.0803,
+    46.5557,
+    14.5197,
+    46.7443
+   ]
+  },
+  {
+   "g": "poi",
+   "q": "Schloss Belvedere",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "belvedere"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Feldkirch",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "feldkirch"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Steyr",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "steyr"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Baden bei Wien",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "baden"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "town",
+   "q": "Melk",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "melk"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Karlsk",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "karlskirche"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Lerchenfelder Str",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "lerchenfelder strasse"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "partial",
+   "q": "Riesenr",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "riesenrad"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Votivkriche",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "votivkirche"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Neutrogasse",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "neutorgasse"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Feldkrich",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "feldkirch"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Mirabelgarten",
+   "at": [
+    13.0,
+    47.8
+   ],
+   "want": [
+    "mirabell"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    12.7803,
+    47.7078,
+    13.2197,
+    47.8922
+   ]
+  },
+  {
+   "g": "typo",
+   "q": "Taborstrase 1",
+   "at": [
+    16.35,
+    48.2
+   ],
+   "want": [
+    "taborstrasse 1"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    16.1303,
+    48.1085,
+    16.5697,
+    48.2915
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Universitaetsstrasse",
+   "at": [
+    15.4,
+    47.05
+   ],
+   "want": [
+    "universitatsstrasse",
+    "graz"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    15.1803,
+    46.9564,
+    15.6197,
+    47.1436
+   ]
+  },
+  {
+   "g": "variant",
+   "q": "Herzog Friedrich Strasse",
+   "at": [
+    11.4,
+    47.25
+   ],
+   "want": [
+    "herzog friedrich strasse"
+   ],
+   "zoom": 12,
+   "view": "written",
+   "bounds": [
+    11.1803,
+    47.1568,
+    11.6197,
+    47.3432
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2468 @@
+{
+ "photon": {
+  "quality": {
+   "all": {
+    "n": 1299,
+    "top1": 1153,
+    "top3": 1220,
+    "mrr": 0.9158
+   },
+   "groups": {
+    "address": {
+     "n": 110,
+     "top1": 110,
+     "top3": 110,
+     "mrr": 1.0
+    },
+    "street": {
+     "n": 110,
+     "top1": 109,
+     "top3": 110,
+     "mrr": 0.9955
+    },
+    "street on map": {
+     "n": 110,
+     "top1": 104,
+     "top3": 109,
+     "mrr": 0.968
+    },
+    "object": {
+     "n": 110,
+     "top1": 108,
+     "top3": 110,
+     "mrr": 0.9894
+    },
+    "object on map": {
+     "n": 110,
+     "top1": 104,
+     "top3": 108,
+     "mrr": 0.9644
+    },
+    "place": {
+     "n": 110,
+     "top1": 99,
+     "top3": 107,
+     "mrr": 0.9386
+    },
+    "half typed": {
+     "n": 220,
+     "top1": 185,
+     "top3": 206,
+     "mrr": 0.893
+    },
+    "typo": {
+     "n": 199,
+     "top1": 191,
+     "top3": 194,
+     "mrr": 0.9685
+    },
+    "without accents": {
+     "n": 110,
+     "top1": 108,
+     "top3": 108,
+     "mrr": 0.9818
+    },
+    "kind on map": {
+     "n": 110,
+     "top1": 35,
+     "top3": 58,
+     "mrr": 0.4388
+    }
+   },
+   "views": {
+    "near": {
+     "n": 455,
+     "top1": 448,
+     "top3": 454,
+     "mrr": 0.9908
+    },
+    "country": {
+     "n": 163,
+     "top1": 153,
+     "top3": 157,
+     "mrr": 0.9523
+    },
+    "far": {
+     "n": 131,
+     "top1": 124,
+     "top3": 128,
+     "mrr": 0.9637
+    },
+    "map": {
+     "n": 550,
+     "top1": 428,
+     "top3": 481,
+     "mrr": 0.8314
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 11.025779007468373,
+    "p95": 45.62704102136195,
+    "p99": 67.36133102094755
+   },
+   "warm": {
+    "p50": 5.644064978696406,
+    "p95": 32.791253994219005,
+    "p99": 45.49943294841796
+   },
+   "keystrokes": {
+    "n": 23903,
+    "p50": 5.211880023125559,
+    "p95": 30.586461012717336,
+    "p99": 51.25688499538228,
+    "max": 519.8575669783168
+   },
+   "typed_until_found": {
+    "found": 1248,
+    "of": 1299,
+    "median_share": 0.31
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 5905.4,
+   "VmRSS": 5028.4,
+   "RssAnon": 1237.1,
+   "RssFile": 3791.2,
+   "majflt": 1014430
+  },
+  "answer_bytes": 2722,
+  "misses": [
+   {
+    "g": "street",
+    "view": "far",
+    "cc": null,
+    "q": "Karlsbader Straße, Sehmatal",
+    "at": [
+     4.904,
+     52.367
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "karlsbader strasse 09465 sehmatal sehma erzgebirgskreis sachsen deutschland",
+     "karlsbader strasse 09465 sehmatal cranzahl erzgebirgskreis sachsen deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Untere Gasse",
+    "at": [
+     9.8646,
+     48.311
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "untere gasse 89610 oberdischingen alb donau kreis baden wurttemberg deutschland",
+     "untere gasse 89155 erbach alb donau kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Berliner Straße",
+    "at": [
+     7.1147,
+     50.5959
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "berliner strasse 53343 villiprott niederbachem rhein sieg kreis nordrhein westfalen deutschland",
+     "berliner strasse 53340 meckenheim meckenheim rhein sieg kreis nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Zur Egge",
+    "at": [
+     8.7561,
+     52.1775
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "zur egge 32549 bad oeynhausen volmerdingsen klein vlotho kreis minden lubbecke nordrhein westfalen deutschland",
+     "zur egge 32549 bad oeynhausen volmerdingsen klein vlotho kreis minden lubbecke nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Josefstraße",
+    "at": [
+     7.9636,
+     49.4448
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "josefstrasse 67677 enkenbach alsenborn alsenborn landkreis kaiserslautern rheinland pfalz deutschland",
+     "josefstrasse 67655 kaiserslautern grubentalchen rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Jahnstraße",
+    "at": [
+     9.5441,
+     48.9421
+    ],
+    "zoom": 12,
+    "rank": 7,
+    "got": [
+     "jahnstrasse 71540 murrhardt murrhardt hofberg rems murr kreis baden wurttemberg deutschland",
+     "jahnstrasse 71554 weissach im tal unterweissach rombold areal rems murr kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Brunnenstraße",
+    "at": [
+     6.5757,
+     49.6397
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "brunnenstrasse 54441 ayl biebelhausen landkreis trier saarburg rheinland pfalz deutschland",
+     "brunnenstrasse 54329 konz konen landkreis trier saarburg rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "country",
+    "cc": null,
+    "q": "Issumer Fleuth Kevelaer",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 3,
+    "got": [
+     "issumer fleuth 47626 kevelaer wetten kreis kleve nordrhein westfalen deutschland",
+     "issumer fleuth 47626 kevelaer wetten kreis kleve nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Trinkhalle Oberhausen",
+    "at": [
+     6.8693,
+     51.4005
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "trinkhalle blucherstrasse 11 46045 oberhausen alt oberhausen alt oberhausen nordrhein westfalen deutschland",
+     "trinkhalle uhlandstrasse 36 46047 oberhausen neue mitte schlad nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Amplifon",
+    "at": [
+     10.3098,
+     53.6572
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "amplifon hamburger strasse 14 22926 ahrensburg stormarn schleswig holstein deutschland",
+     "amplifon saseler markt 10 22393 hamburg sasel deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Werkstatt für behinderte Menschen - Matthias-Claudius-Haus",
+    "at": [
+     11.2664,
+     52.0468
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "werkstatt fur behinderte menschen matthias claudius haus am pfefferbach 18 39387 oschersleben oschersleben borde sachsen anhalt deutschland",
+     "werkstatt fur behinderte menschen matthias claudius haus neubrandslebener weg 10b 39387 oschersleben oschersleben borde sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Krimphove",
+    "at": [
+     7.5068,
+     51.8662
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "krimphove loddenheide 5 48155 munster gremmendorf loddenheide nordrhein westfalen deutschland",
+     "krimphove meesenstiege 54 48165 munster hiltrup hiltrup west nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Gefallenendenkmal",
+    "at": [
+     12.2521,
+     52.7074
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "gefallenendenkmal hauptstrasse 14715 rhinow wolsier havelland brandenburg deutschland",
+     "gefallenendenkmal pareyer dorfstrasse 14715 rhinow parey havelaue kreuzberg havelland brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schwalbe",
+    "at": [
+     11.6121,
+     48.1023
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "schwalbe naupliastrasse 81547 munchen harlaching neuharlaching bayern deutschland",
+     "schwalbe fraunhoferstrasse 80469 munchen isarvorstadt glockenbach bayern deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "St. Margaretha",
+    "at": [
+     6.8891,
+     50.7773
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "st margaretha neukirchener strasse 16 53359 rheinbach nussbaum rhein sieg kreis nordrhein westfalen deutschland",
+     "st margaretha pastor huthmacher strasse 7 51147 koln libur nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Asbach, Hessen",
+    "at": [
+     135.502,
+     34.694
+    ],
+    "zoom": 9,
+    "rank": 2,
+    "got": [
+     "asbach landkreis darmstadt dieburg hessen deutschland",
+     "asbach landkreis hersfeld rotenburg hessen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Brammer, Niedersachsen",
+    "at": [
+     28.047,
+     -26.204
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "brammer 27243 beckeln klein kohren landkreis oldenburg niedersachsen deutschland",
+     "brammer 27308 kirchlinteln landkreis verden niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": null,
+    "q": "Giershausen, Rheinland-Pfalz",
+    "at": [
+     7.7568,
+     50.2762
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "giershausen landkreis altenkirchen westerwald rheinland pfalz deutschland",
+     "giershausen 65558 isselbach rhein lahn kreis rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Herrenzimmern, Baden-Württemberg",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "herrenzimmern niederstetten main tauber kreis baden wurttemberg deutschland",
+     "herrenzimmern bosingen landkreis rottweil baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Bornum, Niedersachsen",
+    "at": [
+     18.069,
+     59.329
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "bornum hannover region hannover niedersachsen deutschland",
+     "bornum 38154 konigslutter am elm landkreis helmstedt niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Zschockau, Sachsen",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 6,
+    "rank": 2,
+    "got": [
+     "zschockau 04703 leisnig mittelsachsen sachsen deutschland",
+     "zschockau 08541 neuensalz sachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Weiher, Bayern",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 6,
+    "rank": 0,
+    "got": [
+     "weiher 95326 kulmbach landkreis kulmbach bayern deutschland",
+     "weiher 84424 isen landkreis erding bayern deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Hagen, Niedersachsen",
+    "at": [
+     3.379,
+     6.524
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "hagen im bremischen 27628 hagen im bremischen landkreis cuxhaven niedersachsen deutschland",
+     "hagen im bremischen 27628 landkreis cuxhaven niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": null,
+    "q": "Hagenau, Bayern",
+    "at": [
+     11.8351,
+     49.1459
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "hagenau 91757 treuchtlingen landkreis weissenburg gunzenhausen bayern deutschland",
+     "hagenau 93128 regenstauf landkreis regensburg bayern deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Schönfeld, Sachsen",
+    "at": [
+     -118.244,
+     34.052
+    ],
+    "zoom": 10,
+    "rank": 4,
+    "got": [
+     "schonfeld schonfeld meissen sachsen deutschland",
+     "schonfeld meissen sachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": null,
+    "q": "Weseby, Schleswig-Holstein",
+    "at": [
+     9.6976,
+     54.7032
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "weseby kreis rendsburg eckernforde schleswig holstein deutschland",
+     "weseby 24975 hurup kreis schleswig flensburg schleswig holstein deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Pavill",
+    "at": [
+     8.5371,
+     49.5296
+    ],
+    "zoom": 12,
+    "rank": 10,
+    "got": [
+     "pavillon friedrichstrasse 67069 ludwigshafen am rhein oppau oppau rheinland pfalz deutschland",
+     "pavillon parkau 68163 mannheim lindenhof schwarzwaldviertel baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Niedensteiner S",
+    "at": [
+     9.3484,
+     51.284
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "niedensteiner strasse 34270 breitenbach landkreis kassel hessen deutschland",
+     "niedensteiner strasse 34270 breitenbach landkreis kassel hessen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Bruc",
+    "at": [
+     11.003,
+     52.2362
+    ],
+    "zoom": 15,
+    "rank": 3,
+    "got": [
+     "bruch bernkastel wittlich rheinland pfalz deutschland",
+     "bruck landkreis ebersberg bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Frankfurter",
+    "at": [
+     8.6919,
+     50.1734
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "frankfurter rundschau hedderichstrasse 49 60594 frankfurt am main sachsenhausen nord hessen deutschland",
+     "frankfurter berg 60433 frankfurt am main hessen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Birkenstr",
+    "at": [
+     12.1909,
+     48.6947
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "birkenstrasse 84088 neufahrn in niederbayern neufahrn in niederbayern landkreis landshut bayern deutschland",
+     "birkenstrasse 84098 hohenthann obergambach landkreis landshut bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Eger",
+    "at": [
+     12.8338,
+     49.1715
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "eger landkreis donau ries bayern deutschland",
+     "egern 93444 bad kotzting hofmannsgutl landkreis cham bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Sonnenl",
+    "at": [
+     12.6532,
+     50.6617
+    ],
+    "zoom": 12,
+    "rank": 5,
+    "got": [
+     "sonnenleithe schwarzenberg erzgebirge erzgebirgskreis sachsen deutschland",
+     "sonnenland am bruckenberg 08134 zwickau gebiet aussere dresdner strasse pohlauer strasse zwickau sachsen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Römerb",
+    "at": [
+     8.857,
+     50.3483
+    ],
+    "zoom": 14,
+    "rank": 3,
+    "got": [
+     "romerberg 60311 frankfurt am main altstadt hessen deutschland",
+     "romerberg frankfurt am main altstadt hessen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Klosterb",
+    "at": [
+     11.8272,
+     52.4805
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "klosterbergegarten schonebecker strasse 39104 magdeburg buckau sachsen anhalt deutschland",
+     "klosterberg 39590 tangermunde tangermunde landkreis stendal sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Lüneburger S",
+    "at": [
+     10.3371,
+     53.1148
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "luneburger strasse 29565 wriedel holthusen i landkreis uelzen niedersachsen deutschland",
+     "luneburger strasse 29574 ebstorf altenebstorf landkreis uelzen niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Warno",
+    "at": [
+     12.0565,
+     53.8331
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "warnow mecklenburg vorpommern deutschland",
+     "warnow landkreis rostock mecklenburg vorpommern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Rose",
+    "at": [
+     10.7341,
+     48.8731
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "rose 53809 ruppichteroth rhein sieg kreis nordrhein westfalen deutschland",
+     "rosenweg 86650 wemding wemding landkreis donau ries bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Bückeber",
+    "at": [
+     9.792,
+     52.1973
+    ],
+    "zoom": 12,
+    "rank": 7,
+    "got": [
+     "buckeberg 31655 stadthagen landkreis schaumburg niedersachsen deutschland",
+     "buckeberg 31683 obernkirchen landkreis schaumburg niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Erle",
+    "at": [
+     9.2023,
+     48.729
+    ],
+    "zoom": 12,
+    "rank": 8,
+    "got": [
+     "erlen 71573 allmersbach im tal allmersbach im tal rems murr kreis baden wurttemberg deutschland",
+     "erlen olbronn durrn olbronn enzkreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Friedho",
+    "at": [
+     12.1647,
+     49.8929
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "friedhof wiesau muhlhof landkreis tirschenreuth bayern deutschland",
+     "friedhof falkenberg hammermuhle landkreis tirschenreuth bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Panoram",
+    "at": [
+     7.4455,
+     50.5121
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "panorama arcadia passage 53173 bonn bad godesberg alt godesberg nordrhein westfalen deutschland",
+     "panoramaweg 56589 niederbreitbach kurtenacker landkreis neuwied rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Mönchstal",
+    "at": [
+     8.9513,
+     48.4356
+    ],
+    "zoom": 16,
+    "rank": 3,
+    "got": [
+     "monchstal gerstetten rublinger hof landkreis heidenheim baden wurttemberg deutschland",
+     "monchstal 89547 gerstetten rublinger hof landkreis heidenheim baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Esche",
+    "at": [
+     8.1646,
+     50.5614
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "eschenburg 35713 lahn dill kreis hessen deutschland",
+     "escherweg 35794 winkels landkreis limburg weilburg hessen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Gretel",
+    "at": [
+     9.0484,
+     50.0499
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "gretel maraldo strasse 63075 offenbach am main burgel hessen deutschland",
+     "gretelgasse 63755 wasserlos wasserlos landkreis aschaffenburg bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Wust",
+    "at": [
+     11.2906,
+     52.6935
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "wust wust fischbeck landkreis stendal sachsen anhalt deutschland",
+     "wustrewe 39624 kalbe milde altmarkkreis salzwedel sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Bahnho",
+    "at": [
+     11.8034,
+     51.5507
+    ],
+    "zoom": 13,
+    "rank": 6,
+    "got": [
+     "bahnhof 06420 konnern lebendorf siedlung salzlandkreis sachsen anhalt deutschland",
+     "bahnhof 06406 bernburg saale peissen salzlandkreis sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Müll",
+    "at": [
+     7.6357,
+     51.6504
+    ],
+    "zoom": 12,
+    "rank": 5,
+    "got": [
+     "mullensiepen 51688 wipperfurth oberbergischer kreis nordrhein westfalen deutschland",
+     "mullingsen soest kreis soest nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Café",
+    "at": [
+     11.3635,
+     49.8563
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "cafe b gewerbepark 1 91350 gremsdorf buch gewerbegebiet gremsdorf landkreis erlangen hochstadt bayern deutschland",
+     "cafe am markt marktplatz 2 91344 waischenfeld pulvermuhle landkreis bayreuth bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Birg",
+    "at": [
+     10.9843,
+     50.094
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "birg 82065 baierbrunn landkreis munchen bayern deutschland",
+     "birgit kaiser lothar strasse 6 96231 bad staffelstein unterzettlitz grunderviertel landkreis lichtenfels bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Eben",
+    "at": [
+     8.6283,
+     50.9045
+    ],
+    "zoom": 15,
+    "rank": 10,
+    "got": [
+     "eben 96224 burgkunstadt landkreis lichtenfels bayern deutschland",
+     "eben 57392 schmallenberg hochsauerlandkreis nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Aussichtstur",
+    "at": [
+     11.6765,
+     53.6914
+    ],
+    "zoom": 12,
+    "rank": 6,
+    "got": [
+     "aussichtsturm zum jasenberg 18276 klein upahl landkreis rostock mecklenburg vorpommern deutschland",
+     "aussichtsturm zum jasenberg 18276 klein upahl landkreis rostock mecklenburg vorpommern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Bahnhofsp",
+    "at": [
+     13.4827,
+     52.729
+    ],
+    "zoom": 14,
+    "rank": 3,
+    "got": [
+     "bahnhofsplatz 16348 wandlitz wandlitz barnim brandenburg deutschland",
+     "bahnhofsplatz 16348 wandlitz wandlitz barnim brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Autoverwertun",
+    "at": [
+     6.9336,
+     51.8202
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "autoverwertung mensing stadtlohn wessendorf kreis borken nordrhein westfalen deutschland",
+     "autoverwertung kara otto hahn strasse 46325 borken gemen kreis borken nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Kindergarten",
+    "at": [
+     11.9293,
+     49.0313
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "kindergarten hochweg 93164 brunn frauenberg landkreis regensburg bayern deutschland",
+     "kindergarten schulstrasse 7 93161 sinzing viehhausen landkreis regensburg bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Alnatura Super",
+    "at": [
+     9.2434,
+     48.7324
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "alnatura super natur markt berliner strasse 2 73728 esslingen am neckar innenstadt beutau landkreis esslingen baden wurttemberg deutschland",
+     "alnatura super natur markt epplestrasse 12 70597 stuttgart degerloch degerloch baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Pale",
+    "at": [
+     10.056,
+     54.371
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "paleg 24890 stolk kreis schleswig flensburg schleswig holstein deutschland",
+     "palenke wrangelstrasse 24105 kiel blucherplatz schleswig holstein deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Rott",
+    "at": [
+     7.6209,
+     51.7476
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "rott landkreis altenkirchen westerwald rheinland pfalz deutschland",
+     "rott 42283 wuppertal gemarkung barmen nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Capit",
+    "at": [
+     11.8498,
+     51.7241
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "capito karl liebknecht strasse 04107 leipzig zentrum sud sachsen deutschland",
+     "capita nachtweide 82 39124 magdeburg neue neustadt sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Rathaus H",
+    "at": [
+     13.7359,
+     48.8333
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "rathaus hinterschmiding dorfplatz 23 94146 hinterschmiding hinterschmiding freyung grafenau bayern deutschland",
+     "rathaus haidmuhle dreisesselstrasse 12 94145 haidmuhle theresienreut freyung grafenau bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Kleintierpraxis",
+    "at": [
+     9.0363,
+     50.781
+    ],
+    "zoom": 12,
+    "rank": 6,
+    "got": [
+     "kleintierpraxis kolner strasse 57635 weyerbusch irlen landkreis altenkirchen westerwald rheinland pfalz deutschland",
+     "kleintierpraxis alexandrinenstrasse 1 99894 friedrichroda reinhardsbrunn landkreis gotha thuringen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "Celer Straße Gifhorn",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 4,
+    "got": [
+     "gifhorner strasse 38551 ribbesbuttel ausbuttel ausbutteler siedlung landkreis gifhorn niedersachsen deutschland",
+     "gifhorner strasse 38536 meinersen meinersen landkreis gifhorn niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Klappeer Gemeinde Föritztal",
+    "at": [
+     11.1299,
+     50.3445
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "gemeinde foritztal 96524 landkreis sonneberg thuringen deutschland",
+     "gemeindeverwaltung foritztal aussenstelle judenbach bellershohe 1 96524 foritztal judenbach landkreis sonneberg thuringen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "Waldsraße Berlin",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 6,
+    "rank": 0,
+    "got": [
+     "stettiner bahn schonower waldstrasse 16303 schwedt schonow uckermark brandenburg deutschland",
+     "berliner wasserbetriebe rohrnetzbetriebsstelle pankow hausanschluss serviceteam waldstrasse 60 61 13156 berlin niederschonhausen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Wustrrewe Kalbe (Milde)",
+    "at": [
+     11.2847,
+     52.6275
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "kalbe milde 39624 altmarkkreis salzwedel sachsen anhalt deutschland",
+     "wustrewe 39624 kalbe milde altmarkkreis salzwedel sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "In der Nießddonk Düsseldorf",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "dusseldorf hamm in der buhlack 40221 dusseldorf hamm nordrhein westfalen deutschland",
+     "in der niessdonk 40472 dusseldorf lichtenbroich nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "Lrenzo Asperg",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "Ostseesparkassse Rostock",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 7,
+    "got": [
+     "ostseesparkasse rostock am vogenteich 23 18057 rostock kropeliner tor vorstadt mecklenburg vorpommern deutschland",
+     "ostseesparkasse rostock ospa grubenstrasse 18055 rostock stadtmitte petriviertel mecklenburg vorpommern deutschland"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "Rosa Egler Berlin",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 0,
+    "got": [
+     "volksbuhne am rosa luxemburg platz linienstrasse 227 10178 berlin mitte scheunenviertel deutschland",
+     "rosa luxemburg platz rosa luxemburg strasse 10178 berlin mitte scheunenviertel deutschland"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "far",
+    "cc": null,
+    "q": "Hauptstrasse Wiesengrund",
+    "at": [
+     72.878,
+     19.076
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "wiesengrund hauptstrasse 38557 osloss landkreis gifhorn niedersachsen deutschland",
+     "pension am wiesengrund untere hauptstrasse 146 09228 chemnitz wittgensdorf sachsen deutschland"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": null,
+    "q": "Wilhelmstrasse Berlin",
+    "at": [
+     13.2091,
+     52.5337
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "wilhelmstrasse 10117 berlin mitte friedrich wilhelm stadt deutschland",
+     "wilhelmstrasse 10117 berlin mitte friedrich wilhelm stadt deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     9.6589,
+     53.748
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "supermarkt dannenbutteler weg 38524 westerbeck westerbeck landkreis gifhorn niedersachsen deutschland",
+     "supermarkt vierlindenweg 30625 hannover zoo zooviertel region hannover niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     9.3792,
+     52.1031
+    ],
+    "zoom": 16,
+    "rank": 3,
+    "got": [
+     "schule afferde hannoversche strasse 31789 hameln afferde landkreis hameln pyrmont niedersachsen deutschland",
+     "schule afferde breslauer strasse 31789 hameln afferde landkreis hameln pyrmont niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     8.448,
+     50.2802
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "hotel restaurant haus freund am wiesensteg 2 61389 schmitten im taunus schmitten im taunus hochtaunuskreis hessen deutschland",
+     "hotel restaurant haus freund am wiesensteg 2 61389 schmitten im taunus schmitten im taunus hochtaunuskreis hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     11.691,
+     48.1355
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "restaurant zentrallandstrasse 49 81379 munchen thalkirchen maria einsiedel bayern deutschland",
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing berliner viertel bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     7.2923,
+     52.57
+    ],
+    "zoom": 14,
+    "rank": 9,
+    "got": [
+     "restaurant la cucina am kirchberg 49716 bokeloh landkreis emsland niedersachsen deutschland",
+     "restaurant gartencafe helming kirchstrasse 6 48480 lunne landkreis emsland niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     7.1551,
+     50.54
+    ],
+    "zoom": 15,
+    "rank": 3,
+    "got": [
+     "friseur oelinghovener strasse 15 53639 konigswinter stieldorf oelinghoven rhein sieg kreis nordrhein westfalen deutschland",
+     "friseur romerstrasse 118 53117 bonn stadtbezirk bonn bonn castell nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     7.0329,
+     51.0216
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "restaurant parallelweg 1 50769 koln roggendorf thenhoven nordrhein westfalen deutschland",
+     "restaurant nana hemmelrather weg 211 51377 leverkusen manfort nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     10.6596,
+     48.4723
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "schule raiffeisenstrasse 89407 dillingen an der donau kicklingen landkreis dillingen an der donau bayern deutschland",
+     "schule fuggerstrasse 89353 glott landkreis dillingen an der donau bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     9.6972,
+     50.5376
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "bank mainstreet99 36304 lingelbach vogelsbergkreis hessen deutschland",
+     "bank hauptstrasse 63584 breitenborn main kinzig kreis hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     10.1332,
+     54.3369
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "friseur hasenredder 89 24620 bonebuttel bonebuttel siedlung kreis plon schleswig holstein deutschland",
+     "friseur laila schauenburgerstrasse 24105 kiel brunswik schleswig holstein deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     8.9643,
+     52.4449
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "restaurant athen hammer kirchweg 26 31600 uchte uchte landkreis nienburg weser niedersachsen deutschland",
+     "restaurant am burgerwald kirchstrasse 7 31600 uchte uchte landkreis nienburg weser niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     9.1766,
+     51.7229
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "supermarkt denkzeichenweg 13597 berlin westend ruhleben deutschland",
+     "supermarkt obertorstrasse 73728 esslingen am neckar innenstadt landkreis esslingen baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     9.7756,
+     49.7133
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "tankstelle wittigostrasse 97957 wittighausen unterwittighausen main tauber kreis baden wurttemberg deutschland",
+     "tankstelle bellenberg landkreis neu ulm bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     11.705,
+     49.5044
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant regensburger strasse 60 93326 abensberg landkreis kelheim bayern deutschland",
+     "restaurant do mathildenstrasse 29 90489 nurnberg weiterer innenstadtgurtel west nord ost veilhof bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     8.2108,
+     53.251
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "friseur deichstrasse 188 27804 berne motzen landkreis wesermarsch niedersachsen deutschland",
+     "friseur heidkamp 3 28790 schwanewede langenberg landkreis osterholz niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     11.0119,
+     49.5975
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "restaurant do mathildenstrasse 29 90489 nurnberg weiterer innenstadtgurtel west nord ost veilhof bayern deutschland",
+     "restaurant persia drausnickstrasse 94 91052 erlangen buckenhofer siedlung erlangen bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     8.8255,
+     48.8186
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "tankstelle pforzheimer strasse 75180 pforzheim buchenbronn baden wurttemberg deutschland",
+     "tankstelle hindenburgstrasse 75217 birkenfeld grafenhausen enzkreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     8.6825,
+     53.1625
+    ],
+    "zoom": 15,
+    "rank": 4,
+    "got": [
+     "friseur deichstrasse 188 27804 berne motzen landkreis wesermarsch niedersachsen deutschland",
+     "friseur heidkamp 3 28790 schwanewede langenberg landkreis osterholz niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Apotheke",
+    "at": [
+     12.2808,
+     53.4469
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "apotheke berliner strasse 17279 lychen uckermark brandenburg deutschland",
+     "apotheke am grunzug 12 15366 hoppegarten honow markisch oderland brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     8.6064,
+     53.1854
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "supermarkt denkzeichenweg 13597 berlin westend ruhleben deutschland",
+     "supermarkt obertorstrasse 73728 esslingen am neckar innenstadt landkreis esslingen baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Spielplatz",
+    "at": [
+     11.7178,
+     48.397
+    ],
+    "zoom": 13,
+    "rank": 5,
+    "got": [
+     "spielplatz von reuental strasse 85376 neufahrn bei freising hetzenhausen landkreis freising bayern deutschland",
+     "spielplatz am pfannenstiel 85296 rohrbach an der ilm furholzen landkreis pfaffenhofen an der ilm bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     10.0047,
+     48.36
+    ],
+    "zoom": 14,
+    "rank": 4,
+    "got": [
+     "tankstelle bellenberg landkreis neu ulm bayern deutschland",
+     "tankstelle berkheimer strasse 88416 erlenmoos edenbachen landkreis biberach baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     6.9461,
+     51.5236
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "tankstelle bruggemannsweg 46236 bottrop stadtmitte nordrhein westfalen deutschland",
+     "tankstelle strasse f 46147 oberhausen sterkrade oq werk ruhrchemie nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bäckerei",
+    "at": [
+     10.0013,
+     50.268
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "backerei sinntalstrasse 97792 riedenberg riedenberg landkreis bad kissingen bayern deutschland",
+     "backerei laudensack von henneberg strasse 2 97708 bad bocklet aschach landkreis bad kissingen bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bäckerei",
+    "at": [
+     12.8771,
+     49.0901
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "backerei pocherstrasse 94566 sankt oswald riedlhutte hochfeld freyung grafenau bayern deutschland",
+     "backerei achatz wettzell 6 93444 bad kotzting landkreis cham bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     6.0481,
+     50.7665
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "restaurant 47 freunder landstrasse 52c 52078 aachen brand freund stadteregion aachen nordrhein westfalen deutschland",
+     "restaurant zur goldenen pfanne am klinikum kullenhofstrasse 12 52074 aachen laurensberg gut kullen stadteregion aachen nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     14.4183,
+     51.7161
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "friseur karl marx strasse 15890 eisenhuttenstadt oder spree brandenburg deutschland",
+     "friseur stephan nitsche grenzstrasse 17 03051 cottbus gallinchen brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     9.136,
+     48.8324
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "restaurant solitude 70197 stuttgart stuttgart west solitude baden wurttemberg deutschland",
+     "restaurant 2 hauptstrasse 32 74321 bietigheim bissingen bietigheim lug landkreis ludwigsburg baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     10.2604,
+     47.5163
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "restaurant stuben bergstrasse 87545 burgberg im allgau erzflosse landkreis oberallgau bayern deutschland",
+     "restaurant stuben burgberg bergstrasse 2 87545 burgberg i allgau erzflosse landkreis oberallgau bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     6.855,
+     49.8349
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "restaurant moselweinstrasse 54472 brauneberg filzen bernkastel wittlich rheinland pfalz deutschland",
+     "restaurant oktavie allee 4 66687 wadern dagstuhl landkreis merzig wadern saarland deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bäckerei",
+    "at": [
+     9.8775,
+     53.4736
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "backerei lohbrugger landstrasse 21031 hamburg bergedorf lohbrugge nord deutschland",
+     "backerei kamps striepenweg 21147 hamburg hausbruch neuwiedenthal deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Apotheke",
+    "at": [
+     9.7597,
+     49.6027
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "apotheke miltenberger strasse 63927 burgstadt landkreis miltenberg bayern deutschland",
+     "apotheke alexander wiegand strasse 63911 klingenberg am main trennfurt landkreis miltenberg bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     10.2752,
+     47.5746
+    ],
+    "zoom": 16,
+    "rank": 4,
+    "got": [
+     "restaurant legoland allee 89312 gunzburg deffingen landkreis gunzburg bayern deutschland",
+     "restaurant 65207 wiesbaden medenbach hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     8.7092,
+     50.153
+    ],
+    "zoom": 13,
+    "rank": 6,
+    "got": [
+     "restaurant lessingstrasse 63512 hainstadt landkreis offenbach hessen deutschland",
+     "restaurant 65207 wiesbaden medenbach hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     12.6349,
+     51.3649
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant kreta wurzen strasse des friedens 36a 04808 wurzen altstadt kleegasse landkreis leipzig sachsen deutschland",
+     "restaurant la piazze markt 6 04808 wurzen altstadt steinhof landkreis leipzig sachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     8.3751,
+     50.1391
+    ],
+    "zoom": 13,
+    "rank": 6,
+    "got": [
+     "restaurant 65207 wiesbaden medenbach hessen deutschland",
+     "restaurant monchhofstrasse 5 65795 hattersheim am main main taunus kreis hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     11.6419,
+     52.1445
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "bank 38531 rotgesbuttel landkreis gifhorn niedersachsen deutschland",
+     "bank magdeburger weg 38667 harz lk goslar landkreis goslar niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Apotheke",
+    "at": [
+     12.3584,
+     51.3542
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "apotheken museum thomaskirchhof 12 04109 leipzig zentrum sachsen deutschland",
+     "apotheke humanitas coppistrasse 42 04157 leipzig gohlis mitte kleisthof sachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     11.2291,
+     47.6632
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "hotel alpenblick ohlstadt ohlstadt landkreis garmisch partenkirchen bayern deutschland",
+     "hotel angerbrau untermarkt 44 82418 murnau am staffelsee hechendorf landkreis garmisch partenkirchen bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     8.9251,
+     50.3364
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "hotel restaurant cafe schloss ysenburg parkstrasse 20 61197 florstadt staden wetteraukreis hessen deutschland",
+     "hotel restaurant cafe schloss ysenburg parkstrasse 20 61197 florstadt staden wetteraukreis hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     7.9786,
+     50.9649
+    ],
+    "zoom": 14,
+    "rank": 10,
+    "got": [
+     "schule in der au 1 51597 morsbach oberholpe holpe oberbergischer kreis nordrhein westfalen deutschland",
+     "schule zur dorfmitte 57392 schmallenberg gleidorf hochsauerlandkreis nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     6.8311,
+     49.2367
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant achilles alleestrasse 49 66126 saarbrucken altenkessel regionalverband saarbrucken saarland deutschland",
+     "restaurant muhlenthal bachtalstrasse 214a 66773 schwalbach elm landkreis saarlouis saarland deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     7.2612,
+     49.3035
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "restaurant oktavie allee 4 66687 wadern dagstuhl landkreis merzig wadern saarland deutschland",
+     "restaurant 65207 wiesbaden medenbach hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     11.0118,
+     49.3326
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "friseur 01814 bad schandau sachsische schweiz osterzgebirge sachsen deutschland",
+     "friseur und mehr am falbenholzweg 91126 penzendorf rossleinsmuhle gewerbegebiet falbenholz schwabach bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     11.9249,
+     48.2991
+    ],
+    "zoom": 16,
+    "rank": 7,
+    "got": [
+     "schule tagebaurandstrasse 03116 drebkau drjowk jehserig jazorki spree neisse sprjewja nysa brandenburg deutschland",
+     "schule 56593 obersteinebach landkreis altenkirchen westerwald rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     9.9942,
+     54.409
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "bank 52134 herzogenrath stadteregion aachen nordrhein westfalen deutschland",
+     "bank 55276 dienheim mainz bingen rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     7.9667,
+     51.3873
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "restaurant 65207 wiesbaden medenbach hessen deutschland",
+     "restaurant lessingstrasse 63512 hainstadt landkreis offenbach hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     10.3422,
+     53.4523
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "tankstelle ahrenloher strasse 25436 tornesch esingen kreis pinneberg schleswig holstein deutschland",
+     "tankstelle an der wiek 23730 neustadt ostholstein schleswig holstein deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     10.0695,
+     48.4126
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "schule thalfinger strasse 89233 neu ulm burlafingen landkreis neu ulm bayern deutschland",
+     "schule klassenhartweg 89278 nersingen glassenhart strass landkreis neu ulm bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Apotheke",
+    "at": [
+     13.3772,
+     52.4519
+    ],
+    "zoom": 13,
+    "rank": 6,
+    "got": [
+     "apotheke am grunzug 12 15366 hoppegarten honow markisch oderland brandenburg deutschland",
+     "apotheke brandenburgische strasse 90 15566 schoneiche bei berlin kleinschonebeck oder spree brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     11.8555,
+     48.2055
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "supermarkt obertorstrasse 73728 esslingen am neckar innenstadt landkreis esslingen baden wurttemberg deutschland",
+     "supermarkt denkzeichenweg 13597 berlin westend ruhleben deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     8.2207,
+     53.145
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "restaurant ziegelei 26409 wittmund ardorf heglitz landkreis wittmund niedersachsen deutschland",
+     "restaurant hullmann sandbergstrasse 2 26180 rastede wahnbek landkreis ammerland niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     9.7965,
+     53.7753
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "friseur berner chaussee 32a 22175 hamburg bramfeld deutschland",
+     "friseur hasenredder 89 24620 bonebuttel bonebuttel siedlung kreis plon schleswig holstein deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     8.8682,
+     52.9743
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "friseur sankt jurgen strasse 1 28205 bremen ostliche vorstadt fesenfeld freie hansestadt bremen deutschland",
+     "friseur deichstrasse 188 27804 berne motzen landkreis wesermarsch niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     9.2676,
+     51.1319
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "friseur 01814 bad schandau sachsische schweiz osterzgebirge sachsen deutschland",
+     "friseur hummerbrucher strasse 8 32699 extertal bosingfeld kreis lippe nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Apotheke",
+    "at": [
+     12.105,
+     54.0908
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "apotheke 24 st petersburger strasse 18b 18107 rostock lutten klein mecklenburg vorpommern deutschland",
+     "apotheke der universitatsmedizin rostock ernst heydemann strasse 7 18057 rostock hansaviertel sportforum mecklenburg vorpommern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     11.8542,
+     48.2038
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "friseur christopher strasse 2 83558 maitenbeth fecklweg landkreis muhldorf am inn bayern deutschland",
+     "friseur m7 schwanseestrasse 71a 81549 munchen fasangarten stadelheim bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     11.3433,
+     50.9793
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "bank 52134 herzogenrath stadteregion aachen nordrhein westfalen deutschland",
+     "bank 55276 dienheim mainz bingen rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bäckerei",
+    "at": [
+     10.4166,
+     52.3611
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "backerei lehrter strasse 3 31275 lehrte immensen region hannover niedersachsen deutschland",
+     "backerei meyer hafenstrasse 10 38179 schwulper walle landkreis gifhorn niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     10.3202,
+     49.1564
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "restaurant hofwiesen 73667 kaisersbach gmeinweiler kaisersbach rems murr kreis baden wurttemberg deutschland",
+     "restaurant dionysos untere torstrasse 17 91555 feuchtwangen sommerau landkreis ansbach bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     8.8406,
+     49.9639
+    ],
+    "zoom": 13,
+    "rank": 6,
+    "got": [
+     "restaurant lessingstrasse 63512 hainstadt landkreis offenbach hessen deutschland",
+     "restaurant schnampelweg 64287 darmstadt darmstadt ost an den lichtwiesen hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     12.82,
+     52.2778
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant distelweg 14469 potsdam nauener vorstadt bergauf e v brandenburg deutschland",
+     "restaurant distelweg 14469 potsdam nauener vorstadt bergauf e v brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     13.0771,
+     48.5767
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant am predigtstuhl 94379 sankt englmar markbuchen landkreis straubing bogen bayern deutschland",
+     "restaurant delphi biergarten furtgasse 94474 vilshofen an der donau schmalhof landkreis passau bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     10.2515,
+     48.7016
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "schule georg elser weg 89520 heidenheim an der brenz schnaitheim landkreis heidenheim baden wurttemberg deutschland",
+     "schule turnstrasse 89561 dischingen dischingen landkreis heidenheim baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     11.4856,
+     48.1346
+    ],
+    "zoom": 15,
+    "rank": 5,
+    "got": [
+     "bank 52134 herzogenrath stadteregion aachen nordrhein westfalen deutschland",
+     "bank 55276 dienheim mainz bingen rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     9.1595,
+     48.7628
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "restaurant solitude 70197 stuttgart stuttgart west solitude baden wurttemberg deutschland",
+     "restaurant zur weinsteige hohenheimer strasse 30 70184 stuttgart stuttgart mitte dobel baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     11.1058,
+     49.6193
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "restaurant do mathildenstrasse 29 90489 nurnberg weiterer innenstadtgurtel west nord ost veilhof bayern deutschland",
+     "restaurant johanns auf schloss atzelsberg atzelsberg 1 91080 marloffstein atzelsberg landkreis erlangen hochstadt bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     8.4925,
+     51.9952
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "friseur reelser strasse 32547 bad oeynhausen bad oeynhausen kreis minden lubbecke nordrhein westfalen deutschland",
+     "friseur rontgenstrasse 32545 bad oeynhausen bad oeynhausen kreis minden lubbecke nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     13.6581,
+     52.2942
+    ],
+    "zoom": 14,
+    "rank": 10,
+    "got": [
+     "schule schulstrasse 15713 konigs wusterhausen wernsdorf dahme spreewald brandenburg deutschland",
+     "schule goethestrasse 15741 bestensee die wustrocken dahme spreewald brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     7.3338,
+     52.5271
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "restaurant gartencafe helming kirchstrasse 6 48480 lunne landkreis emsland niedersachsen deutschland",
+     "restaurant la cucina am kirchberg 49716 bokeloh landkreis emsland niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     8.4369,
+     48.808
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "restaurant solitude 70197 stuttgart stuttgart west solitude baden wurttemberg deutschland",
+     "restaurant entrance 76597 loffenau landkreis rastatt baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     7.0674,
+     51.2021
+    ],
+    "zoom": 14,
+    "rank": 3,
+    "got": [
+     "schule schusterstrasse 42105 wuppertal elberfeld olberg nordrhein westfalen deutschland",
+     "schule kreuzstrasse solingen mitte nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     11.6583,
+     52.1508
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "supermarkt denkzeichenweg 13597 berlin westend ruhleben deutschland",
+     "supermarkt obertorstrasse 73728 esslingen am neckar innenstadt landkreis esslingen baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     11.5879,
+     48.1863
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "schule friedhofsweg 85757 karlsfeld rothschwaige landkreis dachau bayern deutschland",
+     "schule an der hirschbergstrasse hirschbergstrasse 80634 munchen neuhausen postversuchssiedlung bayern deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     8.529,
+     51.9906
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "friseur 28 mindener strasse 7 32049 herford herford stiftberg kreis herford nordrhein westfalen deutschland",
+     "friseur salon hannelore ohm eggeweg 2 33617 bielefeld gadderbaum nordrhein westfalen deutschland"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3430 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 6789,
+    "top1": 5670,
+    "top3": 6068,
+    "mrr": 0.8671
+   },
+   "groups": {
+    "address": {
+     "n": 600,
+     "top1": 477,
+     "top3": 485,
+     "mrr": 0.8033
+    },
+    "street": {
+     "n": 600,
+     "top1": 538,
+     "top3": 567,
+     "mrr": 0.9222
+    },
+    "street on map": {
+     "n": 600,
+     "top1": 542,
+     "top3": 577,
+     "mrr": 0.9326
+    },
+    "object": {
+     "n": 600,
+     "top1": 545,
+     "top3": 568,
+     "mrr": 0.9291
+    },
+    "object on map": {
+     "n": 600,
+     "top1": 541,
+     "top3": 574,
+     "mrr": 0.9321
+    },
+    "place": {
+     "n": 495,
+     "top1": 443,
+     "top3": 486,
+     "mrr": 0.9376
+    },
+    "half typed": {
+     "n": 1186,
+     "top1": 892,
+     "top3": 1008,
+     "mrr": 0.8081
+    },
+    "typo": {
+     "n": 997,
+     "top1": 881,
+     "top3": 919,
+     "mrr": 0.9036
+    },
+    "without accents": {
+     "n": 600,
+     "top1": 566,
+     "top3": 583,
+     "mrr": 0.9565
+    },
+    "kind on map": {
+     "n": 260,
+     "top1": 108,
+     "top3": 139,
+     "mrr": 0.4834
+    },
+    "latin letters": {
+     "n": 251,
+     "top1": 137,
+     "top3": 162,
+     "mrr": 0.6059
+    }
+   },
+   "views": {
+    "near": {
+     "n": 2569,
+     "top1": 2283,
+     "top3": 2384,
+     "mrr": 0.91
+    },
+    "country": {
+     "n": 875,
+     "top1": 761,
+     "top3": 807,
+     "mrr": 0.8965
+    },
+    "far": {
+     "n": 699,
+     "top1": 543,
+     "top3": 579,
+     "mrr": 0.8032
+    },
+    "map": {
+     "n": 2646,
+     "top1": 2083,
+     "top3": 2298,
+     "mrr": 0.8325
+    }
+   },
+   "sets": {
+    "at-drawn-45-view": {
+     "n": 1298,
+     "top1": 1130,
+     "top3": 1184,
+     "mrr": 0.8933
+    },
+    "de-drawn-45-view": {
+     "n": 1299,
+     "top1": 1116,
+     "top3": 1191,
+     "mrr": 0.891
+    },
+    "gr-drawn-45-view": {
+     "n": 1301,
+     "top1": 1118,
+     "top3": 1201,
+     "mrr": 0.8956
+    },
+    "mixed-drawn-45-view": {
+     "n": 1776,
+     "top1": 1492,
+     "top3": 1603,
+     "mrr": 0.8724
+    },
+    "jp-drawn-46-view": {
+     "n": 1115,
+     "top1": 814,
+     "top3": 889,
+     "mrr": 0.767
+    }
+   },
+   "countries": {
+    "us": {
+     "n": 125,
+     "top1": 96,
+     "top3": 106,
+     "mrr": 0.8119
+    },
+    "gb": {
+     "n": 116,
+     "top1": 94,
+     "top3": 105,
+     "mrr": 0.867
+    },
+    "fr": {
+     "n": 105,
+     "top1": 89,
+     "top3": 94,
+     "mrr": 0.8698
+    },
+    "it": {
+     "n": 106,
+     "top1": 90,
+     "top3": 98,
+     "mrr": 0.8836
+    },
+    "es": {
+     "n": 108,
+     "top1": 95,
+     "top3": 100,
+     "mrr": 0.9023
+    },
+    "jp": {
+     "n": 109,
+     "top1": 87,
+     "top3": 93,
+     "mrr": 0.8328
+    },
+    "pl": {
+     "n": 109,
+     "top1": 92,
+     "top3": 100,
+     "mrr": 0.8834
+    },
+    "nl": {
+     "n": 108,
+     "top1": 100,
+     "top3": 104,
+     "mrr": 0.9429
+    },
+    "se": {
+     "n": 108,
+     "top1": 97,
+     "top3": 104,
+     "mrr": 0.9275
+    },
+    "cz": {
+     "n": 108,
+     "top1": 99,
+     "top3": 102,
+     "mrr": 0.9313
+    },
+    "ch": {
+     "n": 117,
+     "top1": 101,
+     "top3": 106,
+     "mrr": 0.8856
+    },
+    "br": {
+     "n": 106,
+     "top1": 88,
+     "top3": 94,
+     "mrr": 0.8623
+    },
+    "mx": {
+     "n": 110,
+     "top1": 89,
+     "top3": 97,
+     "mrr": 0.8452
+    },
+    "au": {
+     "n": 119,
+     "top1": 98,
+     "top3": 103,
+     "mrr": 0.8477
+    },
+    "in": {
+     "n": 116,
+     "top1": 92,
+     "top3": 101,
+     "mrr": 0.8276
+    },
+    "za": {
+     "n": 106,
+     "top1": 85,
+     "top3": 96,
+     "mrr": 0.852
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 2.3193989763967693,
+    "p95": 9.813452023081481,
+    "p99": 14.925055031199008
+   },
+   "warm": {
+    "p50": NaN,
+    "p95": NaN,
+    "p99": NaN
+   },
+   "keystrokes": {
+    "n": 32224,
+    "p50": 2.023903012741357,
+    "p95": 8.00882198382169,
+    "p99": 12.434609001502395,
+    "max": 35.758520010858774
+   },
+   "typed_until_found": {
+    "found": 1602,
+    "of": 1761,
+    "median_share": 0.385
+   },
+   "shards_per_keystroke": {
+    "mean": 5.37,
+    "p95": 9,
+    "max": 10
+   }
+  },
+  "under_load": [],
+  "memory_mb": {
+   "VmHWM": 7177.3,
+   "VmRSS": 7177.3,
+   "RssAnon": 5.0,
+   "RssFile": 7172.3,
+   "majflt": 0
+  },
+  "answer_bytes": 3272,
+  "misses": [
+   {
+    "g": "address",
+    "view": "near",
+    "cc": null,
+    "q": "Radlberger Hauptstraße 211, Unterradlberg",
+    "at": [
+     15.6666,
+     48.2388
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "unterradlberg kleinfeldgasse radlberger hauptstrasse 3105 st polten katastralgemeinde unterradlberg niederosterreich osterreich",
+     "radlberger hauptstrasse 211 3105 st polten st polten osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Barbarasiedlung 117, Turracher Höhe",
+    "at": [
+     -99.133,
+     19.433
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "turracher waldhaus barbarasiedlung 199 8864 turracher hohe katastralgemeinde predlitz bezirk murau steiermark osterreich",
+     "turracher hohe 8864 reichenau feldkirchen karnten osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Pruggererberg 66, Michaelerberg-Pruggern",
+    "at": [
+     151.209,
+     -33.869
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "michaelerberg pruggern 8965 bezirk liezen steiermark osterreich",
+     "pruggern 8965 michaelerberg pruggern bezirk liezen steiermark osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "August Novy-Straße 18, St. Pölten",
+    "at": [
+     -87.63,
+     41.878
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Spitzzicken 85, Rotenturm an der Pinka",
+    "at": [
+     3.379,
+     6.524
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "spitzzicken hrvatski cikljin 7501 rotenturm an der pinka bezirk oberwart burgenland osterreich",
+     "katastralgemeinde spitzzicken rotenturm an der pinka bezirk oberwart burgenland osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Erlenweg 7, Eugendorf",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": [
+     "kinder und jugendtreff hasenleiser erlenweg 5 69126 heidelberg kirchheim baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "near",
+    "cc": null,
+    "q": "Lödersdorf II 33, Riegersburg",
+    "at": [
+     15.9199,
+     46.9696
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "lodersdorf ii 33 8334 riegersburg osterreich",
+     "lodersdorf ii 33 8333 riegersburg osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": null,
+    "q": "Karlsdorf 8, Lieserbrücke",
+    "at": [
+     13.3288,
+     47.6071
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Zur Leithamühle 3, Neudörfl",
+    "at": [
+     23.728,
+     37.984
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Artolz 17, Pfaffenschlag bei Waidhofen a.d.Thaya",
+    "at": [
+     3.379,
+     6.524
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Gerstberg 3, Strengberg",
+    "at": [
+     -3.704,
+     40.417
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": [
+     "gerstberg 3314 strengberg bezirk amstetten niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "far",
+    "cc": null,
+    "q": "Passauer Straße, Kirchberg am Wagram",
+    "at": [
+     -46.633,
+     -23.551
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": null,
+    "q": "Südsteirische Grenz Straße, Straß in Steiermark",
+    "at": [
+     14.917,
+     46.8243
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "sudsteirische grenz strasse 8472 strass in steiermark katastralgemeinde untervogau bezirk leibnitz steiermark osterreich",
+     "sudsteirische grenzstrasse neu sudsteirische grenz strasse 8472 strass in steiermark katastralgemeinde untervogau bezirk leibnitz steiermark osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": null,
+    "q": "Zementwerkstraße, Bludenz",
+    "at": [
+     9.6154,
+     46.98
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": null,
+    "q": "Pyhrn Autobahn, Wald am Schoberpaß",
+    "at": [
+     14.7509,
+     47.4365
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "pyhrn autobahn 8781 wald am schoberpass katastralgemeinde wald bezirk leoben steiermark osterreich",
+     "ust wald am schoberpass 2 pyhrn autobahn 8782 gaishorn am see katastralgemeinde furth bezirk liezen steiermark osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "far",
+    "cc": null,
+    "q": "Am Limberg, Krems an der Donau",
+    "at": [
+     -74.006,
+     40.713
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "am steindl 3500 krems an der donau katastralgemeinde krems niederosterreich osterreich",
+     "am turnerberg 3500 krems an der donau katastralgemeinde krems niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "far",
+    "cc": null,
+    "q": "Leobengraben, Krems in Kärnten",
+    "at": [
+     21.012,
+     52.23
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "leobengraben 9861 krems in karnten bezirk spittal an der drau karnten osterreich"
+    ]
+   },
+   {
+    "g": "street",
+    "view": "near",
+    "cc": null,
+    "q": "Pühretstraße, Kematen am Innbach",
+    "at": [
+     13.4449,
+     48.3583
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": [
+     "kematen am innbach 4633 bezirk grieskirchen oberosterreich osterreich",
+     "blumenweg 4633 kematen innbach kematen am innbach osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bergerweg",
+    "at": [
+     15.7219,
+     47.4005
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "bergerweg 8192 strallegg katastralgemeinde strallegg bezirk weiz steiermark osterreich",
+     "bergerweg 8190 birkfeld katastralgemeinde birkfeld bezirk weiz steiermark osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Rauth",
+    "at": [
+     10.709,
+     47.3997
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "rauth 6622 berwang katastralgemeinde rinnen bezirk reutte tirol osterreich",
+     "rauth 6672 nesselwangle bezirk reutte tirol osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Radlpass Straße",
+    "at": [
+     15.2506,
+     46.8992
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "radlpass strasse 8511 stainz katastralgemeinde rossegg bezirk deutschlandsberg steiermark osterreich",
+     "radlpass strasse 8510 stainz katastralgemeinde pichling bezirk deutschlandsberg steiermark osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Leipziger Straße",
+    "at": [
+     16.5577,
+     48.3034
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "leipziger strasse 10117 berlin mitte deutschland",
+     "leipziger strasse 39112 magdeburg sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Koglerweg",
+    "at": [
+     14.2224,
+     47.2234
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "koglerweg 8832 oberwolz katastralgemeinde winklern bezirk murau steiermark osterreich",
+     "koglerweg 8831 oberwolz katastralgemeinde schonberg bezirk murau steiermark osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Meisenweg",
+    "at": [
+     14.0876,
+     48.1609
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "meisenweg 4614 marchtrenk osterreich",
+     "meisenweg 4600 thalheim b wels thalheim bei wels osterreich"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hauptstraße",
+    "at": [
+     16.2654,
+     48.6658
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "hauptstrasse 12159 berlin friedenau deutschland",
+     "hauptstrasse 10827 berlin schoneberg deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Tabak trafik Wien",
+    "at": [
+     16.983,
+     48.1989
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "tabak trafik gartenheimstrasse 47 1220 wien donaustadt osterreich",
+     "tabak trafik pirquetgasse 5a 1220 wien donaustadt osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": null,
+    "q": "Maria grüßt den Wanderer Neustift im Stubaital",
+    "at": [
+     55.271,
+     25.205
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": null,
+    "q": "Wildauer's Edelbrände Aschau im Zillertal",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": null,
+    "q": "Kapelle in Boden Sankt Leonhard im Pitztal",
+    "at": [
+     151.209,
+     -33.869
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Städtischer Kindergarten Wien",
+    "at": [
+     16.4358,
+     48.2226
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "stadtischer kindergarten weissauweg 5 1220 wien donaustadt osterreich",
+     "stadtischer kindergarten engerthstrasse 152a 1020 wien leopoldstadt osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": null,
+    "q": "Klosterbauer Maria Enzersdorf",
+    "at": [
+     55.271,
+     25.205
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "maria enzersdorf 2344 bezirk modling niederosterreich osterreich",
+     "katastralgemeinde maria enzersdorf 2344 maria enzersdorf bezirk modling niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "country",
+    "cc": null,
+    "q": "Bonita Wien",
+    "at": [
+     13.3288,
+     47.6071
+    ],
+    "zoom": 9,
+    "rank": 3,
+    "got": [
+     "bonita albert schweitzer gasse 4 1140 wien penzing osterreich",
+     "bonita breitenfurter strasse 372 5 1230 wien liesing osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Steffisalp-Express Warth",
+    "at": [
+     10.1292,
+     47.2494
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "steffisalp express dorfrundweg 6767 warth teschenberg bezirk bregenz vorarlberg osterreich",
+     "steffisalp express bregenzerwaldstrasse 6767 warth bildegg bezirk bregenz vorarlberg osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Friedhofskapelle Krems an der Donau",
+    "at": [
+     15.5033,
+     48.489
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "friedhofskapelle stein an der donau hans plockinger strasse 3500 krems an der donau katastralgemeinde stein niederosterreich osterreich",
+     "friedhofskapelle sigleithenstrasse 3500 krems an der donau katastralgemeinde krems niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": null,
+    "q": "Florian Morawith Kreuz Sigleß",
+    "at": [
+     -58.382,
+     -34.604
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Dunkin'",
+    "at": [
+     11.2229,
+     47.2868
+    ],
+    "zoom": 12,
+    "rank": 5,
+    "got": [
+     "dunkin 06199 windsor locks bull run corner capitol planning region connecticut united states",
+     "dunkin 21742 hagerstown washington md united states"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Miranda",
+    "at": [
+     16.3294,
+     48.1959
+    ],
+    "zoom": 15,
+    "rank": 4,
+    "got": [
+     "miranda isernia molise italia",
+     "miranda 191520 norte cauca colombia"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Volksschule",
+    "at": [
+     16.28,
+     47.7574
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "volksschule wiener neustadter strasse 74 2821 lanzenkirchen katastralgemeinde frohsdorf bezirk wiener neustadt niederosterreich osterreich",
+     "volksschule schulgasse 8 2821 lanzenkirchen katastralgemeinde lanzenkirchen bezirk wiener neustadt niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Knappenhaus",
+    "at": [
+     12.4893,
+     47.2397
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "knappenhaus oberfelben 5730 mittersill feldstein bezirk zell am see salzburg osterreich",
+     "knappenhaus durnberg 5724 stuhlfelden durnberg bezirk zell am see salzburg osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Ring, Steiermark",
+    "at": [
+     14.438,
+     50.076
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "fehring bezirk sudoststeiermark steiermark osterreich",
+     "ring 8230 hartberg bezirk hartberg furstenfeld steiermark osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Mühlbach, Salzburg",
+    "at": [
+     13.3288,
+     47.6071
+    ],
+    "zoom": 8,
+    "rank": 2,
+    "got": [
+     "muhlbach 5162 obertrum am see bezirk salzburg umgebung salzburg osterreich",
+     "muhlbach 5733 bramberg am wildkogel bezirk zell am see salzburg osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Eichberg, Niederösterreich",
+    "at": [
+     4.904,
+     52.367
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "eichberg grossdietmanns bezirk gmund niederosterreich osterreich",
+     "eichberg 2640 gloggnitz bezirk neunkirchen niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Ebersdorf, Steiermark",
+    "at": [
+     -74.006,
+     40.713
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "ebersdorf 8273 bezirk hartberg furstenfeld steiermark osterreich",
+     "ebersdorf 8342 gnas bezirk sudoststeiermark steiermark osterreich"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": null,
+    "q": "Kühweg, Kärnten",
+    "at": [
+     13.5299,
+     46.5513
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "kuhweg 9612 notsch im gailtal bezirk villach land karnten osterreich",
+     "kuhweg 9620 hermagor pressegger see bezirk hermagor karnten osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Mühlgra",
+    "at": [
+     14.8412,
+     47.3514
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "muhlgraben bezirk jennersdorf burgenland osterreich",
+     "muhlgraben 8773 kammern liesingtal kammern im liesingtal osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Grundbi",
+    "at": [
+     13.1152,
+     47.6975
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "grundviller 57510 moselle grand est france",
+     "grundbichl 5423 sankt koloman tauglboden bezirk hallein salzburg osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Wiener",
+    "at": [
+     14.2606,
+     48.1894
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "wiener neustadt 2700 niederosterreich osterreich",
+     "wiener strasse 4053 ansfelden osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Ostri",
+    "at": [
+     16.1714,
+     48.1847
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "ostritz gorlitz sachsen deutschland",
+     "ostri cres primorsko goranska zupanija hrvatska"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Lichtenste",
+    "at": [
+     14.7313,
+     47.164
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "lichtensteig 9620 wahlkreis toggenburg st gallen schweiz suisse svizzera svizra",
+     "lichtenstein sachsen 09350 zwickau sachsen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Prome",
+    "at": [
+     14.8922,
+     48.6974
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "ပြည် 08151 bago region မြန်မာ",
+     "promenade 3970 weitra osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Krankl",
+    "at": [
+     14.3829,
+     48.5511
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "krankl wangerstrasse 4550 adlwang bezirk steyr land oberosterreich osterreich",
+     "kranklau 4261 rainbach muhlkreis rainbach im muhlkreis osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Gartens",
+    "at": [
+     15.6841,
+     48.4458
+    ],
+    "zoom": 13,
+    "rank": 7,
+    "got": [
+     "gartenstrasse 3494 gedersdorf osterreich",
+     "gratens 31430 haute garonne occitanie france"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Rosegg",
+    "at": [
+     15.4545,
+     46.9371
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "rosegg 9232 bezirk villach land karnten osterreich",
+     "roseggerweg 8142 wundschuh osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Rohrba",
+    "at": [
+     16.063,
+     47.2214
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "rohrbach les bitche 57410 moselle grand est france",
+     "rohrbach 4150 bezirk rohrbach oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Keller",
+    "at": [
+     16.7798,
+     47.9671
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "keller 76248 tarrant county texas united states",
+     "kellergasse 7093 jois osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Möllersdorfers",
+    "at": [
+     16.4455,
+     48.0511
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "mollersdorferstrasse 2482 munchendorf osterreich",
+     "mollersdorferstrasse 2353 guntramsdorf osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Steinbru",
+    "at": [
+     16.6858,
+     47.996
+    ],
+    "zoom": 15,
+    "rank": 3,
+    "got": [
+     "steinbrunn le bas 68440 haut rhin grand est france",
+     "steinbrunn le haut 68440 haut rhin grand est france"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Koloni",
+    "at": [
+     15.3329,
+     46.7405
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "koloni γεροσκηπου δημος ανατολικης παφου κυπρος κυπρος kıbrıs",
+     "koloni cercle de yanfolila region de sikasso mali"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Wiener Neustädters",
+    "at": [
+     16.1733,
+     47.9542
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "wiener neustadterstrasse 2540 bad voslau katastralgemeinde voslau bezirk baden niederosterreich osterreich",
+     "wiener neustadterstrasse 2551 enzesfeld lindabrunn osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Wiesen",
+    "at": [
+     15.6734,
+     47.2318
+    ],
+    "zoom": 14,
+    "rank": 3,
+    "got": [
+     "wiesen bezirk mattersburg burgenland osterreich",
+     "wiesen 63831 landkreis aschaffenburg bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Johann-Staud-St",
+    "at": [
+     16.2839,
+     48.2056
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "st johann 4056 basel basel stadt schweiz suisse svizzera svizra",
+     "st johann hagenaustrasse 4056 basel st johann basel stadt schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Glattjoch",
+    "at": [
+     13.9998,
+     47.5391
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "glattjoch 8832 oberwolz bezirk murau steiermark osterreich",
+     "glattjoch 6710 brand bezirk bludenz vorarlberg osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Pyhrn Auto",
+    "at": [
+     14.8819,
+     47.4087
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "pyhrn autobahn 8774 mautern in steiermark katastralgemeinde liesingau bezirk leoben steiermark osterreich",
+     "pyhrn autobahn 8773 kammern im liesingtal katastralgemeinde leims bezirk leoben steiermark osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Greben",
+    "at": [
+     15.3346,
+     46.6835
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "greben 73240 република српска republika srpska bosna i hercegovina босна и херцеговина",
+     "greben crna na koroskem slovenija"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Brenners",
+    "at": [
+     11.4385,
+     47.0711
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "brenner brennero 39041 bolzano bozen trentino alto adige sudtirol italia",
+     "brennersee 6156 gries am brenner bezirk innsbruck land tirol osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Pürgli",
+    "at": [
+     14.2613,
+     47.4499
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "brakel 33034 kreis hoxter nordrhein westfalen deutschland",
+     "burgel 07616 saale holzland kreis thuringen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Am K",
+    "at": [
+     15.0335,
+     48.604
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "endingen am kaiserstuhl 79346 landkreis emmendingen baden wurttemberg deutschland",
+     "krakow am see 18292 landkreis rostock mecklenburg vorpommern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Dunk",
+    "at": [
+     16.3817,
+     48.1791
+    ],
+    "zoom": 15,
+    "rank": 5,
+    "got": [
+     "dunkerque nord hauts de france france",
+     "dunk queensland australia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Pinkafeld St",
+    "at": [
+     15.9589,
+     47.3063
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "pirkfeld 9313 sankt georgen am langsee bezirk st veit an der glan karnten osterreich",
+     "haus st vinzenz schutzner strasse 15 7423 pinkafeld katastralgemeinde pinkafeld bezirk oberwart burgenland osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Opel Pl",
+    "at": [
+     16.417,
+     47.2853
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "opelplatz 4633 kematen innbach kematen am innbach osterreich",
+     "opel бул васил априлов 4027 пловдив шекер махала раион северен пловдив бългaрия"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Höfer Ma",
+    "at": [
+     13.0963,
+     47.9851
+    ],
+    "zoom": 12,
+    "rank": 5,
+    "got": [
+     "hofer 5163 mattsee osterreich",
+     "hofer 39030 ahrntal valle aurina in der marche bolzano bozen trentino alto adige sudtirol italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Tabak Gr",
+    "at": [
+     11.4566,
+     47.198
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "tabai 95863 000 rio grande do sul brasil",
+     "tabak grosswang sudtiroler platz 6020 innsbruck altstadt tirol osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Easy Dr",
+    "at": [
+     16.1772,
+     48.5937
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "drumaness bt24 8rl county down northern ireland united kingdom",
+     "driffield east riding of yorkshire england united kingdom"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Pear",
+    "at": [
+     16.2783,
+     48.2446
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "pearl city 96782 honolulu hawaii united states",
+     "pearl rankin mississippi united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Zum Grünen",
+    "at": [
+     13.3715,
+     47.7488
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "zum grunen 32469 petershagen seelenfeld kreis minden lubbecke nordrhein westfalen deutschland",
+     "zum grunenberg 88353 leutkirch im allgau liezenhofen landkreis ravensburg baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Giacomo Matte",
+    "at": [
+     16.399,
+     48.1955
+    ],
+    "zoom": 14,
+    "rank": 8,
+    "got": [
+     "corso giacomo matteotti 00041 albano laziale cecchina roma capitale lazio italia",
+     "viale giacomo matteotti 00045 genzano di roma ville di nemi roma capitale lazio italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Einsied",
+    "at": [
+     16.2618,
+     48.1512
+    ],
+    "zoom": 12,
+    "rank": 5,
+    "got": [
+     "einsiedeln 8840 einsiedeln schwyz schweiz suisse svizzera svizra",
+     "einsiedel chemnitz sachsen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Polvere di St",
+    "at": [
+     13.7598,
+     46.8145
+    ],
+    "zoom": 14,
+    "rank": 10,
+    "got": [
+     "strada piscin di polvere 01100 viterbo centro giovanni xxiii viterbo lazio italia",
+     "polvere di stelle via elena fioretti 62100 macerata vergini macerata marche italia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Donaus",
+    "at": [
+     16.4274,
+     48.2376
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "donaustadt 1220 wien donaustadt osterreich",
+     "alte donau arbeiterstrandbadstrasse 1220 wien donaustadt osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Jagerr",
+    "at": [
+     13.7999,
+     47.5651
+    ],
+    "zoom": 12,
+    "rank": 10,
+    "got": [
+     "jagerruh 97076 wurzburg lengfeld wurzburg bayern deutschland",
+     "jagerruh 46519 alpen kreis wesel nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Autohaus P",
+    "at": [
+     16.0922,
+     47.8774
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "autohaus partsch gewerbestrasse 1 2721 bad fischau brunn katastralgemeinde bad fischau bezirk wiener neustadt niederosterreich osterreich",
+     "autohaus pernitz hauptstrasse 6 2763 pernitz katastralgemeinde pernitz bezirk wiener neustadt niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Dr. Ute",
+    "at": [
+     10.7658,
+     47.4651
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "ute drive dingman township gold key lake pike pennsylvania united states",
+     "ute drive 27548 franklin north carolina united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Müll",
+    "at": [
+     14.2991,
+     48.3232
+    ],
+    "zoom": 14,
+    "rank": 5,
+    "got": [
+     "mull argyll and bute alba scotland united kingdom",
+     "mull randolph indiana united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Trini",
+    "at": [
+     15.8679,
+     48.7586
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "trinidad and tobago trinidad and tobago",
+     "trinidad 81082 las animas colorado united states"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Kastn",
+    "at": [
+     13.9998,
+     48.1189
+    ],
+    "zoom": 13,
+    "rank": 7,
+    "got": [
+     "kastna kula 88106 parnu linn parnu maakond eesti",
+     "kastna kula 79016 kehtna vald rapla maakond eesti"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Gästehaus",
+    "at": [
+     12.4995,
+     46.9105
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "wannsee 14109 berlin deutschland",
+     "gastehaus rundweg gasse 9932 innervillgraten bezirk lienz tirol osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Ring Street",
+    "at": [
+     16.2918,
+     48.2534
+    ],
+    "zoom": 13,
+    "rank": 7,
+    "got": [
+     "ring street dt10 2ph stalbridge stalbridge dorset england united kingdom",
+     "ring street 6031 neerabup western australia australia"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Dorfbru",
+    "at": [
+     13.8324,
+     47.5568
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "dorfbrunn 2453 sommerein osterreich",
+     "dorfbrunnen oserweg 8983 bad mitterndorf katastralgemeinde mitterndorf bezirk liezen steiermark osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Yama",
+    "at": [
+     15.507,
+     47.0202
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "yama boundore sahel burkina faso",
+     "yama saji rano kano nigeria"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Birken",
+    "at": [
+     9.658,
+     47.4964
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "birken kempten allgau bayern deutschland",
+     "birken honigsessen 57587 landkreis altenkirchen westerwald rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Kloster - Nebengebäude / St",
+    "at": [
+     15.4089,
+     47.097
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "kloster st gallen 9004 st gallen linsebuhl dreilinden wahlkreis st gallen st gallen schweiz suisse svizzera svizra",
+     "kloster nebengebaude studentenheim kreuzgasse 34 8010 graz geidorf steiermark osterreich"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Lucky",
+    "at": [
+     11.3452,
+     47.2395
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "lucky 072 34 okres michalovce kosicky kraj slovensko",
+     "lucky 967 01 okres ziar nad hronom banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Otten",
+    "at": [
+     12.0641,
+     47.5306
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": [
+     "otten 6343 erl bezirk kufstein tirol osterreich",
+     "otten 87494 ruckholz trollen landkreis ostallgau bayern deutschland"
+    ]
+   },
+   {
+    "g": "half typed",
+    "view": "map",
+    "cc": null,
+    "q": "Grußberg",
+    "at": [
+     12.9518,
+     47.1984
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "kreuzberg berlin deutschland",
+     "grussberg heimalm gasteiner hohenweg 5630 bad hofgastein faschingberg salzburg osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Bahcäcker Nikitsch/Filež",
+    "at": [
+     16.5875,
+     47.4966
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "nikitsch filez 7302 bezirk oberpullendorf burgenland osterreich",
+     "bachacker 7361 kroatisch geresdorf nikitsch osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": null,
+    "q": "Süd Autboahn Griffen",
+    "at": [
+     77.209,
+     28.614
+    ],
+    "zoom": 9,
+    "rank": 0,
+    "got": [
+     "griffon commune arniquet 3e arniquet arrondissement port salut sud ayiti",
+     "griffon club route de colmar 67600 selestat zone d activite sud bas rhin grand est france"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Kremmünsterer Straße Kremsmünster",
+    "at": [
+     14.1149,
+     48.2202
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "kremsmunsterer strasse 4030 linz osterreich",
+     "kremsmunsterer strasse 4532 rohr kremstal rohr im kremstal osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "country",
+    "cc": null,
+    "q": "Pankrazzberg Fügenberg",
+    "at": [
+     13.3288,
+     47.6071
+    ],
+    "zoom": 8,
+    "rank": 2,
+    "got": [
+     "pankrazberg 6264 fugenberg bezirk schwaz tirol osterreich",
+     "pankrazberg 6264 fugenberg pankrazberg bezirk schwaz tirol osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": null,
+    "q": "Weiserstrae Salzburg",
+    "at": [
+     28.047,
+     -26.204
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Oberneukrchner Straße Oberneukirchen",
+    "at": [
+     14.3618,
+     48.4638
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "oberneukirchner strasse 4180 zwettl rodl zwettl an der rodl osterreich",
+     "oberneukirchner strasse 4181 oberneukirchen konigsberg bezirk urfahr umgebung oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Schwrzweg Schäffern",
+    "at": [
+     16.2941,
+     47.5528
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "schwarzweg 8244 schaffern katastralgemeinde anger bezirk hartberg furstenfeld steiermark osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "near",
+    "cc": null,
+    "q": "Madllsederhaus Steyr",
+    "at": [
+     14.3585,
+     48.0303
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "mittelstrasse 4421 aschach steyr aschach an der steyr osterreich",
+     "mittelstrasse 4400 steyr osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "view": "far",
+    "cc": null,
+    "q": "Yamuachi Graz",
+    "at": [
+     116.407,
+     39.904
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "hohenegg 8323 st marein b graz sankt marein bei graz osterreich",
+     "hohenegg 8323 st marein bei graz katastralgemeinde krumegg bezirk graz umgebung steiermark osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": null,
+    "q": "Doenermeister Wien",
+    "at": [
+     17.0177,
+     48.0312
+    ],
+    "zoom": 10,
+    "rank": 2,
+    "got": [
+     "donermeister hermann bahr strasse 1210 wien floridsdorf osterreich",
+     "donermeister alser strasse 19 1080 wien josefstadt osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "near",
+    "cc": null,
+    "q": "Sued Autobahn Klagenfurt",
+    "at": [
+     13.5917,
+     46.6808
+    ],
+    "zoom": 10,
+    "rank": 3,
+    "got": [
+     "sud autobahn 9201 klagenfurt sankt martin karnten osterreich",
+     "sud autobahn 9061 klagenfurt wolfnitz karnten osterreich"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "far",
+    "cc": null,
+    "q": "Gnaninger Strasse Hausmannstaetten",
+    "at": [
+     23.728,
+     37.984
+    ],
+    "zoom": 10,
+    "rank": 0,
+    "got": [
+     "gonninger strasse 72820 sonnenbuhl genkingen landkreis reutlingen baden wurttemberg deutschland",
+     "groninger strasse 26789 leer kernstadt leer landkreis leer niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "without accents",
+    "view": "far",
+    "cc": null,
+    "q": "Alte Landstrasse Nussdorf am Haunsberg",
+    "at": [
+     18.069,
+     59.329
+    ],
+    "zoom": 12,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     12.6422,
+     47.0129
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "hotel de ville 77100 meaux seine et marne ile de france france",
+     "hotel de ville 78100 saint germain en laye saint germain en laye yvelines ile de france france"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     14.155,
+     47.7023
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "schule 39041 brenner brennero pflersch bolzano bozen trentino alto adige sudtirol italia",
+     "schulenburg fayette texas united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     14.8128,
+     47.2069
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt stancija valeta 52443 tar stancija valeta istarska zupanija hrvatska"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     12.5174,
+     47.3876
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "hotel de ville 77100 meaux seine et marne ile de france france",
+     "hotel de ville 78100 saint germain en laye saint germain en laye yvelines ile de france france"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     15.7672,
+     48.1896
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank street 10014 new york manhattan new york united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     15.9311,
+     48.7807
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     14.1193,
+     48.1894
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank street 10014 new york manhattan new york united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     13.0527,
+     47.8232
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank street 10014 new york manhattan new york united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     12.4237,
+     47.5114
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank street 10014 new york manhattan new york united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     12.1679,
+     47.5268
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     13.7914,
+     48.1232
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "tankstelle 2425 nickelsdorf katastralgemeinde nickelsdorf bezirk neusiedl am see burgenland osterreich",
+     "tankstelle innsbrucker bundesstrasse 5020 salzburg maxglan salzburg osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     16.3426,
+     48.3177
+    ],
+    "zoom": 13,
+    "rank": 5,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank anton lorenz strasse 2100 korneuburg katastralgemeinde korneuburg bezirk korneuburg niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     9.7231,
+     47.3822
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "schule 39041 brenner brennero pflersch bolzano bozen trentino alto adige sudtirol italia",
+     "schule fur gestaltung vogelsangstrasse 15 4058 basel wettstein basel stadt schweiz suisse svizzera svizra"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     16.301,
+     48.2108
+    ],
+    "zoom": 16,
+    "rank": 3,
+    "got": [
+     "supermarkt garage beringgasse 1160 wien ottakring osterreich",
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     15.3278,
+     48.5753
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank street 10014 new york manhattan new york united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     16.3825,
+     48.7033
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     15.3078,
+     47.4386
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt stancija valeta 52443 tar stancija valeta istarska zupanija hrvatska"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     9.7165,
+     47.4213
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "restaurant stadtbad schillerstrasse 6850 dornbirn markt bezirk dornbirn vorarlberg osterreich",
+     "restaurant frischluft gutlestrasse 15 6850 dornbirn burgle bezirk dornbirn vorarlberg osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     12.8171,
+     47.2778
+    ],
+    "zoom": 13,
+    "rank": 7,
+    "got": [
+     "schule 39041 brenner brennero pflersch bolzano bozen trentino alto adige sudtirol italia",
+     "schulenburg fayette texas united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     14.5017,
+     48.0154
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     14.3161,
+     48.4389
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank street 10014 new york manhattan new york united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     15.0442,
+     47.3315
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "hotel de ville 77100 meaux seine et marne ile de france france",
+     "hotel de ville 78100 saint germain en laye saint germain en laye yvelines ile de france france"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     16.0679,
+     48.3385
+    ],
+    "zoom": 15,
+    "rank": 4,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "hotel restaurant romerhof liese prokop platz 3430 tulln an der donau katastralgemeinde tulln bezirk tulln niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     14.8896,
+     48.6907
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "friseur 01814 bad schandau sachsische schweiz osterzgebirge sachsen deutschland",
+     "friseur mitterweg 10 3500 krems an der donau katastralgemeinde krems niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     16.5126,
+     47.4172
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     16.4719,
+     47.8556
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "tankstelle wiener strasse 7053 hornstein voristan katastralgemeinde hornstein bezirk eisenstadt umgebung burgenland osterreich",
+     "tankstelle 2425 nickelsdorf katastralgemeinde nickelsdorf bezirk neusiedl am see burgenland osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     13.0952,
+     47.8429
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant grill suceska erzherzog eugen strasse 5020 salzburg itzling salzburg osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     16.6662,
+     47.5431
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     14.8359,
+     46.7562
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt stancija valeta 52443 tar stancija valeta istarska zupanija hrvatska"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     16.613,
+     48.1844
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     14.7343,
+     47.143
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "tankstelle 2425 nickelsdorf katastralgemeinde nickelsdorf bezirk neusiedl am see burgenland osterreich",
+     "tankstelle triester strasse 8073 feldkirchen bei graz katastralgemeinde lebern bezirk graz umgebung steiermark osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     15.9168,
+     46.8867
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "schulenburg fayette texas united states",
+     "universitat kassel standort wilhelmshoher allee 34121 kassel wehlheiden hessen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     15.7604,
+     48.0492
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     17.0467,
+     48.072
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt dorfstrasse 6450 solden platte bezirk imst tirol osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     14.1593,
+     47.2452
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     14.9944,
+     47.3867
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "schule 39041 brenner brennero pflersch bolzano bozen trentino alto adige sudtirol italia",
+     "schulenburg fayette texas united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     16.1218,
+     48.1173
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     11.1358,
+     47.3577
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant stefan bairbach 6a 6410 telfs bairbach bezirk innsbruck land tirol osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     10.8539,
+     46.9965
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "schule 39041 brenner brennero pflersch bolzano bozen trentino alto adige sudtirol italia",
+     "schulenburg fayette texas united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     10.0094,
+     47.2954
+    ],
+    "zoom": 16,
+    "rank": 9,
+    "got": [
+     "hotel de ville 77100 meaux seine et marne ile de france france",
+     "hotel de ville 78100 saint germain en laye saint germain en laye yvelines ile de france france"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     13.8392,
+     48.2464
+    ],
+    "zoom": 16,
+    "rank": 2,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "tiki restaurant rossmarkt 8 4710 grieskirchen parz bezirk grieskirchen oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     12.5257,
+     46.9846
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "tankstelle 2425 nickelsdorf katastralgemeinde nickelsdorf bezirk neusiedl am see burgenland osterreich",
+     "tankstelle innsbrucker bundesstrasse 5020 salzburg maxglan salzburg osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     14.659,
+     48.3433
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     15.1866,
+     48.1779
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant schachner maria taferl 24 3672 maria taferl bezirk melk niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Hotel",
+    "at": [
+     10.7779,
+     47.2721
+    ],
+    "zoom": 13,
+    "rank": 4,
+    "got": [
+     "hotel de ville 77100 meaux seine et marne ile de france france",
+     "hotel de ville 78100 saint germain en laye saint germain en laye yvelines ile de france france"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     15.2535,
+     46.7052
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stari grad 51250 novi vinodolski primorsko goranska zupanija hrvatska"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Apotheke",
+    "at": [
+     16.8663,
+     47.9933
+    ],
+    "zoom": 16,
+    "rank": 0,
+    "got": [
+     "apotheke korneuburg katastralgemeinde korneuburg bezirk korneuburg niederosterreich osterreich",
+     "apotheke wiener strasse 29 7053 hornstein katastralgemeinde hornstein bezirk eisenstadt umgebung burgenland osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     12.4189,
+     47.4086
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     16.2134,
+     48.1197
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt am spiegeln johann horbiger gasse 24 1230 wien liesing osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Bank",
+    "at": [
+     14.3074,
+     48.3048
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "bank 2653 nograd megye alfold es eszak magyarorszag",
+     "bank austria hauptplatz 27 4020 linz innere stadt oberosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     15.6312,
+     48.2336
+    ],
+    "zoom": 16,
+    "rank": 4,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt dorfstrasse 6450 solden platte bezirk imst tirol osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     9.9492,
+     47.4828
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     15.0454,
+     48.6099
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "gundel etterem gundel karoly ut 4 1146 budapest varosliget budapest magyarorszag",
+     "restaurant stromova 962 37 kovacova kovacova okres zvolen banskobystricky kraj slovensko"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Restaurant",
+    "at": [
+     14.4716,
+     48.2243
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "restaurant tantris dna johann fichte strasse 7 80805 munchen schwabing bayern deutschland",
+     "restaurant brommler muhle schinvelder strasse 51 52538 gangelt mindergangelt kreis heinsberg nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     12.2224,
+     47.6654
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "friseur 01814 bad schandau sachsische schweiz osterzgebirge sachsen deutschland",
+     "friseur menna wildbichler strasse 35 6341 ebbs oberndorf bezirk kufstein tirol osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     14.3206,
+     46.6982
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt stancija valeta 52443 tar stancija valeta istarska zupanija hrvatska"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Friseur",
+    "at": [
+     10.8613,
+     47.2584
+    ],
+    "zoom": 14,
+    "rank": 0,
+    "got": [
+     "friseur tiroler strasse 25 6424 silz bezirk imst tirol osterreich",
+     "friseur 01814 bad schandau sachsische schweiz osterzgebirge sachsen deutschland"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     14.4451,
+     48.2595
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "tankstelle 2425 nickelsdorf katastralgemeinde nickelsdorf bezirk neusiedl am see burgenland osterreich",
+     "tankstelle otscherlandstrasse 3292 gaming katastralgemeinde mitterau bezirk scheibbs niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Supermarkt",
+    "at": [
+     10.6519,
+     47.0595
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "supermarkt 6170 zirl bezirk innsbruck land tirol osterreich",
+     "supermarkt dorfstrasse 6450 solden platte bezirk imst tirol osterreich"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schule",
+    "at": [
+     10.6042,
+     47.497
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": [
+     "schule 39041 brenner brennero pflersch bolzano bozen trentino alto adige sudtirol italia",
+     "schulenburg fayette texas united states"
+    ]
+   },
+   {
+    "g": "kind on map",
+    "view": "map",
+    "cc": null,
+    "q": "Tankstelle",
+    "at": [
+     16.3827,
+     48.1686
+    ],
+    "zoom": 15,
+    "rank": 0,
+    "got": [
+     "tankstelle 2425 nickelsdorf katastralgemeinde nickelsdorf bezirk neusiedl am see burgenland osterreich",
+     "tankstelle wiener strasse 7053 hornstein voristan katastralgemeinde hornstein bezirk eisenstadt umgebung burgenland osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "country",
+    "cc": null,
+    "q": "Hubertusstraße 2, Hohen Neuendorf",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 6,
+    "rank": 2,
+    "got": [
+     "hubertusstrasse 2 16540 hohen neuendorf hohen neuendorf oberhavel brandenburg deutschland",
+     "hubertusstrasse 2 16562 hohen neuendorf bergfelde oberhavel brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Kaiserstraße 15, Saarbrücken",
+    "at": [
+     16.372,
+     48.208
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "kaiserstrasse 15 66111 saarbrucken st johann regionalverband saarbrucken saarland deutschland",
+     "kaiserstrasse 15 66133 saarbrucken scheidt regionalverband saarbrucken saarland deutschland"
+    ]
+   },
+   {
+    "g": "address",
+    "view": "far",
+    "cc": null,
+    "q": "Dorfstraße 14, Klipphausen",
+    "at": [
+     23.728,
+     37.984
+    ],
+    "zoom": 11,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Untere Gasse",
+    "at": [
+     9.8646,
+     48.311
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "untere gasse 89610 oberdischingen alb donau kreis baden wurttemberg deutschland",
+     "untere gasse 89155 erbach alb donau kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schwärzenbach",
+    "at": [
+     8.2041,
+     47.963
+    ],
+    "zoom": 15,
+    "rank": 2,
+    "got": [
+     "schwarzenbach 66424 homburg saarpfalz kreis saarland deutschland",
+     "schwarzenbach titisee neustadt breisgau hochschwarzwald baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Berliner Straße",
+    "at": [
+     7.1147,
+     50.5959
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "berliner strasse 53343 wachtberg niederbachem rhein sieg kreis nordrhein westfalen deutschland",
+     "berliner strasse 53340 meckenheim meckenheim rhein sieg kreis nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Zur Egge",
+    "at": [
+     8.7561,
+     52.1775
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "zur egge 32549 bad oeynhausen volmerdingsen kreis minden lubbecke nordrhein westfalen deutschland",
+     "zur egge 32457 porta westfalica lerbeck kreis minden lubbecke nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Josefstraße",
+    "at": [
+     7.9636,
+     49.4448
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "josefstrasse 67677 enkenbach alsenborn landkreis kaiserslautern rheinland pfalz deutschland",
+     "josefstrasse 67655 kaiserslautern grubentalchen rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Jahnstraße",
+    "at": [
+     9.5441,
+     48.9421
+    ],
+    "zoom": 12,
+    "rank": 7,
+    "got": [
+     "jahnstrasse 71549 auenwald lippoldsweiler rems murr kreis baden wurttemberg deutschland",
+     "jahnstrasse 71540 murrhardt murrhardt rems murr kreis baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "street on map",
+    "view": "map",
+    "cc": null,
+    "q": "Brunnenstraße",
+    "at": [
+     6.5757,
+     49.6397
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "brunnenstrasse 54441 ayl biebelhausen landkreis trier saarburg rheinland pfalz deutschland",
+     "brunnenstrasse 54329 konz konen landkreis trier saarburg rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "country",
+    "cc": null,
+    "q": "Issumer Fleuth Kevelaer",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "issumer fleuth 47626 kevelaer wetten kreis kleve nordrhein westfalen deutschland",
+     "issumer fleuth kevelaer winnekendonk kreis kleve nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Trinkhalle Oberhausen",
+    "at": [
+     6.8693,
+     51.4005
+    ],
+    "zoom": 11,
+    "rank": 3,
+    "got": [
+     "trinkhalle blucherstrasse 11 46045 oberhausen alt oberhausen nordrhein westfalen deutschland",
+     "trinkhalle willy brandt platz 46045 oberhausen neue mitte nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "near",
+    "cc": null,
+    "q": "Nextbike-Station Frankfurt am Main",
+    "at": [
+     8.5734,
+     50.0767
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "nextbike station gutleutstrasse 60329 frankfurt am main gutleutviertel hessen deutschland",
+     "nextbike station kaiserstrasse 60329 frankfurt am main bahnhofsviertel hessen deutschland"
+    ]
+   },
+   {
+    "g": "object",
+    "view": "far",
+    "cc": null,
+    "q": "DJK Sportfreunde Dülmen e.V. - Abteilung Tennis Dülmen",
+    "at": [
+     77.209,
+     28.614
+    ],
+    "zoom": 13,
+    "rank": 0,
+    "got": []
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Woolworth",
+    "at": [
+     9.2197,
+     49.9798
+    ],
+    "zoom": 13,
+    "rank": 3,
+    "got": [
+     "woolworth berliner strasse 123 66424 homburg erbach saarpfalz kreis saarland deutschland",
+     "woolworth sachsenhausener strasse 16515 oranienburg oberhavel brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Amplifon",
+    "at": [
+     10.3098,
+     53.6572
+    ],
+    "zoom": 12,
+    "rank": 4,
+    "got": [
+     "amplifon hachtorstrasse 27 59602 ruthen lindental kreis soest nordrhein westfalen deutschland",
+     "amplifon ausserer markt 3 91077 neunkirchen am brand baad landkreis forchheim bayern deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Werkstatt für behinderte Menschen - Matthias-Claudius-Haus",
+    "at": [
+     11.2664,
+     52.0468
+    ],
+    "zoom": 14,
+    "rank": 2,
+    "got": [
+     "werkstatt fur behinderte menschen matthias claudius haus am pfefferbach 18 39387 oschersleben oschersleben borde sachsen anhalt deutschland",
+     "werkstatt fur behinderte menschen matthias claudius haus neubrandslebener weg 10b 39387 oschersleben oschersleben borde sachsen anhalt deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Krimphove",
+    "at": [
+     7.5068,
+     51.8662
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "krimphove meesenstiege 54 48165 munster hiltrup nordrhein westfalen deutschland",
+     "krimphove robert bosch strasse 17g 48153 munster hiltrup nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Saigon",
+    "at": [
+     13.2348,
+     52.4657
+    ],
+    "zoom": 12,
+    "rank": 5,
+    "got": [
+     "thanh pho ho chi minh viet nam",
+     "sai gon 71016 thanh pho ho chi minh viet nam"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Scotch & Soda",
+    "at": [
+     6.8124,
+     50.9415
+    ],
+    "zoom": 12,
+    "rank": 2,
+    "got": [
+     "scotch soda londoner bogen 53 66482 zweibrucken heidelbingerhof rheinland pfalz deutschland",
+     "scotch soda ehrenstrasse 61 63 50672 koln altstadt nord nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Gefallenendenkmal",
+    "at": [
+     12.2521,
+     52.7074
+    ],
+    "zoom": 13,
+    "rank": 2,
+    "got": [
+     "gefallenendenkmal hauptstrasse 14715 rhinow wolsier havelland brandenburg deutschland",
+     "gefallenendenkmal pareyer dorfstrasse 14715 rhinow parey havelaue havelland brandenburg deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "Schwalbe",
+    "at": [
+     11.6121,
+     48.1023
+    ],
+    "zoom": 13,
+    "rank": 10,
+    "got": [
+     "schwalbe naupliastrasse 81547 munchen harlaching bayern deutschland",
+     "schwalbe fraunhoferstrasse 80469 munchen isarvorstadt bayern deutschland"
+    ]
+   },
+   {
+    "g": "object on map",
+    "view": "map",
+    "cc": null,
+    "q": "St. Margaretha",
+    "at": [
+     6.8891,
+     50.7773
+    ],
+    "zoom": 12,
+    "rank": 3,
+    "got": [
+     "st margaretha marktplatz 14 91611 lehrberg lehrberg landkreis ansbach bayern deutschland",
+     "st margaretha neukirchener strasse 16 53359 rheinbach nussbaum rhein sieg kreis nordrhein westfalen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Asbach, Hessen",
+    "at": [
+     135.502,
+     34.694
+    ],
+    "zoom": 9,
+    "rank": 2,
+    "got": [
+     "asbach landkreis darmstadt dieburg hessen deutschland",
+     "asbach landkreis hersfeld rotenburg hessen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": null,
+    "q": "Böhringen, Baden-Württemberg",
+    "at": [
+     9.235,
+     48.4163
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "bohringen radolfzell am bodensee landkreis konstanz baden wurttemberg deutschland",
+     "bohringen 72587 romerstein landkreis reutlingen baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "near",
+    "cc": null,
+    "q": "Giershausen, Rheinland-Pfalz",
+    "at": [
+     7.7568,
+     50.2762
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "giershausen landkreis altenkirchen westerwald rheinland pfalz deutschland",
+     "giershausen 65558 isselbach rhein lahn kreis rheinland pfalz deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Herrenzimmern, Baden-Württemberg",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 7,
+    "rank": 2,
+    "got": [
+     "herrenzimmern niederstetten main tauber kreis baden wurttemberg deutschland",
+     "herrenzimmern bosingen landkreis rottweil baden wurttemberg deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Bornum, Niedersachsen",
+    "at": [
+     18.069,
+     59.329
+    ],
+    "zoom": 11,
+    "rank": 2,
+    "got": [
+     "bornum hannover region hannover niedersachsen deutschland",
+     "bornum 38154 konigslutter am elm landkreis helmstedt niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Zschockau, Sachsen",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 6,
+    "rank": 2,
+    "got": [
+     "zschockau 04703 leisnig mittelsachsen sachsen deutschland",
+     "zschockau 08541 neuensalz vogtlandkreis sachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "country",
+    "cc": null,
+    "q": "Weiher, Bayern",
+    "at": [
+     10.1744,
+     50.8112
+    ],
+    "zoom": 6,
+    "rank": 10,
+    "got": [
+     "weiher 95326 kulmbach landkreis kulmbach bayern deutschland",
+     "weiher 92242 hirschau amberg sulzbach bayern deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Hagen, Niedersachsen",
+    "at": [
+     3.379,
+     6.524
+    ],
+    "zoom": 13,
+    "rank": 7,
+    "got": [
+     "hagen neustadt am rubenberge region hannover niedersachsen deutschland",
+     "hagen 29379 wittingen landkreis gifhorn niedersachsen deutschland"
+    ]
+   },
+   {
+    "g": "place",
+    "view": "far",
+    "cc": null,
+    "q": "Schönfeld, Sachsen",
+    "at": [
+     -118.244,
+     34.052
+    ],
+    "zoom": 10,
+    "rank": 6,
+    "got": [
+     "schonfeld meissen sachsen deutschland",
+     "schonfeld 01328 dresden sachsen deutschland"
+    ]
+   }
+  ]
+ }
+}

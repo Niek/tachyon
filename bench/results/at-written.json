@@ -1,0 +1,467 @@
+{
+ "ortolan": {
+  "quality": {
+   "all": {
+    "n": 169,
+    "top1": 167,
+    "top3": 169,
+    "mrr": 0.9941
+   },
+   "groups": {
+    "address": {
+     "n": 29,
+     "top1": 29,
+     "top3": 29,
+     "mrr": 1.0
+    },
+    "street": {
+     "n": 16,
+     "top1": 16,
+     "top3": 16,
+     "mrr": 1.0
+    },
+    "poi": {
+     "n": 36,
+     "top1": 35,
+     "top3": 36,
+     "mrr": 0.9861
+    },
+    "category": {
+     "n": 8,
+     "top1": 8,
+     "top3": 8,
+     "mrr": 1.0
+    },
+    "town": {
+     "n": 18,
+     "top1": 18,
+     "top3": 18,
+     "mrr": 1.0
+    },
+    "district": {
+     "n": 5,
+     "top1": 5,
+     "top3": 5,
+     "mrr": 1.0
+    },
+    "partial": {
+     "n": 15,
+     "top1": 15,
+     "top3": 15,
+     "mrr": 1.0
+    },
+    "variant": {
+     "n": 18,
+     "top1": 18,
+     "top3": 18,
+     "mrr": 1.0
+    },
+    "typo": {
+     "n": 24,
+     "top1": 23,
+     "top3": 24,
+     "mrr": 0.9792
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 0.3973669954575598,
+    "p95": 1.198904006741941,
+    "p99": 1.6946300165727735
+   },
+   "warm": {
+    "p50": 0.39466400630772114,
+    "p95": 1.2010519858449697,
+    "p99": 2.0884000114165246
+   },
+   "keystrokes": {
+    "n": 1892,
+    "p50": 0.4485190147534013,
+    "p95": 1.4082379639148712,
+    "p99": 1.9871040130965412,
+    "max": 6.224862998351455
+   },
+   "typed_until_found": {
+    "found": 169,
+    "of": 169,
+    "median_share": 0.429
+   }
+  },
+  "under_load": [
+   {
+    "answer_bytes": 3535,
+    "clients": 1,
+    "errors": 0,
+    "ms": {
+     "max": 6.051,
+     "p50": 0.386,
+     "p95": 1.31,
+     "p99": 2.054
+    },
+    "per_second": 1977.0,
+    "requests": 11860,
+    "seconds": 6.0,
+    "cpu_ms_per_request": 0.492
+   }
+  ],
+  "memory_mb": {
+   "VmHWM": 89.1,
+   "VmRSS": 89.1,
+   "RssAnon": 2.4,
+   "RssFile": 86.7
+  },
+  "answer_bytes": 3492,
+  "misses": [
+   {
+    "g": "poi",
+    "q": "Allgemeines Krankenhaus",
+    "rank": 2,
+    "got": [
+     "akh wien wahringer gurtel 18 20 1090 wien alsergrund osterreich",
+     "allgemeines krankenhaus wahringer gurtel 18 20 1090 wien alsergrund osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Stefansplatz",
+    "rank": 2,
+    "got": [
+     "stefansplatz 8200 albersdorf prebuch osterreich",
+     "stephansplatz 1010 wien innere stadt osterreich"
+    ]
+   }
+  ]
+ },
+ "photon": {
+  "quality": {
+   "all": {
+    "n": 169,
+    "top1": 159,
+    "top3": 168,
+    "mrr": 0.9665
+   },
+   "groups": {
+    "address": {
+     "n": 29,
+     "top1": 27,
+     "top3": 29,
+     "mrr": 0.9655
+    },
+    "street": {
+     "n": 16,
+     "top1": 16,
+     "top3": 16,
+     "mrr": 1.0
+    },
+    "poi": {
+     "n": 36,
+     "top1": 35,
+     "top3": 36,
+     "mrr": 0.9861
+    },
+    "category": {
+     "n": 8,
+     "top1": 8,
+     "top3": 8,
+     "mrr": 1.0
+    },
+    "town": {
+     "n": 18,
+     "top1": 18,
+     "top3": 18,
+     "mrr": 1.0
+    },
+    "district": {
+     "n": 5,
+     "top1": 5,
+     "top3": 5,
+     "mrr": 1.0
+    },
+    "partial": {
+     "n": 15,
+     "top1": 15,
+     "top3": 15,
+     "mrr": 1.0
+    },
+    "variant": {
+     "n": 18,
+     "top1": 16,
+     "top3": 18,
+     "mrr": 0.9444
+    },
+    "typo": {
+     "n": 24,
+     "top1": 19,
+     "top3": 23,
+     "mrr": 0.8681
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 10.01358003122732,
+    "p95": 24.64014699216932,
+    "p99": 37.62199101038277
+   },
+   "warm": {
+    "p50": 5.616489972453564,
+    "p95": 11.285180051345378,
+    "p99": 24.642959993798286
+   },
+   "keystrokes": {
+    "n": 1892,
+    "p50": 3.616995003540069,
+    "p95": 7.067409984301776,
+    "p99": 10.6632299721241,
+    "max": 27.648329036310315
+   },
+   "typed_until_found": {
+    "found": 168,
+    "of": 169,
+    "median_share": 0.444
+   }
+  },
+  "under_load": [
+   {
+    "answer_bytes": 3160,
+    "clients": 1,
+    "errors": 0,
+    "ms": {
+     "max": 22.459,
+     "p50": 2.962,
+     "p95": 6.002,
+     "p99": 9.686
+    },
+    "per_second": 301.0,
+    "requests": 1808,
+    "seconds": 6.0,
+    "cpu_ms_per_request": 9.823
+   }
+  ],
+  "memory_mb": {
+   "VmHWM": 1413.9,
+   "VmRSS": 1413.9,
+   "RssAnon": 897.1,
+   "RssFile": 516.7
+  },
+  "answer_bytes": 3080,
+  "misses": [
+   {
+    "g": "address",
+    "q": "Stephansplatz 1",
+    "rank": 2,
+    "got": [
+     "stephansplatz stock im eisen platz 1010 wien innere stadt karntner viertel osterreich",
+     "stephansplatz stephansplatz 1010 wien innere stadt stubenviertel osterreich"
+    ]
+   },
+   {
+    "g": "poi",
+    "q": "Allgemeines Krankenhaus",
+    "rank": 2,
+    "got": [
+     "akh wien wahringer gurtel 18 20 1090 wien wahring osterreich",
+     "allgemeines krankenhaus wahringer gurtel 18 20 1090 wien katastralgemeinde alsergrund michelbeuern osterreich"
+    ]
+   },
+   {
+    "g": "variant",
+    "q": "Mariahilferstraße",
+    "rank": 2,
+    "got": [
+     "museumsquartier museumsplatz 1070 wien katastralgemeinde neubau spittelberg osterreich",
+     "mariahilfer strasse 1070 wien katastralgemeinde mariahilf obere windmuhle osterreich"
+    ]
+   },
+   {
+    "g": "variant",
+    "q": "mariahilferstrasse",
+    "rank": 2,
+    "got": [
+     "museumsquartier museumsplatz 1070 wien katastralgemeinde neubau spittelberg osterreich",
+     "mariahilfer strasse 1070 wien katastralgemeinde mariahilf obere windmuhle osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Mariahilfer Strase",
+    "rank": 2,
+    "got": [
+     "museumsquartier museumsplatz 1070 wien katastralgemeinde neubau spittelberg osterreich",
+     "mariahilferbrau mariahilfer strasse 152 1150 wien funfhaus neu funfhaus osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Stefansplatz",
+    "rank": 2,
+    "got": [
+     "stefansplatzl st stefan am walde 36 4170 st stefan afiesl bezirk rohrbach oberosterreich osterreich",
+     "stephansplatz stock im eisen platz 1010 wien innere stadt karntner viertel osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Gumpendorfer Strase 10",
+    "rank": 3,
+    "got": [
+     "gumpendorfer strasse mariahilfer gurtel 1060 wien katastralgemeinde mariahilf gumpendorf osterreich",
+     "gumpendorfer strasse mariahilfer gurtel 1060 wien katastralgemeinde mariahilf gumpendorf osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Daliastraße",
+    "rank": 0,
+    "got": [
+     "dalistrasse 4600 wels neustadt oberhaid oberosterreich osterreich",
+     "davidstrasse 3834 pfaffenschlag bei waidhofen an der thaya katastralgemeinde arnolz web windenergie ag bezirk waidhofen an der thaya niederosterreich osterreich"
+    ]
+   },
+   {
+    "g": "address",
+    "q": "Taborstraße 1",
+    "rank": 2,
+    "got": [
+     "taborstrasse taborstrasse 46 1020 wien katastralgemeinde leopoldstadt afrikanerviertel osterreich",
+     "spelunke taborstrasse 1 1020 wien katastralgemeinde leopoldstadt leopoldstadt osterreich"
+    ]
+   },
+   {
+    "g": "typo",
+    "q": "Taborstrase 1",
+    "rank": 2,
+    "got": [
+     "taborstrasse taborstrasse 46 1020 wien katastralgemeinde leopoldstadt afrikanerviertel osterreich",
+     "spelunke taborstrasse 1 1020 wien katastralgemeinde leopoldstadt leopoldstadt osterreich"
+    ]
+   }
+  ]
+ },
+ "baseline": {
+  "quality": {
+   "all": {
+    "n": 169,
+    "top1": 168,
+    "top3": 169,
+    "mrr": 0.997
+   },
+   "groups": {
+    "address": {
+     "n": 29,
+     "top1": 29,
+     "top3": 29,
+     "mrr": 1.0
+    },
+    "street": {
+     "n": 16,
+     "top1": 16,
+     "top3": 16,
+     "mrr": 1.0
+    },
+    "poi": {
+     "n": 36,
+     "top1": 36,
+     "top3": 36,
+     "mrr": 1.0
+    },
+    "category": {
+     "n": 8,
+     "top1": 8,
+     "top3": 8,
+     "mrr": 1.0
+    },
+    "town": {
+     "n": 18,
+     "top1": 18,
+     "top3": 18,
+     "mrr": 1.0
+    },
+    "district": {
+     "n": 5,
+     "top1": 5,
+     "top3": 5,
+     "mrr": 1.0
+    },
+    "partial": {
+     "n": 15,
+     "top1": 15,
+     "top3": 15,
+     "mrr": 1.0
+    },
+    "variant": {
+     "n": 18,
+     "top1": 18,
+     "top3": 18,
+     "mrr": 1.0
+    },
+    "typo": {
+     "n": 24,
+     "top1": 23,
+     "top3": 24,
+     "mrr": 0.9792
+    }
+   }
+  },
+  "latency_ms": {
+   "cold": {
+    "p50": 0.802714959718287,
+    "p95": 1.8261210061609745,
+    "p99": 2.606533991638571
+   },
+   "warm": {
+    "p50": 0.8082280401140451,
+    "p95": 1.9271729979664087,
+    "p99": 3.011471009813249
+   },
+   "keystrokes": {
+    "n": 1892,
+    "p50": 0.6832549697719514,
+    "p95": 2.0406070398166776,
+    "p99": 3.089361998718232,
+    "max": 6.395656964741647
+   },
+   "typed_until_found": {
+    "found": 169,
+    "of": 169,
+    "median_share": 0.5
+   }
+  },
+  "under_load": [
+   {
+    "answer_bytes": 3682,
+    "clients": 1,
+    "errors": 0,
+    "ms": {
+     "max": 11.453,
+     "p50": 0.662,
+     "p95": 2.222,
+     "p99": 3.849
+    },
+    "per_second": 1147.0,
+    "requests": 6882,
+    "seconds": 6.0,
+    "cpu_ms_per_request": 0.843
+   }
+  ],
+  "memory_mb": {
+   "VmHWM": 1330.5,
+   "VmRSS": 922.6,
+   "RssAnon": 918.8,
+   "RssFile": 3.8
+  },
+  "answer_bytes": 3648,
+  "misses": [
+   {
+    "g": "typo",
+    "q": "Stefansplatz",
+    "rank": 2,
+    "got": [
+     "stefansplatz 8200 albersdorf prebuch osterreich",
+     "stephansplatz 1010 wien innere stadt osterreich"
+    ]
+   }
+  ]
+ }
+}

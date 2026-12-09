@@ -1,0 +1,290 @@
+{
+ "setup": {
+  "date": "2026-12-09 02:14",
+  "engine": "photon",
+  "cap": "8G",
+  "server_cpus": "0-7",
+  "load_cpus": "16-23",
+  "connections": 256,
+  "git": "a07986a",
+  "photon_download_running": false,
+  "data": "bench-data/photon/planet",
+  "loadavg": [
+   16.85498046875,
+   16.26171875,
+   13.29638671875
+  ],
+  "binary": "photon-1.3.0.jar",
+  "options": {
+   "jitter": false,
+   "popular": 0.0,
+   "from_set": null,
+   "session": false,
+   "burst_rate": 2000
+  },
+  "heap": "4g"
+ },
+ "generator": {
+  "summary": {
+   "connections_opened": 753,
+   "failed": 408,
+   "gave_up": 80221,
+   "ok": 14424,
+   "other_status": 0,
+   "requests": 95053,
+   "seconds": 224.95
+  },
+  "stderr": "dispatch lag us: p50 0 p99 0 max 2673",
+  "cpu_seconds": 13.6
+ },
+ "before": {
+  "requests": 6332,
+  "per_second": 211.1,
+  "answered": 2127,
+  "last_keystroke": {
+   "sessions": 319,
+   "answered_share": 0.3386,
+   "p50": 12819.0,
+   "p95": 16658.69,
+   "p99": 17244.11
+  },
+  "failed": 36,
+  "gave_up": 4169,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.66409,
+  "ms": {
+   "p50": 12831.61,
+   "p95": 15795.33,
+   "p99": 17795.61,
+   "p999": 18210.67,
+   "max": 18276.67
+  },
+  "service_ms": {
+   "p50": 2841.48,
+   "p99": 7807.71
+  },
+  "queue_wait_ms": {
+   "p50": 9991.85,
+   "p99": 9999.86,
+   "max": 9999.99
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 0.05
+  },
+  "empty_share": 0.0047,
+  "answer_bytes": 2601
+ },
+ "burst": {
+  "requests": 54745,
+  "per_second": 1824.8,
+  "answered": 1521,
+  "last_keystroke": {
+   "sessions": 2712,
+   "answered_share": 0.0251,
+   "p50": 14541.72,
+   "p95": 20020.21,
+   "p99": 20253.06
+  },
+  "failed": 70,
+  "gave_up": 53154,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.97222,
+  "ms": {
+   "p50": 14189.16,
+   "p95": 18848.32,
+   "p99": 20039.0,
+   "p999": 20317.83,
+   "max": 20353.76
+  },
+  "service_ms": {
+   "p50": 4189.49,
+   "p99": 10039.4
+  },
+  "queue_wait_ms": {
+   "p50": 9999.56,
+   "p99": 10000.0,
+   "max": 10000.0
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 2.05
+  },
+  "empty_share": 0.0,
+  "answer_bytes": 2780
+ },
+ "first_10s_after": {
+  "requests": 6233,
+  "per_second": 623.3,
+  "answered": 335,
+  "last_keystroke": {
+   "sessions": 407,
+   "answered_share": 0.0639,
+   "p50": 15051.49,
+   "p95": 15945.3,
+   "p99": 15965.45
+  },
+  "failed": 75,
+  "gave_up": 5823,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.94625,
+  "ms": {
+   "p50": 15264.1,
+   "p95": 16111.12,
+   "p99": 20163.99,
+   "p999": 20426.04,
+   "max": 20426.04
+  },
+  "service_ms": {
+   "p50": 5264.18,
+   "p99": 10170.32
+  },
+  "queue_wait_ms": {
+   "p50": 9998.12,
+   "p99": 9999.98,
+   "max": 10000.0
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 0.79
+  },
+  "empty_share": 0.0,
+  "answer_bytes": 2482
+ },
+ "10_to_30s_after": {
+  "requests": 3938,
+  "per_second": 196.9,
+  "answered": 711,
+  "last_keystroke": {
+   "sessions": 217,
+   "answered_share": 0.1659,
+   "p50": 14784.33,
+   "p95": 15696.26,
+   "p99": 15901.3
+  },
+  "failed": 97,
+  "gave_up": 3130,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.81945,
+  "ms": {
+   "p50": 14980.95,
+   "p95": 19564.44,
+   "p99": 19832.09,
+   "p999": 29910.08,
+   "max": 29910.08
+  },
+  "service_ms": {
+   "p50": 4990.09,
+   "p99": 9837.16
+  },
+  "queue_wait_ms": {
+   "p50": 9993.81,
+   "p99": 9999.94,
+   "max": 9999.99
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 0.15
+  },
+  "empty_share": 0.0028,
+  "answer_bytes": 2783
+ },
+ "30_to_120s_after": {
+  "requests": 17688,
+  "per_second": 196.5,
+  "answered": 5866,
+  "last_keystroke": {
+   "sessions": 910,
+   "answered_share": 0.311,
+   "p50": 13323.3,
+   "p95": 16736.49,
+   "p99": 18478.62
+  },
+  "failed": 108,
+  "gave_up": 11714,
+  "other_status": 0,
+  "status_codes": {},
+  "error_share": 0.66836,
+  "ms": {
+   "p50": 13231.01,
+   "p95": 16569.17,
+   "p99": 18478.62,
+   "p999": 19858.07,
+   "max": 22138.62
+  },
+  "service_ms": {
+   "p50": 3241.68,
+   "p99": 8487.99
+  },
+  "queue_wait_ms": {
+   "p50": 9991.69,
+   "p99": 9999.86,
+   "max": 9999.99
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 0.71
+  },
+  "empty_share": 0.006,
+  "answer_bytes": 2720
+ },
+ "recovered_s_after_burst": null,
+ "recovered_when": "per second p99 under 26693 ms and no failure for 10 s",
+ "resources_burst": {
+  "cpu_cores": 2.32,
+  "major_faults_per_s": 43724.1,
+  "stages": {},
+  "disk_read_mb_s": 436.6,
+  "rss_mb_end": 12337,
+  "rss_mb_max": 12396,
+  "rss_anon_mb_end": 3822,
+  "cgroup_mb_end": 8192,
+  "cgroup_anon_mb_end": 3822,
+  "cgroup_file_mb_end": 4233,
+  "cap_hits": 57576,
+  "oom_kills": 0,
+  "psi": {
+   "psi_cpu_some": 761812,
+   "psi_mem_some": 1673266,
+   "psi_mem_full": 1554028,
+   "psi_io_some": 21778430,
+   "psi_io_full": 19172367,
+   "psi_cpu_host": 1039615
+  }
+ },
+ "resources_after": {
+  "cpu_cores": 2.34,
+  "major_faults_per_s": 56636.7,
+  "stages": {},
+  "disk_read_mb_s": 295.4,
+  "rss_mb_end": 12471,
+  "rss_mb_max": 12513,
+  "rss_anon_mb_end": 4084,
+  "cgroup_mb_end": 8192,
+  "cgroup_anon_mb_end": 4084,
+  "cgroup_file_mb_end": 3964,
+  "cap_hits": 161591,
+  "oom_kills": 0,
+  "psi": {
+   "psi_cpu_some": 3217738,
+   "psi_mem_some": 8544721,
+   "psi_mem_full": 7807831,
+   "psi_io_some": 87508207,
+   "psi_io_full": 77229221,
+   "psi_cpu_host": 4662938
+  }
+ },
+ "memory_events": {
+  "low": 0,
+  "high": 0,
+  "max": 558909,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0,
+  "sock_throttled": 29714
+ }
+}

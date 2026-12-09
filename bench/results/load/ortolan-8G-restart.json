@@ -1,0 +1,120 @@
+{
+ "setup": {
+  "date": "2026-12-08 16:52",
+  "engine": "ortolan",
+  "cap": "8G",
+  "server_cpus": "0-7",
+  "load_cpus": "16-23",
+  "connections": 256,
+  "git": "1577d12",
+  "photon_download_running": true,
+  "data": "bench-data/idx-world2"
+ },
+ "generator": {
+  "summary": {
+   "connections_opened": 512,
+   "failed": 256,
+   "gave_up": 0,
+   "ok": 48722,
+   "other_status": 0,
+   "requests": 48978,
+   "seconds": 240.0
+  },
+  "stderr": "dispatch lag us: p50 0 p99 0 max 16833",
+  "cpu_seconds": 201.7
+ },
+ "marks": {
+  "changed_at": 60.0,
+  "stopped_at": 60.21,
+  "started_in": 0.032,
+  "answering_at": 60.25
+ },
+ "reload_seen_at_s": null,
+ "before": {
+  "requests": 12506,
+  "per_second": 208.4,
+  "answered": 12502,
+  "failed": 4,
+  "gave_up": 0,
+  "other_status": 0,
+  "error_share": 0.00032,
+  "ms": {
+   "p50": 2.69,
+   "p95": 8.1,
+   "p99": 12.38,
+   "p999": 21.33,
+   "max": 62.53
+  },
+  "service_ms": {
+   "p50": 2.66,
+   "p99": 12.33
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 0.08
+  },
+  "empty_share": 0.0113,
+  "answer_bytes": 3265
+ },
+ "change_to_end": {
+  "requests": 36472,
+  "per_second": 202.6,
+  "answered": 36220,
+  "failed": 252,
+  "gave_up": 0,
+  "other_status": 0,
+  "error_share": 0.00691,
+  "ms": {
+   "p50": 2.65,
+   "p95": 8.29,
+   "p99": 12.88,
+   "p999": 106.73,
+   "max": 308.44
+  },
+  "service_ms": {
+   "p50": 2.62,
+   "p99": 12.76
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 16.83
+  },
+  "empty_share": 0.0149,
+  "answer_bytes": 3169
+ },
+ "all": {
+  "requests": 48978,
+  "per_second": 204.1,
+  "answered": 48722,
+  "failed": 256,
+  "gave_up": 0,
+  "other_status": 0,
+  "error_share": 0.00523,
+  "ms": {
+   "p50": 2.66,
+   "p95": 8.24,
+   "p99": 12.69,
+   "p999": 80.73,
+   "max": 308.44
+  },
+  "service_ms": {
+   "p50": 2.63,
+   "p99": 12.65
+  },
+  "dispatch_lag_ms": {
+   "p99": 0.0,
+   "max": 16.83
+  },
+  "empty_share": 0.0139,
+  "answer_bytes": 3194
+ },
+ "memory_events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0,
+  "sock_throttled": 0
+ }
+}
